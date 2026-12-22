@@ -57,7 +57,8 @@
 .ev-ses:last-child{border-bottom:0}
 .ev-ses>i{align-self:stretch;border-radius:0 4px 4px 0;background:#D5D9E0}
 .ev-ses.w1>i{background:#16A34A}.ev-ses.w2>i{background:#F5A623}.ev-ses.w3>i{background:#6B7A99}
-.ev-ses.past{opacity:.55}
+.ev-ses.past .ev-st .ev-lt{color:#5A6472}
+.ev-ses.past .ev-rd::after{content:' · Finished';color:#5A6472}
 .ev-ses.now{background:#F0FDF4}
 .ev-st{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .ev-st .ev-lt{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
@@ -65,7 +66,7 @@
 .ev-st .ev-rd{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#1E5EFF}
 .ev-vt{font-size:12.5px;color:#5A6472;margin-top:2px}
 .bl-body .ev-m{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.bl-body .ev-m li{margin:0;font-family:Inter,system-ui,sans-serif;line-height:1.4;color:#1B2430;font-size:13px;background:#F4F5F7;border-radius:8px;padding:4px 8px}
+.bl-body .ev-m li{margin:0;font-family:Inter,system-ui,sans-serif;line-height:1.4;color:#1B2430;font-size:13px;background:#F4F5F7;border:1px solid #E3E7EE;border-radius:8px;padding:4px 8px;display:inline-flex;align-items:center;gap:6px}
 .bl-body .ev-m li.hit{background:#FFF1C2}
 .ev-cal{background:none;border:1px solid #D5D9E0;border-radius:8px;padding:6px 9px;font:inherit;font-size:12.5px;color:#1E5EFF;white-space:nowrap}
 .ev-cal:hover{background:#EEF3FF}
@@ -106,7 +107,7 @@
 /* side card */
 .ev-sidecard{background:#fff;border:1px solid #D5D9E0;border-radius:14px;padding:14px;margin-bottom:12px}
 .ev-sidecard b.h{font-size:13px;color:#5A6472;letter-spacing:.06em}
-.ev-sidecard .ev-nl{font-size:22px;font-weight:700;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.ev-sidecard .ev-nl{font-size:18px;font-weight:700;margin:6px 0 0;font-variant-numeric:tabular-nums}
 
 @media (max-width:1100px){.ev-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:820px){
@@ -123,3 +124,65 @@
   .ev-st .ev-lt{font-size:18px}
 }
 .ev-tools label{display:inline-flex;align-items:center;gap:6px}
+
+/* results: winner green, loser grey */
+.bl-body .ev-m li.res{padding:0;overflow:hidden;gap:0;background:#fff}
+.ev-m .p{padding:4px 8px}
+.ev-m .p.win{background:#DCFCE7;color:#166534;font-weight:600}
+.ev-m .p.win::before{content:"✓ ";font-weight:700}
+.ev-m .p.lose{background:#F1F3F6;color:#6B7280}
+.ev-m .sc{padding:4px 7px;font-weight:700;font-variant-numeric:tabular-nums;color:#1B2430;border-left:1px solid #E3E7EE;border-right:1px solid #E3E7EE;background:#fff}
+.bl-body .ev-m li.tbc{background:transparent;border-style:dashed;color:#5A6472}
+.ev-reslegend{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:#5A6472}
+.ev-reslegend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.ev-reslegend .lw::before{background:#DCFCE7;border:1px solid #86EFAC}.ev-reslegend .ll::before{background:#F1F3F6;border:1px solid #D5D9E0}
+
+/* other cities under each session */
+.ev-pc{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12.5px;color:#5A6472}
+.ev-pc:empty{display:none}
+.ev-pc b{color:#1B2430;font-variant-numeric:tabular-nums}
+.ev-city .ev-wl{display:block;margin-top:2px}
+
+/* city picker bar */
+.ev-tzbar .ev-tzwrap{position:relative;display:flex;align-items:center}
+.ev-tzbar .ev-tzwrap i{position:absolute;left:10px;color:#5A6472;font-size:16px;pointer-events:none}
+.ev-tzbar .ev-tzwrap input{padding-left:32px}
+.ev-linkbtn{background:none;border:0;color:#1E5EFF;font:inherit;font-size:13px;padding:4px;cursor:pointer}
+.ev-tzerr{font-size:12.5px;color:#B42318;width:100%}
+.ev-tzerr:empty{display:none}
+
+/* share */
+.ev-share{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ev-share b{font-size:13px;color:#5A6472;margin-right:2px}
+.ev-share a,.ev-share button{width:38px;height:38px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid #D5D9E0;background:#fff;color:#1B2430;font-size:19px;cursor:pointer;padding:0;text-decoration:none!important;transition:background .15s,color .15s,border-color .15s}
+.ev-share a:hover,.ev-share button:hover{color:#fff;border-color:transparent}
+.ev-share [data-sh=whatsapp]:hover{background:#25D366}.ev-share [data-sh=x]:hover{background:#000}.ev-share [data-sh=facebook]:hover{background:#1877F2}
+.ev-share [data-sh=linkedin]:hover{background:#0A66C2}.ev-share [data-sh=reddit]:hover{background:#FF4500}.ev-share [data-sh=telegram]:hover{background:#229ED9}
+.ev-share [data-sh=email]:hover,.ev-share [data-native]:hover{background:#0D2240}
+.ev-share button[data-copy]{width:auto;border-radius:999px;padding:0 14px;font-size:13px;font-weight:600;gap:6px}
+.ev-share button[data-copy] i{font-size:16px}
+.ev-share button[data-copy]:hover{background:#1E5EFF}
+.ev-share-top{justify-content:space-between;border-bottom:1px solid #E3E7EE;padding-bottom:12px}
+.ev-share-end{background:#fff;border:1px solid #D5D9E0;border-radius:14px;padding:14px 16px;justify-content:space-between}
+.ev-share-end>div{display:flex;gap:8px;flex-wrap:wrap}
+.ev-share-end b{font-size:15px;color:#1B2430}
+.ev-share .ev-icons{display:flex;gap:8px;flex-wrap:wrap}
+.ev-upd{font-size:12.5px;color:#5A6472}
+
+/* clickable map */
+.ev-map{position:relative}
+.ev-mapopen{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;justify-content:flex-start;padding:10px;text-decoration:none!important}
+.ev-mapopen span{background:#0D2240;color:#fff;font-size:13px;font-weight:600;border-radius:999px;padding:8px 12px;display:inline-flex;gap:6px;align-items:center;box-shadow:0 2px 8px rgba(13,34,64,.25)}
+.ev-mapopen:hover span{background:#1E5EFF}
+.ev-mapbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.ev-mapbtns a{display:inline-flex;align-items:center;gap:6px;border:1px solid #D5D9E0;background:#fff;border-radius:10px;padding:8px 12px;font-size:13.5px;font-weight:600;color:#1B2430;text-decoration:none!important}
+.ev-mapbtns a:hover{border-color:#1E5EFF;color:#1E5EFF}
+.ev-mapcol{display:flex;flex-direction:column}
+
+@media (max-width:820px){
+  .ev-share-top{justify-content:flex-start}
+  .ev-share-top .ev-upd{width:100%}
+  .ev-share a,.ev-share button{width:40px;height:40px}
+  .ev-share-end{flex-direction:column;align-items:flex-start}
+  .ev-tzbar .ev-tzwrap{width:100%}
+}
