@@ -18,4 +18,14 @@
     <lastmod>2026-06-21</lastmod>
   </sitemap>
 
+  <sitemap>
+    <loc>https://timezonebudy.com/sitemap-blog.xml</loc>
+    <lastmod>2026-11-26</lastmod>
+  </sitemap>
+
+  <sitemap>
+    <loc>https://timezonebudy.com/sitemap-events.xml</loc>
+    <lastmod>2026-12-22</lastmod>
+  </sitemap>
+
 </sitemapindex>
