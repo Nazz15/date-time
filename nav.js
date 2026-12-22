@@ -9,6 +9,7 @@
     ["Meeting Planner", "/converter", "users"],
     ["World Map",   "https://timezonebudy.com/world-time-map", "map"],
     ["Holidays",    "/holiday/", "cal"],
+    ["Events",      "/events/", "trophy"],
     ["Sun & Moon",  "/sunmoon/", "sun"],
     ["Weather",     "/weather/", "cloud"],
     ["Locations",   "/location/", "pin"]
@@ -28,6 +29,7 @@
     cloud:'<path d="M7 17a4 4 0 0 1 .5-8 5 5 0 0 1 9.7 1.2A3.3 3.3 0 0 1 17.5 17H7z"/>',
     pin:'<path d="M12 21s7-6.5 7-11a7 7 0 1 0-14 0c0 4.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
     users:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.4 5 2.8 5 5.8"/>',
+    trophy:'<path d="M8 21h8M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 6h3v1.5A3.5 3.5 0 0 1 16.6 11M7 6H4v1.5A3.5 3.5 0 0 0 7.4 11"/>',
     cal:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>',
     doc:'<path d="M6 2h8l4 4v16H6z"/><path d="M14 2v4h4"/>',
     news:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h6M7 13h10M7 17h10"/>'
@@ -60,7 +62,7 @@
   var css =
   ':root{--tzb-blue:#2f7fe0;--tzb-ink:#1f2a44}' +
   '.tzb-nav{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid #e8ecf2;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}' +
-  '.tzb-in{max-width:1340px;margin:0 auto;height:64px;display:flex;align-items:center;padding:0 16px;gap:8px;min-width:0}' +
+  '.tzb-in{max-width:1400px;margin:0 auto;height:64px;display:flex;align-items:center;padding:0 16px;gap:8px;min-width:0}' +
   '.tzb-logo{display:flex;align-items:center;gap:8px;text-decoration:none;margin-right:auto;flex:0 0 auto}' +
   '.tzb-name{display:flex;flex-direction:column;line-height:1.05}' +
   '.tzb-name span{font-size:18px;font-weight:700;color:var(--tzb-ink)}.tzb-name b{color:var(--tzb-blue);font-weight:700}' +
@@ -89,10 +91,10 @@
   '.tzb-dlist>a{font-size:16px;color:#2b3752;text-decoration:none;background:none;border:0;border-bottom:1px solid #f1f4f8;text-align:left;padding:15px 20px;cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:14px}' +
   '.tzb-dlist>a.on{color:var(--tzb-blue);font-weight:600}.tzb-dlist>a.on .tzb-ic{color:var(--tzb-blue)}' +
   'body.tzb-lock{overflow:hidden}' +
-    '@media(max-width:1340px){.tzb-ctl .nav-utc{display:none}.tzb-links a{padding:5px 6px}}' +
+    '@media(max-width:1440px){.tzb-ctl .nav-utc{display:none}.tzb-links a{padding:5px 6px}}' +
     '@media(max-width:1200px){.tzb-ic{display:none}.tzb-name small{display:none}.tzb-links a{gap:0}}' +
     '@media(max-width:1080px){.tzb-links a{font-size:12.5px;padding:5px 5px}.tzb-name span{font-size:16px}.tzb-logo svg{width:26px;height:26px}}' +
-    '@media(max-width:940px){.tzb-links{display:none}.tzb-burger{display:block}.tzb-logo{margin:0 auto;flex:0 1 auto;min-width:0}.tzb-name{min-width:0}.tzb-name span,.tzb-name small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tzb-in{gap:0}.tzb-ctl{margin-left:8px;padding-left:8px}}' +
+    '@media(max-width:1020px){.tzb-links{display:none}.tzb-burger{display:block}.tzb-logo{margin:0 auto;flex:0 1 auto;min-width:0}.tzb-name{min-width:0}.tzb-name span,.tzb-name small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tzb-in{gap:0}.tzb-ctl{margin-left:8px;padding-left:8px}}' +
   '@media(max-width:768px){.tzb-ctl .nav-utc{display:none}}';
 
   var s = document.createElement("style"); s.textContent = css; document.head.appendChild(s);

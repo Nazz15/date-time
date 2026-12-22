@@ -37,7 +37,8 @@
 
   // ---- formatting
   function fmt(t,z,o){return new Intl.DateTimeFormat('en-GB',Object.assign({timeZone:z},o)).format(new Date(t))}
-  function hm(t,z){return fmt(t,z,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})}
+  function is24(){try{return localStorage.getItem('wc_24h')==='true'}catch(e){return false}}
+  function hm(t,z){return is24()?fmt(t,z,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'}):new Intl.DateTimeFormat('en-US',{timeZone:z,hour:'numeric',minute:'2-digit',hour12:true}).format(new Date(t))}
   function day(t,z){return fmt(t,z,{weekday:'short',day:'numeric',month:'short'})}
   function dm(t,z){return fmt(t,z,{day:'numeric',month:'short'})}
   function wd(t,z){return fmt(t,z,{weekday:'short'})}
@@ -240,6 +241,8 @@
     bn.forEach(function(a){var t=$(a.getAttribute('href'));if(t)io.observe(t)})}
 
   function all(){renderSched();tick();renderCmp();filter()}
+  // nav.js 24h / AM-PM button calls onFmtChange()
+  var prevFmt=window.onFmtChange;window.onFmtChange=function(){if(typeof prevFmt==='function')prevFmt();all();vtick()};
   segUpd();all();vtick();
   setInterval(function(){tick();vtick()},1000);
 })();

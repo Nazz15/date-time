@@ -62,7 +62,7 @@
 .ev-ibtn:hover{background:#E8EEFF;color:var(--blue)}
 
 /* ---------- sub nav ---------- */
-.ev-subnav{position:sticky;top:0;z-index:15;display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;background:rgba(242,244,248,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:10px 0;margin:12px 0 4px}
+.ev-subnav{position:sticky;top:64px;z-index:15;display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;background:rgba(242,244,248,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:10px 0;margin:12px 0 4px}
 .ev-subnav::-webkit-scrollbar{display:none}
 .ev-subnav a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:14px;font-weight:600;color:#3A4452;text-decoration:none;padding:8px 12px;border-radius:999px}
 .ev-subnav a:hover{background:#fff;color:var(--blue)}
@@ -72,7 +72,7 @@
 .ev-tzchip .fi{border-radius:3px}
 
 /* ---------- cards ---------- */
-.ev-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px;box-shadow:0 2px 8px rgba(13,34,64,.04);scroll-margin-top:70px}
+.ev-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px;box-shadow:0 2px 8px rgba(13,34,64,.04);scroll-margin-top:130px}
 .ev-ch{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .ev-ct{display:flex;gap:12px;align-items:flex-start;min-width:0}
 .ev-ct h2{font-size:20px;font-weight:800;margin:2px 0 0;letter-spacing:-.01em;line-height:1.25}
@@ -282,6 +282,7 @@
   .ev-cd b{font-size:32px}
   .ev-nb-c .ev-btn{flex:1}
   .ev-subnav{display:none}
+  .ev-card{scroll-margin-top:76px}
   .ev-card{padding:16px;border-radius:16px}
   .ev-ct h2{font-size:18px}
   .ev-now{margin-left:0;width:100%}
