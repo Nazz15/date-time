@@ -47,7 +47,7 @@
   function rel(t,z){var a=ymd(t,z),n=Date.now();if(a===ymd(n,z))return 'Today, '+dm(t,z);if(a===ymd(n+864e5,z))return 'Tomorrow, '+dm(t,z);if(a===ymd(n-864e5,z))return 'Yesterday, '+dm(t,z);return day(t,z)}
   var AB={'Asia/Kolkata':'IST','Asia/Dubai':'GST','Asia/Singapore':'SGT','Asia/Tokyo':'JST','Africa/Johannesburg':'SAST','Asia/Hong_Kong':'HKT','Asia/Manila':'PHT'};
   function abbr(t,z){if(AB[z])return AB[z];try{return new Intl.DateTimeFormat(/^America|^Pacific\/Honolulu/.test(z)?'en-US':/^Australia/.test(z)?'en-AU':'en-GB',{timeZone:z,timeZoneName:'short'}).formatToParts(new Date(t)).filter(function(x){return x.type==='timeZoneName'})[0].value}catch(e){return ''}}
-  function watch(t,z){var h=hour(t,z);return (h>=8&&h<22)?1:((h>=6&&h<8)||h>=22||h<1)?2:3}
+  function watch(t,z){var h=hour(t,z);return (h>=8&&h<22)?1:((h>=5&&h<8)||h>=22||h<1)?2:3}
   var WL={1:'Easy to watch',2:'Late night / early start',3:'Overnight'};
   function st(s,now){return s.end<now?'done':s.t<=now?'live':'up'}
 
@@ -108,7 +108,7 @@
       $('.ev-lt',r).textContent=hm(s.t,z);
       var vd=ymd(s.t,E.venue.tz)!==ymd(s.t,z);
       $('.ev-ld',r).textContent=(mode==='venue'?'GMT':abbr(s.t,z))+(vd?' · '+day(s.t,z):'');
-      $('.ev-vt',r).textContent=mode==='venue'?s.fmt+' · '+s.n+(s.n===1?' match':' matches'):(hm(s.t,E.venue.tz)+' in '+E.venue.city+' · '+WL[w]+' for you');
+      $('.ev-vt',r).textContent=mode==='venue'?s.fmt+' · '+(s.desc||(s.n+(s.n===1?' match':' matches'))):(hm(s.t,E.venue.tz)+' in '+E.venue.city+' · '+WL[w]+' for you');
       var pc=$('.ev-pc',r);if(pc)pc.innerHTML=others.map(function(c){var dd=ymd(s.t,c.tz)!==ymd(s.t,z);return '<span>'+(c.cc?flag(c.cc):'')+esc(short(c))+' <b>'+hm(s.t,c.tz)+'</b>'+(dd?' '+wd(s.t,c.tz):'')+'</span>'}).join('');
       r.classList.remove('w1','w2','w3');r.classList.add('w'+w);
     });
@@ -184,12 +184,12 @@
 
   // ---- where to watch: logo slot (/events/logos/<id>.svg, .png) with a name badge until a logo file exists
   var wSel=$('#ev-wsel'),wBox=$('#ev-wcards'),wFlag=$('#ev-wflag');
-  var CC={GB:'GB',IE:'IE',US:'US',CA:'CA',DE:'DE',AT:'DE',CH:'DE',NL:'NL',SE:'NL',NO:'NL',DK:'NL',FI:'NL',IS:'NL',BE:'BE',FR:'FR',AU:'AU',NZ:'NZ',AE:'MENA',SA:'MENA',QA:'MENA',KW:'MENA',BH:'MENA',OM:'MENA',EG:'MENA',SG:'SG'};
+  var CC=E.ccMap||{GB:'GB',IE:'IE',US:'US',CA:'CA',DE:'DE',AT:'DE',CH:'DE',NL:'NL',SE:'NL',NO:'NL',DK:'NL',FI:'NL',IS:'NL',BE:'BE',FR:'FR',AU:'AU',NZ:'NZ',AE:'MENA',SA:'MENA',QA:'MENA',KW:'MENA',BH:'MENA',OM:'MENA',EG:'MENA',SG:'SG'};
   function renderWatch(){
     if(!wBox)return;var c=E.watch[wSel.value]||E.watch.OTHER;
     if(wFlag)wFlag.className='fi'+(c.flag?' fi-'+c.flag:' globe');
     wBox.innerHTML=c.options.map(function(o){
-      return '<div class="ev-wc"><div class="ev-logo" data-logo="'+esc(o.logo||'')+'"><span class="ev-ln">'+esc(o.name)+'</span></div><div><small>'+esc(o.type)+'</small><b>'+esc(o.name)+'</b><p>'+esc(o.note)+'</p><span class="ev-badge '+(o.ok?'ok':'chk')+'">'+(o.ok?'<i class="ti ti-circle-check"></i>Confirmed for '+E.season:'<i class="ti ti-alert-circle"></i>Last season’s broadcaster · check')+'</span></div></div>'}).join('');
+      return '<div class="ev-wc"><div class="ev-logo" data-logo="'+esc(o.logo||'')+'"><span class="ev-ln">'+esc(o.name)+'</span></div><div><small>'+esc(o.type)+'</small><b>'+esc(o.name)+'</b><p>'+esc(o.note)+'</p><span class="ev-badge '+(o.ok?'ok':'chk')+'">'+(o.ok?'<i class="ti ti-circle-check"></i>'+(o.okText||('Confirmed for '+E.season)):'<i class="ti ti-alert-circle"></i>'+(E.checkText||'Last season’s broadcaster · check'))+'</span></div></div>'}).join('');
     $$('.ev-logo[data-logo]',wBox).forEach(function(box){var id=box.dataset.logo;if(!id)return;
       var exts=['svg','png','webp'],i=0,img=new Image();img.alt='';img.decoding='async';
       img.onload=function(){box.classList.add('has-img');box.insertBefore(img,box.firstChild)};
@@ -197,7 +197,7 @@
       img.src='/events/logos/'+id+'.'+exts[0];});
   }
   if(wSel){
-    var tzc=E.tzCountry[guess]||(/^America\//.test(guess)?'US':/^Australia\//.test(guess)?'AU':'OTHER');
+    var tzc=E.tzCountry[guess]||(/^America\//.test(guess)?'US':/^Australia\//.test(guess)?'AU':/^Europe\//.test(guess)&&E.watch.EU?'EU':'OTHER');
     wSel.value=E.watch[tzc]?tzc:'OTHER';wSel.addEventListener('change',function(){wSel.dataset.user=1;renderWatch()});renderWatch();
     fetch('/cdn-cgi/trace').then(function(r){return r.ok?r.text():''}).then(function(t){
       var m=/loc=([A-Z]{2})/.exec(t||'');if(!m||wSel.dataset.user)return;var k=CC[m[1]]||'OTHER';
