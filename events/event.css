@@ -268,6 +268,30 @@
 .ev-tennis .ev-board{transform:rotate(-10deg)}
 .ev-tennis .ev-ic.y{background:#F3FBD0;color:#6A7F00}
 
+/* ---------- theme: football (pitch green, trophy gold) ---------- */
+.ev-page.ev-football{--glow1:rgba(30,154,87,.42);--glow2:rgba(212,167,44,.28);--glow3:rgba(30,94,255,.18);--stripe:linear-gradient(90deg,#178A4C 0 25%,#fff 25% 50%,#D4A72C 50% 75%,#0D2240 75%);--stripe2:linear-gradient(90deg,#178A4C 0 25%,#1E5EFF 25% 50%,#D4A72C 50% 75%,#0D2240 75%);--icon:#E9C46A;--herobg:#07261A}
+.ev-football .ev-board{transform:rotate(-8deg)}
+.ev-football .ev-day.rel-today .ev-dayhd{background:linear-gradient(90deg,#178A4C,#0B3B26)}
+
+/* ---------- notice (rescheduled / to be confirmed) ---------- */
+.ev-notice{display:flex;gap:12px;align-items:flex-start;background:#FFF8E6;border:1px solid #F5D78A;border-radius:16px;padding:14px 16px;margin-bottom:16px}
+.ev-notice>i{flex:none;font-size:22px;color:#B7791F;margin-top:1px}
+.ev-notice b{display:block;font-size:15px;color:#5C3B00}
+.ev-notice p{margin:3px 0 0;font-size:14px;line-height:1.6;color:#5C4A20}
+
+/* ---------- groups ---------- */
+.ev-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ev-group{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.ev-group h3{margin:0;padding:9px 12px;font-size:14px;font-weight:800;color:#fff;background:linear-gradient(90deg,#0D2240,#16305A);font-family:Inter,system-ui,sans-serif}
+.ev-football .ev-group h3{background:linear-gradient(90deg,#0B3B26,#178A4C)}
+.ev-group ul{list-style:none;margin:0;padding:4px 0}
+.ev-group li{display:flex;align-items:center;gap:10px;padding:7px 12px;font-size:14.5px;font-weight:600}
+.ev-group li+li{border-top:1px solid #F0F2F6}
+.ev-group li small{margin-left:auto;font-size:11.5px;font-weight:700;color:var(--muted);background:#F1F3F7;border-radius:999px;padding:2px 8px}
+.ev-group .av{position:relative;flex:none;width:30px;height:30px}
+.ev-group .av>img,.ev-group .av>i{display:flex;width:30px;height:30px;border-radius:50%;object-fit:cover;align-items:center;justify-content:center;font-style:normal;font-size:11px;font-weight:800;color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px #E2E7EF}
+.ev-group .av .fi{position:absolute;right:-4px;bottom:-2px;width:15px;height:11px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
+
 /* ---------- add-to-calendar menu ---------- */
 .ev-calmenu{position:absolute;z-index:1100;width:320px;max-width:calc(100vw - 24px);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(13,34,64,.22);padding:8px;font-family:Inter,system-ui,sans-serif}
 .ev-calmenu[hidden],.ev-calbg[hidden]{display:none}
@@ -345,6 +369,7 @@
   .ev-dayhd{flex-wrap:wrap;gap:4px 10px}.ev-dayhd>span{text-align:left}
   .ev-m .sc{padding:0 9px}
   .ev-faq{grid-template-columns:minmax(0,1fr)}
+  .ev-groups{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .ev-share-end{flex-direction:column;align-items:flex-start}
   .ev-page{padding-bottom:66px}
   .ev-bnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(13,34,64,.08);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
@@ -353,6 +378,7 @@
   .ev-bnav a.on{background:#E8EEFF;color:var(--blue)}.ev-bnav a.on i{color:var(--blue)}
   .ev-bnav button i{color:var(--green)}
 }
+@media (max-width:520px){.ev-groups{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:360px){
   .ev-cities{grid-template-columns:minmax(0,1fr)}
   .ev-m .av{display:none}

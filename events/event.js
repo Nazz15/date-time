@@ -45,11 +45,12 @@
   function ymd(t,z){return fmt(t,z,{year:'numeric',month:'2-digit',day:'2-digit'})}
   function hour(t,z){return +fmt(t,z,{hour:'2-digit',hourCycle:'h23'})}
   function rel(t,z){var a=ymd(t,z),n=Date.now();if(a===ymd(n,z))return 'Today, '+dm(t,z);if(a===ymd(n+864e5,z))return 'Tomorrow, '+dm(t,z);if(a===ymd(n-864e5,z))return 'Yesterday, '+dm(t,z);return day(t,z)}
-  var AB={'Asia/Kolkata':'IST','Asia/Dubai':'GST','Asia/Singapore':'SGT','Asia/Tokyo':'JST','Africa/Johannesburg':'SAST','Asia/Hong_Kong':'HKT','Asia/Manila':'PHT'};
+  var AB={'Asia/Kolkata':'IST','Asia/Dubai':'GST','Asia/Muscat':'GST','Asia/Singapore':'SGT','Asia/Tokyo':'JST','Asia/Seoul':'KST','Africa/Johannesburg':'SAST','Asia/Hong_Kong':'HKT','Asia/Manila':'PHT','Asia/Riyadh':'AST','Asia/Qatar':'AST','Asia/Kuwait':'AST','Asia/Bahrain':'AST','Asia/Baghdad':'AST','Asia/Tehran':'IRST','Asia/Tashkent':'UZT','Asia/Bangkok':'ICT','Asia/Ho_Chi_Minh':'ICT','Asia/Jakarta':'WIB','Asia/Shanghai':'CST','Asia/Karachi':'PKT','Asia/Dhaka':'BST','Asia/Kathmandu':'NPT'};
   function abbr(t,z){if(AB[z])return AB[z];try{return new Intl.DateTimeFormat(/^America|^Pacific\/Honolulu/.test(z)?'en-US':/^Australia/.test(z)?'en-AU':'en-GB',{timeZone:z,timeZoneName:'short'}).formatToParts(new Date(t)).filter(function(x){return x.type==='timeZoneName'})[0].value}catch(e){return ''}}
   function watch(t,z){var h=hour(t,z);return (h>=8&&h<22)?1:((h>=5&&h<8)||h>=22||h<1)?2:3}
   var WL={1:'Easy to watch',2:'Late night / early start',3:'Overnight'};
-  function st(s,now){return s.end<now?'done':s.t<=now?'live':'up'}
+  function st(s,now){return s.end<now?'done':(!s.tba&&s.t<=now)?'live':'up'}
+  function dlong(t){return fmt(t,E.venue.tz,{weekday:'short',day:'numeric',month:'short',year:'numeric'})}
 
   // ---- city picker
   var tzIn=$('#ev-tz'),dl=$('#ev-zones'),tzErr=$('#ev-tzerr');
@@ -73,13 +74,14 @@
   function tick(){
     var now=Date.now(),n=nextSes(now),z=Z(),stEl=$('#ev-status');
     var live=n&&n.t<=now,done=!n,before=now<S[0].t;
-    if(stEl){stEl.className='ev-status'+(live?' live':done?' done':before?' soon':'');stEl.textContent=live?'Live now · '+E.season:done?'Finished · '+E.season:before?'Upcoming · '+E.season:'Live tournament · '+E.season}
-    var pill=$('#ev-nextpill');if(pill){pill.className='ev-pill '+(live?'live':'g');pill.textContent=live?'Live now':done?'Tournament finished':'Next session'}
+    if(stEl){stEl.className='ev-status'+(live?' live':done?' done':before?' soon':'');stEl.textContent=live?'Live now · '+E.season:done?'Finished · '+E.season:before?(E.statusBefore||'Upcoming · '+E.season):'Live tournament · '+E.season}
+    var pill=$('#ev-nextpill');if(pill){pill.className='ev-pill '+(live?'live':'g');pill.textContent=live?'Live now':done?'Tournament finished':(n&&n.pill)||E.nextPill||'Next session'}
     var nowEl=$('#ev-now');if(nowEl)nowEl.innerHTML=esc(short(me))+': <b>'+hm(now,me.tz)+'</b> · '+esc(E.venue.city)+': <b>'+hm(now,E.venue.tz)+'</b>';
     $$('[data-next]').forEach(function(el){
       var k=el.dataset.next;
       if(!n){el.textContent=k==='title'?'See the results below':'';return}
       if(k==='title')el.textContent=n.label;
+      if(n.tba){if(k==='local')el.textContent=dlong(n.t);if(k==='day')el.textContent='Kick-off time to be confirmed';if(k==='venue')el.textContent=(n.where||E.venue.name+', '+E.venue.city);return}
       if(k==='local')el.textContent=hm(n.t,z)+' '+(mode==='venue'?abbr(n.t,E.venue.tz):abbr(n.t,z));
       if(k==='day')el.textContent=rel(n.t,z);
       if(k==='venue')el.textContent=mode==='venue'?'Venue time in '+E.venue.city:hm(n.t,E.venue.tz)+' in '+E.venue.city+' ('+abbr(n.t,E.venue.tz)+') · '+WL[watch(n.t,z)]+' for you';
@@ -147,7 +149,9 @@
   function renderSched(){
     var z=Z(),others=cities.filter(function(c){return c.tz!==z}).slice(0,4);
     SES.forEach(function(r){
-      var s=S[+r.dataset.i],w=watch(s.t,z);
+      var s=S[+r.dataset.i];
+      if(s.tba){$('.ev-lt',r).textContent=fmt(s.t,E.venue.tz,{weekday:'short',day:'numeric',month:'short'});$('.ev-ld',r).textContent='Time TBC';$('.ev-vt',r).textContent=s.where||(E.venue.name+', '+E.venue.city);var pc0=$('.ev-pc',r);if(pc0)pc0.innerHTML='';r.classList.remove('w1','w2','w3');return}
+      var w=watch(s.t,z);
       $('.ev-lt',r).textContent=hm(s.t,z);
       $('.ev-ld',r).textContent=abbr(s.t,z);
       $('.ev-vt',r).textContent=mode==='venue'?s.fmt+' · '+(s.desc||(s.n+(s.n===1?' match':' matches'))):(hm(s.t,E.venue.tz)+' '+day(s.t,E.venue.tz)+' in '+E.venue.city+' · '+WL[w]+' for you');
@@ -159,13 +163,14 @@
   var schedBox=$('#ev-sched'),lastDay='';
   function regroup(){
     if(!schedBox)return;var z=Z(),groups={},order=[];
-    SES.forEach(function(r){var k=ymd(S[+r.dataset.i].t,z);if(!groups[k]){groups[k]=[];order.push(k)}groups[k].push(r)});
+    SES.forEach(function(r){var s=S[+r.dataset.i],k=s.tba?ymd(s.t,E.venue.tz):ymd(s.t,z);if(!groups[k]){groups[k]=[];order.push(k)}groups[k].push(r)});
     var rev=tab==='done';if(rev)order.reverse();
     var frag=document.createDocumentFragment();
     order.forEach(function(k){var list=rev?groups[k].slice().reverse():groups[k],s0=S[+list[0].dataset.i],rw=rel3(s0.t,z),rounds=[];
       list.forEach(function(r){S[+r.dataset.i].rounds.forEach(function(x){var n=(E.roundNames||{})[x]||x;if(rounds.indexOf(n)<0)rounds.push(n)})});
+      var dz=s0.tba?E.venue.tz:z;if(s0.tba)rw=rel3(s0.t,E.venue.tz);
       var d=document.createElement('div');d.className='ev-day'+(rw?' rel-'+rw.toLowerCase():'');
-      d.innerHTML='<div class="ev-dayhd"><b>'+(rw?'<span class="ev-rel">'+rw+'</span>':'')+esc(fmt(s0.t,z,{weekday:'long',day:'numeric',month:'long'}))+'</b><span>'+esc(rounds.join(' / '))+' · '+(mode==='venue'?esc(E.venue.city)+' date':'your date')+'</span></div>';
+      d.innerHTML='<div class="ev-dayhd"><b>'+(rw?'<span class="ev-rel">'+rw+'</span>':'')+esc(fmt(s0.t,dz,{weekday:'long',day:'numeric',month:'long',year:s0.tba?'numeric':undefined}))+'</b><span>'+esc(rounds.join(' / '))+' · '+(mode==='venue'||s0.tba?esc(E.venue.city)+' date':'your date')+'</span></div>';
       list.forEach(function(r){d.appendChild(r)});frag.appendChild(d)});
     schedBox.innerHTML='';schedBox.appendChild(frag);lastDay=ymd(Date.now(),z);
   }
@@ -204,14 +209,18 @@
   function icsEsc(s){return String(s).replace(/([,;\\])/g,'\\$1').replace(/\n/g,'\\n')}
   function calTitle(s){return E.short+': '+s.label}
   function calLoc(){return E.venue.name+', '+E.venue.city}
-  function calBody(s){return (s.matches.length?s.matches.join('\n')+'\n\n':'')+'Starts '+hm(s.t,E.venue.tz)+' '+abbr(s.t,E.venue.tz)+' in '+E.venue.city+'. Times and order of play can change.\nLive schedule in your time zone: '+E.url}
+  function calBody(s){return (s.matches.length?s.matches.join('\n')+'\n\n':'')+(s.tba?'Kick-off time to be confirmed. ':'Starts '+hm(s.t,E.venue.tz)+' '+abbr(s.t,E.venue.tz)+' in '+E.venue.city+'. ')+'Times and order of play can change.\nLive schedule in your time zone: '+E.url}
+  function ymdV(t,plus){var d=new Date(t+(plus||0)*864e5);return fmt(d.getTime(),E.venue.tz,{year:'numeric'})+'-'+fmt(d.getTime(),E.venue.tz,{month:'2-digit'})+'-'+fmt(d.getTime(),E.venue.tz,{day:'2-digit'})}
+  function calLoc2(s){return s.where||calLoc()}
   function enc(x){return encodeURIComponent(x)}
   function calUrl(p,s){
-    if(p==='google')return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+enc(calTitle(s))+'&dates='+icsDate(s.t)+'/'+icsDate(s.end)+'&details='+enc(calBody(s))+'&location='+enc(calLoc());
+    var dts=s.tba?ymdV(s.t+36e5).replace(/-/g,'')+'/'+ymdV(s.t+36e5,1).replace(/-/g,''):icsDate(s.t)+'/'+icsDate(s.end);
+    if(p==='google')return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+enc(calTitle(s))+'&dates='+dts+'&details='+enc(calBody(s))+'&location='+enc(calLoc2(s));
     var host=p==='office'?'https://outlook.office.com':'https://outlook.live.com';
-    return host+'/calendar/0/action/compose?rru=addevent&path=%2Fcalendar%2Faction%2Fcompose&subject='+enc(calTitle(s))+'&startdt='+enc(isoZ(s.t))+'&enddt='+enc(isoZ(s.end))+'&body='+enc(calBody(s))+'&location='+enc(calLoc());
+    var se=s.tba?'&allday=true&startdt='+ymdV(s.t+36e5)+'&enddt='+ymdV(s.t+36e5,1):'&startdt='+enc(isoZ(s.t))+'&enddt='+enc(isoZ(s.end));
+    return host+'/calendar/0/action/compose?rru=addevent&path=%2Fcalendar%2Faction%2Fcompose&subject='+enc(calTitle(s))+se+'&body='+enc(calBody(s))+'&location='+enc(calLoc2(s));
   }
-  function vevent(s){return ['BEGIN:VEVENT','UID:'+E.slug+'-'+s.id+'@timezonebudy.com','DTSTAMP:'+icsDate(Date.now()),'DTSTART:'+icsDate(s.t),'DTEND:'+icsDate(s.end),
+  function vevent(s){return ['BEGIN:VEVENT','UID:'+E.slug+'-'+s.id+'@timezonebudy.com','DTSTAMP:'+icsDate(Date.now()),s.tba?'DTSTART;VALUE=DATE:'+ymdV(s.t+36e5).replace(/-/g,''):'DTSTART:'+icsDate(s.t),s.tba?'DTEND;VALUE=DATE:'+ymdV(s.t+36e5,1).replace(/-/g,''):'DTEND:'+icsDate(s.end),
     'SUMMARY:'+icsEsc(calTitle(s)),'LOCATION:'+icsEsc(calLoc()),'DESCRIPTION:'+icsEsc(calBody(s)),'END:VEVENT'].join('\r\n')}
   function dlIcs(list,name){
     var txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//TimezoneBuddy//Events//EN','CALSCALE:GREGORIAN'].concat(list.map(vevent)).concat(['END:VCALENDAR']).join('\r\n');
@@ -229,11 +238,11 @@
   function closeCal(){if(cm.hidden)return;cm.hidden=true;cmBg.hidden=true;if(cmBtn)cmBtn.focus({preventScroll:true})}
   function openCal(btn,list,name){
     cmList=list;cmName=name;cmBtn=btn;var multi=list.length>1,s=list[0],z=Z();
-    $('.ev-calsub',cm).textContent=multi?list.length+' sessions':(s.label+' · '+rel(s.t,z)+', '+hm(s.t,z)+' '+abbr(s.t,z));
+    $('.ev-calsub',cm).textContent=multi?list.length+' sessions':(s.tba?s.label+' · '+dlong(s.t)+' (all-day, time TBC)':s.label+' · '+rel(s.t,z)+', '+hm(s.t,z)+' '+abbr(s.t,z));
     $$('a.ev-calopt',cm).forEach(function(a){a.hidden=multi;if(!multi)a.href=calUrl(a.dataset.cal,s)});
     var ics=$('[data-cal=ics]',cm);$('b',ics).textContent=multi?'Download all '+list.length+' sessions':'Apple Calendar or other';
     $('small',ics).textContent=multi?'One file for Google, Outlook or Apple Calendar':'Downloads a calendar file';
-    $('.ev-calnote',cm).textContent=multi?'Google and Outlook links add one session at a time. Use the "Calendar" button on any session to add it directly.':'Your calendar shows the start time in your own time zone.';
+    $('.ev-calnote',cm).textContent=multi?'Google and Outlook links add one session at a time. Use the "Calendar" button on any session to add it directly.':s.tba?'Added as an all-day event. Update it once the kick-off time is announced.':'Your calendar shows the start time in your own time zone.';
     cm.hidden=false;
     var mob=window.matchMedia('(max-width:820px)').matches;cmBg.hidden=!mob;
     if(mob){cm.style.top='';cm.style.left=''}else{
@@ -262,13 +271,14 @@
 
   // ---- your cities
   var cmpSel=$('#ev-cmp-s'),cmpBox=$('#ev-cities'),addIn=$('#ev-add');
-  if(cmpSel){cmpSel.innerHTML=S.map(function(s,i){return '<option value="'+i+'">'+esc(day(s.t,E.venue.tz)+' · '+s.label)+'</option>'}).join('');
-    var n0=nextSes(Date.now());cmpSel.value=n0?S.indexOf(n0):S.length-1;cmpSel.addEventListener('change',renderCmp);}
+  var REF=(E.refTimes||[]).map(function(r){return {t:Date.parse(r.utc),label:r.label}});
+  if(cmpSel){cmpSel.innerHTML=REF.map(function(r,i){return '<option value="r'+i+'">'+esc(r.label)+'</option>'}).join('')+S.map(function(s,i){return s.tba?'':'<option value="'+i+'">'+esc(day(s.t,E.venue.tz)+' · '+s.label)+'</option>'}).join('');
+    var n0=nextSes(Date.now());cmpSel.value=REF.length?'r'+(E.refDefault||0):(n0?S.indexOf(n0):S.length-1);cmpSel.addEventListener('change',renderCmp);}
   function saveCities(){LS.set('ev-cities',cities)}
   function others(){return cities.filter(function(c){return c.tz!==me.tz||short(c)!==short(me)})}
   function renderCmp(){
     meChip();
-    if(!cmpBox)return;var s=S[+cmpSel.value],list=[me].concat(others());
+    if(!cmpBox)return;var v=cmpSel.value,s=v.charAt(0)==='r'?REF[+v.slice(1)]:S[+v],list=[me].concat(others());
     cmpBox.innerHTML=list.map(function(c,i){var w=watch(s.t,c.tz);
       return '<div class="ev-city w'+w+(i===0?' me':'')+'">'+(i===0?'<span class="ev-yt">Your time</span>':'')+flag(c.cc)+
       '<small>'+esc(short(c))+(ctry(c)?'<em>'+esc(ctry(c).replace('United Kingdom','UK').replace('United States','USA').replace('United Arab Emirates','UAE'))+'</em>':'')+'</small>'+

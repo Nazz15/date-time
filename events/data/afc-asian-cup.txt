@@ -1,0 +1,51 @@
+# ============================================================
+# AFC Asian Cup Saudi Arabia 2027 — fixtures and results
+# ============================================================
+# Rescheduled to 23 December 2027 – 21 January 2028 (subject to FIFA approval).
+# The new match schedule hasn't been published yet. When it is, ask for the page
+# to be rebuilt with every match session; after that you only edit this file.
+#
+# HOW TO WRITE A MATCH (one per line, under its session):
+#   Not played yet:   Saudi Arabia v Palestine
+#   Result:           Saudi Arabia 2-1 Palestine
+#   Penalties etc.:   Japan 1-1 Qatar | Japan win 4-3 on penalties
+#                     (for a shoot-out, put the winner first)
+#
+# TEAMS: name | flag | photo | captain | full name   (everything after the name is optional)
+#   photo   = captain's photo file inside /events/players/ (only use images you have the rights to)
+#   captain = captain's name, shown when someone hovers the team badge
+#   Use exactly the same team name here and in the matches.
+#
+# Lines starting with # are notes and are ignored.
+
+updated: 23 Dec 2026, 13:00 IST
+
+[players]
+Saudi Arabia | sa
+Kuwait | kw
+Oman | om
+Palestine | ps
+Uzbekistan | uz
+Bahrain | bh
+North Korea | kp
+Jordan | jo
+Iran | ir
+Syria | sy
+Kyrgyz Republic | kg
+China | cn
+Australia | au
+Tajikistan | tj
+Iraq | iq
+Singapore | sg
+South Korea | kr
+UAE | ae
+Vietnam | vn
+Yemen | ye
+Japan | jp
+Qatar | qa
+Thailand | th
+Indonesia | id
+
+[2027-12-23 opening]   # Opening match, Riyadh (time TBC)
+
+[2028-01-21 final]   # Final, Riyadh (time TBC)
