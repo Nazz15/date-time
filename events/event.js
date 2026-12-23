@@ -198,20 +198,66 @@
     c.classList.add('on');c.setAttribute('aria-pressed','true');rd=c.dataset.r;filter()})});
   if(q)q.addEventListener('input',filter);
 
-  // ---- add to calendar (.ics)
+  // ---- add to calendar: Google Calendar / Outlook links (pre-filled, times sent in UTC so each calendar shows the visitor's own time)
   function icsDate(t){return new Date(t).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}
+  function isoZ(t){return new Date(t).toISOString().replace(/\.\d{3}/,'')}
   function icsEsc(s){return String(s).replace(/([,;\\])/g,'\\$1').replace(/\n/g,'\\n')}
+  function calTitle(s){return E.short+': '+s.label}
+  function calLoc(){return E.venue.name+', '+E.venue.city}
+  function calBody(s){return (s.matches.length?s.matches.join('\n')+'\n\n':'')+'Starts '+hm(s.t,E.venue.tz)+' '+abbr(s.t,E.venue.tz)+' in '+E.venue.city+'. Times and order of play can change.\nLive schedule in your time zone: '+E.url}
+  function enc(x){return encodeURIComponent(x)}
+  function calUrl(p,s){
+    if(p==='google')return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+enc(calTitle(s))+'&dates='+icsDate(s.t)+'/'+icsDate(s.end)+'&details='+enc(calBody(s))+'&location='+enc(calLoc());
+    var host=p==='office'?'https://outlook.office.com':'https://outlook.live.com';
+    return host+'/calendar/0/action/compose?rru=addevent&path=%2Fcalendar%2Faction%2Fcompose&subject='+enc(calTitle(s))+'&startdt='+enc(isoZ(s.t))+'&enddt='+enc(isoZ(s.end))+'&body='+enc(calBody(s))+'&location='+enc(calLoc());
+  }
   function vevent(s){return ['BEGIN:VEVENT','UID:'+E.slug+'-'+s.id+'@timezonebudy.com','DTSTAMP:'+icsDate(Date.now()),'DTSTART:'+icsDate(s.t),'DTEND:'+icsDate(s.end),
-    'SUMMARY:'+icsEsc(E.short+': '+s.label),'LOCATION:'+icsEsc(E.venue.name+', '+E.venue.city),
-    'DESCRIPTION:'+icsEsc((s.matches.length?s.matches.join('\n')+'\n':'')+'Times and order of play can change. '+E.url),'END:VEVENT'].join('\r\n')}
+    'SUMMARY:'+icsEsc(calTitle(s)),'LOCATION:'+icsEsc(calLoc()),'DESCRIPTION:'+icsEsc(calBody(s)),'END:VEVENT'].join('\r\n')}
   function dlIcs(list,name){
     var txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//TimezoneBuddy//Events//EN','CALSCALE:GREGORIAN'].concat(list.map(vevent)).concat(['END:VCALENDAR']).join('\r\n');
     var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download=name+'.ics';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
   }
+  var cm=document.createElement('div'),cmBg=document.createElement('div'),cmList=[],cmName='',cmBtn=null;
+  cm.className='ev-calmenu';cm.setAttribute('role','dialog');cm.setAttribute('aria-label','Add to calendar');cm.hidden=true;
+  cm.innerHTML='<div class="ev-calhd"><div><b>Add to your calendar</b><span class="ev-calsub"></span></div><button type="button" class="ev-calx" aria-label="Close">×</button></div>'+
+    '<a class="ev-calopt" data-cal="google" target="_blank" rel="noopener"><span class="ev-calic g"><i class="ti ti-brand-google" aria-hidden="true"></i></span><span><b>Google Calendar</b><small>Opens with everything filled in</small></span></a>'+
+    '<a class="ev-calopt" data-cal="outlook" target="_blank" rel="noopener"><span class="ev-calic o"><i class="ti ti-brand-windows" aria-hidden="true"></i></span><span><b>Outlook.com</b><small>Personal Microsoft account</small></span></a>'+
+    '<a class="ev-calopt" data-cal="office" target="_blank" rel="noopener"><span class="ev-calic m"><i class="ti ti-building" aria-hidden="true"></i></span><span><b>Microsoft 365</b><small>Work or school Outlook</small></span></a>'+
+    '<button type="button" class="ev-calopt" data-cal="ics"><span class="ev-calic a"><i class="ti ti-brand-apple" aria-hidden="true"></i></span><span><b>Apple Calendar or other</b><small>Downloads a calendar file</small></span></button>'+
+    '<p class="ev-calnote"></p>';
+  cmBg.className='ev-calbg';cmBg.hidden=true;document.body.appendChild(cmBg);document.body.appendChild(cm);
+  function closeCal(){if(cm.hidden)return;cm.hidden=true;cmBg.hidden=true;if(cmBtn)cmBtn.focus({preventScroll:true})}
+  function openCal(btn,list,name){
+    cmList=list;cmName=name;cmBtn=btn;var multi=list.length>1,s=list[0],z=Z();
+    $('.ev-calsub',cm).textContent=multi?list.length+' sessions':(s.label+' · '+rel(s.t,z)+', '+hm(s.t,z)+' '+abbr(s.t,z));
+    $$('a.ev-calopt',cm).forEach(function(a){a.hidden=multi;if(!multi)a.href=calUrl(a.dataset.cal,s)});
+    var ics=$('[data-cal=ics]',cm);$('b',ics).textContent=multi?'Download all '+list.length+' sessions':'Apple Calendar or other';
+    $('small',ics).textContent=multi?'One file for Google, Outlook or Apple Calendar':'Downloads a calendar file';
+    $('.ev-calnote',cm).textContent=multi?'Google and Outlook links add one session at a time. Use the "Calendar" button on any session to add it directly.':'Your calendar shows the start time in your own time zone.';
+    cm.hidden=false;
+    var mob=window.matchMedia('(max-width:820px)').matches;cmBg.hidden=!mob;
+    if(mob){cm.style.top='';cm.style.left=''}else{
+      var r=btn.getBoundingClientRect(),w=cm.offsetWidth,h=cm.offsetHeight,left=Math.min(Math.max(12,r.right-w),window.innerWidth-w-12),top=r.bottom+8;
+      if(top+h>window.innerHeight-12&&r.top-h-8>12)top=r.top-h-8;
+      cm.style.left=(left+window.scrollX)+'px';cm.style.top=(top+window.scrollY)+'px';}
+    var first=$('.ev-calopt:not([hidden])',cm);if(first)first.focus({preventScroll:true});
+  }
+  cm.addEventListener('click',function(e){
+    if(e.target.closest('.ev-calx')){closeCal();return}
+    var o=e.target.closest('.ev-calopt');if(!o)return;
+    if(o.dataset.cal==='ics')dlIcs(cmList,cmName);
+    setTimeout(closeCal,50);
+  });
+  cmBg.addEventListener('click',closeCal);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeCal()});
+  window.addEventListener('resize',closeCal);
   document.addEventListener('click',function(e){
-    var b=e.target.closest('[data-ics]');if(!b)return;
+    var b=e.target.closest('[data-ics]');
+    if(!b){if(!cm.hidden&&!cm.contains(e.target))closeCal();return}
+    e.preventDefault();
+    if(!cm.hidden&&cmBtn===b){closeCal();return}
     var k=b.dataset.ics,now=Date.now(),list=k==='all'?S.filter(function(s){return s.end>now}):k==='next'?[nextSes(now)].filter(Boolean):k==='final'?S.slice(-1):[S[+k]];
-    if(list.length)dlIcs(list,E.slug+(k==='all'?'-remaining-sessions':k==='final'?'-final':'-'+list[0].id));
+    if(list.length)openCal(b,list,E.slug+(k==='all'?'-remaining-sessions':k==='final'?'-final':'-'+list[0].id));
   });
 
   // ---- your cities
