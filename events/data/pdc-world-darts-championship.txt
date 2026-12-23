@@ -1,0 +1,252 @@
+# ============================================================
+# PDC World Darts Championship 2026/27 — fixtures and results
+# ============================================================
+# This is the ONLY file you need to edit to update the page.
+# Save it and push it; the page reads it every time it loads.
+#
+# HOW TO WRITE A MATCH (one per line, under its session):
+#   Not played yet:   Littler v Kist
+#   Result:           Littler 3-0 Kist      (score in sets, first-named player first)
+#   Extra detail:     Littler 3-0 Kist | Average 106.2   (anything after | shows under the match)
+#
+# SESSIONS: [YYYY-MM-DD afternoon], [YYYY-MM-DD evening] or [2027-01-03 final]
+#   Dates are UK dates. Leave a session empty if its matches aren't known yet.
+#
+# PLAYERS: name | flag | photo | captain | full name   (everything after the name is optional)
+#   flag  = flag code, e.g. gb-eng, gb-sct, gb-wls, gb-nir, nl, de, be, ie, au, us
+#   photo = file name inside /events/players/ (e.g. littler.webp). Only use photos you have the rights to.
+#   Use exactly the same spelling for a player here and in the matches.
+#
+# Lines starting with # are notes and are ignored.
+
+updated: 23 Dec 2026, 12:30 IST
+
+[players]
+Littler | gb-eng
+Kist | nl
+Cullen | gb-eng
+Hopp | de
+de Graaf | se
+Williams | gb-eng
+de Zwaan | nl
+Menzies | gb-sct
+Rydz | gb-eng
+Nijman | nl
+van den Herik | nl
+Kuivenhoven | nl
+Sevada | us
+Zonneveld | nl
+Wade | gb-eng
+Greaves | gb-eng
+Clemens | de
+White | gb-eng
+Scutt | gb-eng
+Gilding | gb-eng
+Lok Yin Lee | hk
+Dobey | gb-eng
+Dekker | nl
+Razma | lv
+Nebrida | ph
+Wenig | de
+Pruim | nl
+van Veen | nl
+Anderson | gb-sct
+van der Velde | nl
+Huybrechts | be
+Muramatsu | jp
+Cross | gb-eng
+Rodriguez | at
+M. Smith | gb-eng
+Hood | gb-eng
+Gurney | gb-nir
+Borbely | hu
+Soutar | gb-sct
+Merkx | nl
+Searle | gb-eng
+Reyes | es
+Clayton | gb-wls
+Heta | au
+Bialecki | pl
+Perez | ph
+Owen | gb-wls
+Doets | nl
+Rock | gb-nir
+Gawlas | cz
+Sedlacek | cz
+Munyua | ke
+van Barneveld | nl
+Humphries | gb-eng
+Springer | de
+Suljovic | at
+Kosters | nl
+Edhouse | gb-eng
+Labanauskas | lt
+van Duijvenbode | nl
+Bunting | gb-eng
+Sakai | jp
+Brooks | gb-eng
+Krohne | de
+Wattimena | nl
+Price | gb-wls
+Evans | gb-eng
+Dolan | gb-nir
+Arihara | jp
+Joyce | gb-eng
+Wright | gb-sct
+Schindler | de
+Vandenbogaerde | be
+Mansell | gb-nir
+Barry | ie
+Sherrock | gb-eng
+van Gerwen | nl
+Marques | pt
+O'Connor | ie
+Wen | cn
+Veenstra | nl
+Leung | hk
+Chisnall | gb-eng
+Ashton | gb-eng
+Ratajski | pl
+Noppert | nl
+De Decker | be
+Kumar | in
+Pietreczko | de
+Aspinall | gb-eng
+van Schie | nl
+Woodhouse | gb-eng
+
+[2026-12-11 evening]
+Cullen 3-1 Morris
+Hopp 3-2 Ritchie
+Littler 3-0 Kist
+de Graaf 3-0 Fidler
+
+[2026-12-12 afternoon]
+Williams 3-0 de Zwaan
+Menzies 0-3 Drayton
+Rydz 3-0 Baysal
+Nijman 3-2 van den Herik
+
+[2026-12-12 evening]
+Kuivenhoven 1-3 Sevada
+Zonneveld 3-0 Mawson
+Wade 0-3 Greaves
+Clemens 3-2 Cuming
+
+[2026-12-13 afternoon]
+White 3-0 Kam Weng Cheng
+Scutt 3-1 Wilson
+Gilding 3-0 Lok Yin Lee
+Dobey 2-3 Dekker
+
+[2026-12-13 evening]
+Razma 1-3 Nebrida
+Wenig 3-0 Pruim
+van Veen 3-0 Krueger
+Anderson 3-0 van der Velde
+
+[2026-12-14 afternoon]
+Huybrechts 0-3 Muramatsu
+Cross 3-0 Coulson
+R. Smith 3-1 Rodriguez
+M. Smith 3-0 Klinge
+
+[2026-12-14 evening]
+Hood 3-1 Larsson
+Gurney 3-0 Borbely
+Soutar 3-0 Merkx
+Searle 3-2 Sykes
+
+[2026-12-15 afternoon]
+Reyes 1-3 Self
+Hurrell 2-3 Manby
+Clayton 2-3 Hunt
+Heta 3-2 Ostlund
+
+[2026-12-15 evening]
+Bialecki 1-3 Perez
+Owen 3-0 Cameron
+Doets 3-0 Herberg
+Rock 1-3 Gawlas
+
+[2026-12-16 afternoon]
+Sedlacek 3-0 Munyua
+van Barneveld 3-1 Hayter
+Humphries 3-0 Bates
+Springer 3-2 Bissell
+
+[2026-12-16 evening]
+Suljovic 3-0 Kosters
+Edhouse 3-1 Labanauskas
+van Duijvenbode 3-1 van Staden
+Bunting 3-0 Sakai
+
+[2026-12-17 evening]
+Brooks v Krohne
+Wattimena v Salate
+Price v R. Smith
+Evans 1-3 Pilgrim
+
+[2026-12-18 afternoon]
+Dolan v Arihara
+Joyce 3-2 Weber
+Wright v Coates
+Schindler v Vandenbogaerde
+
+[2026-12-18 evening]
+Mansell 0-3 Crabtree
+Barry 3-1 Sherrock
+van Gerwen 3-0 Marques
+O'Connor v Wen
+
+[2026-12-19 afternoon]
+Veenstra 0-3 Leung
+Chisnall v Ashton
+Ratajski v Long
+Noppert v Hall
+
+[2026-12-19 evening]
+De Decker v Kumar
+Pietreczko v Klose
+Aspinall v van Schie
+Woodhouse v Robb
+
+[2026-12-20 afternoon]
+
+[2026-12-20 evening]
+
+[2026-12-21 afternoon]
+
+[2026-12-21 evening]
+
+[2026-12-22 afternoon]
+
+[2026-12-22 evening]
+
+[2026-12-23 afternoon]
+
+[2026-12-23 evening]
+
+[2026-12-27 afternoon]
+
+[2026-12-27 evening]
+
+[2026-12-28 afternoon]
+
+[2026-12-28 evening]
+
+[2026-12-29 afternoon]
+
+[2026-12-29 evening]
+
+[2026-12-30 afternoon]
+
+[2026-12-30 evening]
+
+[2027-01-01 afternoon]
+
+[2027-01-01 evening]
+
+[2027-01-02 evening]
+
+[2027-01-03 final]

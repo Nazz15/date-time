@@ -91,50 +91,108 @@
       var dd=$('.d',cd);if(dd)dd.classList.toggle('hide',v[0]===0);
       var lab=$('#ev-cdl');if(lab)lab.textContent=live?'Session ends in about':done?'':'Starts in';}
     var nx=n;
-    $$('.ev-ses').forEach(function(r){var s=S[+r.dataset.i],k=st(s,now);
+    $$('.ev-ses').forEach(function(r){var s=S[+r.dataset.i],k=st(s,now),rw=rel3(s.t,z);
       r.classList.toggle('past',k==='done');r.classList.toggle('now',k==='live');
-      var p=$('[data-stp]',r);if(p){var res=+r.dataset.res||0;
-        p.className='ev-stp'+(k==='live'?' live':k==='done'?' done':s===nx?' soon':'');
-        p.textContent=k==='live'?'Live now':k==='done'?(res?'Finished · '+res+' result'+(res>1?'s':''):'Finished'):s===nx?'Next up':''}});
-    if(lastMin!==Math.floor(now/60000)){lastMin=Math.floor(now/60000);counts();filter()}
+      var p=$('[data-stp]',r);if(p){var res=+r.dataset.res||0,rs=res?' · '+res+' result'+(res>1?'s':''):'';
+        p.className='ev-stp'+(k==='live'?' live':k==='done'?' done':s===nx?' soon':rw?' today':'');
+        p.textContent=k==='live'?'Live now':k==='done'?(rw==='Yesterday'||rw==='Today'?'Finished '+rw.toLowerCase():'Finished')+rs:s===nx?'Next up'+(rw?' · '+rw:''):rw}});
+    if(lastMin!==Math.floor(now/60000)){lastMin=Math.floor(now/60000);if(lastDay&&lastDay!==ymd(now,z))regroup();counts();filter()}
   }
   var lastMin=-1;
 
-  // ---- schedule (pre-rendered in venue time; upgraded here)
+  // ---- players + results file (events/data/<slug>.txt) — mirrors gen_results.py
+  var P=E.players||{},lastTxt=null;
+  var PAL=['#1E5EFF','#0D2240','#13A04A','#E2232A','#7A4BD1','#00A6A6','#C46A00','#2F4A7A'];
+  function initials(n){var c=n.split(/[\s.\-']+/).filter(function(w){return w&&w[0]!==w[0].toLowerCase()}).map(function(w){return w[0]}).join('');return (c.slice(0,2)||n.slice(0,1)).toUpperCase()}
+  function colour(n){var s=0;for(var i=0;i<n.length;i++)s+=n.charCodeAt(i);return PAL[s%PAL.length]}
+  function avatar(n){var p=P[n]||{},ph=p.photo||'',src=ph?(ph.indexOf('/')>-1?ph:'/events/players/'+ph):'',tip=(p.full||n)+(p.captain?' (captain: '+p.captain+')':'');
+    var inner=src?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async">':'<i style="background:'+colour(n)+'">'+esc(initials(n))+'</i>';
+    return '<span class="av" title="'+esc(tip)+'">'+inner+(p.flag?'<span class="fi fi-'+esc(p.flag)+'" aria-hidden="true"></span>':'')+'</span>'}
+  function matchLi(m){var a=m.a,b=m.b;
+    if(m.sa==null)return '<li data-m class="mt"><span class="pl a">'+avatar(a)+'<b>'+esc(a)+'</b></span><span class="vs">vs</span><span class="pl b"><b>'+esc(b)+'</b>'+avatar(b)+'</span></li>';
+    var wa=m.sa>m.sb;
+    return '<li data-m class="mt res"><span class="pl a '+(wa?'win':'lose')+'">'+avatar(a)+'<b>'+esc(a)+'</b></span><span class="sc" aria-label="'+m.sa+' to '+m.sb+'">'+m.sa+'<i>–</i>'+m.sb+'</span><span class="pl b '+(wa?'lose':'win')+'"><b>'+esc(b)+'</b>'+avatar(b)+'</span>'+(m.d?'<span class="dt">'+esc(m.d)+'</span>':'')+'</li>'}
+  function plain(m){return m.sa==null?m.a+' v '+m.b:m.a+' '+m.sa+'-'+m.sb+' '+m.b}
+  function parseTxt(txt){
+    var out={updated:'',players:{},sessions:{}},sec=null,HDR=/^\[\s*(\d{4}-\d{2}-\d{2})\s+([A-Za-z]+)\s*\]$/,RES=/^(.+?)\s+(\d+)\s*-\s*(\d+)\s+(.+?)(?:\s*\|\s*(.*))?$/,FIX=/^(.+?)\s+(?:v|vs|vs\.)\s+(.+)$/i;
+    txt.replace(/\r/g,'').split('\n').forEach(function(raw){
+      if(/^\s*#/.test(raw))return;var line=raw.split('#')[0].trim();if(!line)return;var low=line.toLowerCase(),m;
+      if(low.indexOf('updated:')===0){out.updated=line.slice(8).trim();return}
+      if(low==='[players]'){sec='players';return}
+      if((m=HDR.exec(line))){sec=m[1]+'-'+m[2][0].toLowerCase();out.sessions[sec]=out.sessions[sec]||[];return}
+      if(sec==='players'){var p=line.split('|').map(function(x){return x.trim()});out.players[p[0]]={flag:(p[1]||'').toLowerCase(),photo:p[2]||'',captain:p[3]||'',full:p[4]||''};return}
+      if(!sec)return;
+      if((m=RES.exec(line))){out.sessions[sec].push({a:m[1].trim(),b:m[4].trim(),sa:+m[2],sb:+m[3],d:(m[5]||'').trim()});return}
+      if((m=FIX.exec(line)))out.sessions[sec].push({a:m[1].trim(),b:m[2].trim()});
+    });
+    return out}
+  var SES=$$('.ev-ses'),byId={};SES.forEach(function(r){byId[S[+r.dataset.i].id]=r});
+  function applyData(d){
+    Object.keys(d.players).forEach(function(k){P[k]=d.players[k]});
+    Object.keys(d.sessions).forEach(function(id){var list=d.sessions[id],r=byId[id];if(!r){if(window.console)console.warn('Results file: no session called',id);return}
+      if(!list.length)return;var i=+r.dataset.i;S[i].matches=list.map(plain);
+      var ul=$('.ev-m',r);if(ul)ul.innerHTML=list.map(matchLi).join('');
+      r.dataset.res=list.filter(function(m){return m.sa!=null}).length});
+    var u=$('#ev-updt');if(u&&d.updated)u.textContent=d.updated;
+  }
+  function loadData(){
+    if(!E.dataUrl||!window.fetch)return;
+    fetch(E.dataUrl,{cache:'no-cache'}).then(function(r){return r.ok?r.text():Promise.reject(r.status)}).then(function(t){
+      if(t===lastTxt)return;lastTxt=t;applyData(parseTxt(t));renderSched();regroup();counts();filter();tick();
+    }).catch(function(e){if(window.console)console.warn('Results file not loaded',e)});
+  }
+
+  // ---- schedule: times in the visitor's zone, grouped by THEIR date, with Today / Tomorrow / Yesterday
+  function rel3(t,z){var a=ymd(t,z),n=Date.now();return a===ymd(n,z)?'Today':a===ymd(n+864e5,z)?'Tomorrow':a===ymd(n-864e5,z)?'Yesterday':''}
   function renderSched(){
     var z=Z(),others=cities.filter(function(c){return c.tz!==z}).slice(0,4);
-    $$('.ev-ses').forEach(function(r){
+    SES.forEach(function(r){
       var s=S[+r.dataset.i],w=watch(s.t,z);
       $('.ev-lt',r).textContent=hm(s.t,z);
-      var vd=ymd(s.t,E.venue.tz)!==ymd(s.t,z);
-      $('.ev-ld',r).textContent=(mode==='venue'?'GMT':abbr(s.t,z))+(vd?' · '+day(s.t,z):'');
-      $('.ev-vt',r).textContent=mode==='venue'?s.fmt+' · '+(s.desc||(s.n+(s.n===1?' match':' matches'))):(hm(s.t,E.venue.tz)+' in '+E.venue.city+' · '+WL[w]+' for you');
+      $('.ev-ld',r).textContent=abbr(s.t,z);
+      $('.ev-vt',r).textContent=mode==='venue'?s.fmt+' · '+(s.desc||(s.n+(s.n===1?' match':' matches'))):(hm(s.t,E.venue.tz)+' '+day(s.t,E.venue.tz)+' in '+E.venue.city+' · '+WL[w]+' for you');
       var pc=$('.ev-pc',r);if(pc)pc.innerHTML=others.map(function(c){var dd=ymd(s.t,c.tz)!==ymd(s.t,z);return '<span>'+(c.cc?flag(c.cc):'')+esc(short(c))+' <b>'+hm(s.t,c.tz)+'</b>'+(dd?' '+wd(s.t,c.tz):'')+'</span>'}).join('');
       r.classList.remove('w1','w2','w3');r.classList.add('w'+w);
     });
-    var cap=$('#ev-schz');if(cap)cap.textContent=mode==='venue'?'venue time ('+E.venue.city+')':short(me)+' time';
+    var cap=$('#ev-schz');if(cap)cap.textContent=mode==='venue'?E.venue.city+' time':short(me)+' time';
+  }
+  var schedBox=$('#ev-sched'),lastDay='';
+  function regroup(){
+    if(!schedBox)return;var z=Z(),groups={},order=[];
+    SES.forEach(function(r){var k=ymd(S[+r.dataset.i].t,z);if(!groups[k]){groups[k]=[];order.push(k)}groups[k].push(r)});
+    var rev=tab==='done';if(rev)order.reverse();
+    var frag=document.createDocumentFragment();
+    order.forEach(function(k){var list=rev?groups[k].slice().reverse():groups[k],s0=S[+list[0].dataset.i],rw=rel3(s0.t,z),rounds=[];
+      list.forEach(function(r){S[+r.dataset.i].rounds.forEach(function(x){var n=(E.roundNames||{})[x]||x;if(rounds.indexOf(n)<0)rounds.push(n)})});
+      var d=document.createElement('div');d.className='ev-day'+(rw?' rel-'+rw.toLowerCase():'');
+      d.innerHTML='<div class="ev-dayhd"><b>'+(rw?'<span class="ev-rel">'+rw+'</span>':'')+esc(fmt(s0.t,z,{weekday:'long',day:'numeric',month:'long'}))+'</b><span>'+esc(rounds.join(' / '))+' · '+(mode==='venue'?esc(E.venue.city)+' date':'your date')+'</span></div>';
+      list.forEach(function(r){d.appendChild(r)});frag.appendChild(d)});
+    schedBox.innerHTML='';schedBox.appendChild(frag);lastDay=ymd(Date.now(),z);
   }
   var tab=null,rd='all',q=$('#ev-q');
-  function counts(){var now=Date.now(),c={up:0,live:0,done:0,all:S.length};S.forEach(function(s){c[st(s,now)]++});
+  function kind(s,now){var k=st(s,now);return {k:k,today:k==='live'||ymd(s.t,Z())===ymd(now,Z())}}
+  function counts(){var now=Date.now(),c={today:0,up:0,done:0,all:S.length};S.forEach(function(s){var x=kind(s,now);if(x.today)c.today++;if(x.k==='up')c.up++;if(x.k==='done')c.done++});
     $$('#ev-tabs button').forEach(function(b){var n=$('.n',b);if(!n){n=document.createElement('span');n.className='n';b.appendChild(n)}n.textContent=c[b.dataset.st]});
-    if(tab===null){tab=c.live?'live':c.up?'up':'done';tabUpd()}}
+    if(tab===null){tab=c.today?'today':c.up?'up':'done';tabUpd();regroup()}}
   function tabUpd(){$$('#ev-tabs button').forEach(function(b){var on=b.dataset.st===tab;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)})}
-  var EMPTY={up:'No upcoming sessions. The tournament has finished, so check the Completed tab for results.',live:'Nothing live right now. The next session is shown at the top of the page.',done:'No finished sessions yet.',all:'No sessions match.'};
+  function nextDayTxt(){var n=nextSes(Date.now());return n?' The next session is '+rel(n.t,Z()).replace(/^Today,/,'today,').replace(/^Tomorrow,/,'tomorrow,')+' at '+hm(n.t,Z())+'.':''}
   function filter(){
     var t=(q&&q.value||'').toLowerCase().trim(),now=Date.now(),shown=0;
-    $$('.ev-day').forEach(function(d){
+    $$('.ev-day',schedBox).forEach(function(d){
       var any=0;
       $$('.ev-ses',d).forEach(function(r){
-        var s=S[+r.dataset.i],k=st(s,now),ok=(rd==='all'||s.rounds.indexOf(rd)>-1)&&(t||tab==='all'||tab===null||k===tab);
+        var s=S[+r.dataset.i],x=kind(s,now),inTab=tab==='all'||tab===null||(tab==='today'?x.today:x.k===tab);
+        var ok=(rd==='all'||s.rounds.indexOf(rd)>-1)&&(t||inTab);
         var lis=$$('.ev-m li[data-m]',r),hit=!t;
         lis.forEach(function(li){var m=t&&li.textContent.toLowerCase().indexOf(t)>-1;li.classList.toggle('hit',!!m);if(m)hit=true});
         r.style.display=ok&&hit?'':'none';if(ok&&hit)any++;
       });
       d.style.display=any?'':'none';shown+=any;
     });
+    var EMPTY={today:'No sessions today.'+nextDayTxt(),up:'No upcoming sessions. The tournament has finished, so check the Completed tab for results.',done:'No finished sessions yet.'+nextDayTxt(),all:'No sessions match.'};
     var em=$('#ev-empty');if(em){em.style.display=shown?'none':'block';em.textContent=t?'No sessions match "'+(q.value||'')+'". Players for later rounds appear once earlier rounds finish.':EMPTY[tab||'all']}
   }
-  $$('#ev-tabs button').forEach(function(b){b.addEventListener('click',function(){tab=b.dataset.st;tabUpd();filter()})});
+  $$('#ev-tabs button').forEach(function(b){b.addEventListener('click',function(){tab=b.dataset.st;tabUpd();regroup();filter()})});
   $$('#ev-rounds .ev-chip').forEach(function(c){c.addEventListener('click',function(){
     $$('#ev-rounds .ev-chip').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});
     c.classList.add('on');c.setAttribute('aria-pressed','true');rd=c.dataset.r;filter()})});
@@ -240,9 +298,11 @@
   if(bn.length&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)bn.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
     bn.forEach(function(a){var t=$(a.getAttribute('href'));if(t)io.observe(t)})}
 
-  function all(){renderSched();tick();renderCmp();filter()}
+  function all(){renderSched();regroup();tick();renderCmp();filter()}
   // nav.js 24h / AM-PM button calls onFmtChange()
   var prevFmt=window.onFmtChange;window.onFmtChange=function(){if(typeof prevFmt==='function')prevFmt();all();vtick()};
-  segUpd();all();vtick();
+  segUpd();all();vtick();loadData();
   setInterval(function(){tick();vtick()},1000);
+  setInterval(loadData,5*60*1000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)loadData()});
 })();

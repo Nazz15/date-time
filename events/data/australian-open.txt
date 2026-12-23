@@ -1,0 +1,83 @@
+# ============================================================
+# Australian Open 2027 — fixtures and results
+# ============================================================
+# This is the ONLY file you need to edit to update the page.
+# Save it and push it; the page reads it every time it loads.
+#
+# HOW TO WRITE A MATCH (one per line, under its session):
+#   Not played yet:   Sinner v Shelton
+#   Result:           Sinner 3-1 Shelton | 6-3 4-6 6-2 7-6(4)
+#                     (sets won first; the set scores after | are optional)
+#   Retirement:       Sinner 1-0 Shelton | 6-3 2-0 ret.
+#   Walkover:         Sinner 1-0 Shelton | Walkover
+#   Add (W) or (M) to a name if it helps, e.g. Rybakina (W) — but use the same spelling everywhere.
+#
+# SESSIONS: [YYYY-MM-DD day] or [YYYY-MM-DD night]. Dates are Melbourne dates.
+#   Leave a session empty until its order of play is out (usually the evening before).
+#
+# PLAYERS: name | flag | photo | captain | full name   (everything after the name is optional)
+#   flag  = flag code, e.g. es, it, us, au, gb, kz, by, pl, de, rs
+#   photo = file name inside /events/players/ (e.g. sinner.webp). Only use photos you have the rights to.
+#   Example:  Sinner | it | sinner.webp | | Jannik Sinner
+#
+# Lines starting with # are notes and are ignored.
+
+updated: 23 Dec 2026, 12:30 IST
+
+[players]
+# Alcaraz | es | | | Carlos Alcaraz
+# Rybakina | kz | | | Elena Rybakina
+
+[2027-01-17 day]   # Day session · Round 1
+
+[2027-01-17 night]   # Night session · Round 1
+
+[2027-01-18 day]   # Day session · Round 1
+
+[2027-01-18 night]   # Night session · Round 1
+
+[2027-01-19 day]   # Day session · Round 1
+
+[2027-01-19 night]   # Night session · Round 1
+
+[2027-01-20 day]   # Day session · Round 2
+
+[2027-01-20 night]   # Night session · Round 2
+
+[2027-01-21 day]   # Day session · Round 2
+
+[2027-01-21 night]   # Night session · Round 2
+
+[2027-01-22 day]   # Day session · Round 3
+
+[2027-01-22 night]   # Night session · Round 3
+
+[2027-01-23 day]   # Day session · Round 3
+
+[2027-01-23 night]   # Night session · Round 3
+
+[2027-01-24 day]   # Day session · Round 4
+
+[2027-01-24 night]   # Night session · Round 4
+
+[2027-01-25 day]   # Day session · Round 4
+
+[2027-01-25 night]   # Night session · Round 4
+
+[2027-01-26 day]   # Day session · Quarter-finals
+
+[2027-01-26 night]   # Night session · Quarter-finals
+
+[2027-01-27 day]   # Day session · Quarter-finals
+
+[2027-01-27 night]   # Night session · Quarter-finals
+
+[2027-01-28 night]   # Night session · Women's semi-finals
+
+[2027-01-29 day]   # Day session · Men's semi-final
+
+[2027-01-29 night]   # Night session · Men's semi-final
+
+[2027-01-30 night]   # Women's singles final
+
+[2027-01-31 night]   # Men's singles final
