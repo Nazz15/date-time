@@ -1,0 +1,234 @@
+# ============================================================
+# Rugby World Cup 2027 (Australia) — fixtures and results
+# ============================================================
+# Headers are the date and kick-off in SYDNEY time (AEST/AEDT), so every match has a
+# unique header even when the stadium is in Perth or Brisbane. The note above each header
+# gives the local kick-off. Don't change the headers.
+#
+# HOW TO WRITE A MATCH (home team first):
+#   Not played yet:   Australia v Hong Kong China
+#   Result:           Australia 52-10 Hong Kong China | Bonus: Australia
+#   Knockouts:        add the teams once known, e.g.  England v Argentina
+#
+# TEAMS: name | flag | photo | captain | full name
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Australia | au
+Hong Kong China | hk
+New Zealand | nz
+Chile | cl
+South Africa | za
+Italy | it
+Georgia | ge
+Romania | ro
+Fiji | fj
+Spain | es
+Argentina | ar
+Canada | ca
+Scotland | gb-sct
+Uruguay | uy
+Ireland | ie
+Portugal | pt
+France | fr
+USA | us
+Japan | jp
+Samoa | ws
+Wales | gb-wls
+Zimbabwe | zw
+England | gb-eng
+Tonga | to
+
+# Pool A: Australia v Hong Kong China — Perth Stadium, Perth (18:45 local)
+[2027-10-01 20:45]
+Australia v Hong Kong China
+
+# Pool F: Wales v Zimbabwe — Adelaide Oval, Adelaide (12:15 local)
+[2027-10-02 12:45]
+Wales v Zimbabwe
+
+# Pool A: New Zealand v Chile — Perth Stadium, Perth (13:15 local)
+[2027-10-02 15:15]
+New Zealand v Chile
+
+# Pool E: France v USA — Docklands Stadium, Melbourne (17:45 local)
+[2027-10-02 17:45]
+France v USA
+
+# Pool F: England v Tonga — Brisbane Stadium, Brisbane (20:15 local)
+[2027-10-02 20:15]
+England v Tonga
+
+# Pool E: Japan v Samoa — Newcastle Stadium, Newcastle (12:15 local)
+[2027-10-03 12:15]
+Japan v Samoa
+
+# Pool B: South Africa v Italy — Adelaide Oval, Adelaide (14:15 local)
+[2027-10-03 14:45]
+South Africa v Italy
+
+# Pool D: Scotland v Uruguay — Docklands Stadium, Melbourne (17:15 local)
+[2027-10-03 17:15]
+Scotland v Uruguay
+
+# Pool B: Georgia v Romania — North Queensland Stadium, Townsville (20:15 local)
+[2027-10-03 21:15]
+Georgia v Romania
+
+# Pool C: Fiji v Spain — Newcastle Stadium, Newcastle (14:15 local)
+[2027-10-04 14:15]
+Fiji v Spain
+
+# Pool D: Ireland v Portugal — Sydney Football Stadium, Sydney (17:15 local)
+[2027-10-04 17:15]
+Ireland v Portugal
+
+# Pool C: Argentina v Canada — Brisbane Stadium, Brisbane (18:45 local)
+[2027-10-04 19:45]
+Argentina v Canada
+
+# Pool F: Wales v Tonga — Docklands Stadium, Melbourne (18:15 local)
+[2027-10-08 18:15]
+Wales v Tonga
+
+# Pool F: England v Zimbabwe — Adelaide Oval, Adelaide (20:15 local)
+[2027-10-08 20:45]
+England v Zimbabwe
+
+# Pool E: USA v Samoa — Perth Stadium, Perth (12:15 local)
+[2027-10-09 15:15]
+USA v Samoa
+
+# Pool A: Australia v New Zealand — Stadium Australia, Sydney (17:10 local)
+[2027-10-09 17:10]
+Australia v New Zealand
+
+# Pool E: France v Japan — Brisbane Stadium, Brisbane (18:45 local)
+[2027-10-09 19:45]
+France v Japan
+
+# Pool A: Chile v Hong Kong China — North Queensland Stadium, Townsville (20:15 local)
+[2027-10-09 21:15]
+Chile v Hong Kong China
+
+# Pool C: Fiji v Canada — Adelaide Oval, Adelaide (12:15 local)
+[2027-10-10 12:45]
+Fiji v Canada
+
+# Pool C: Argentina v Spain — Docklands Stadium, Melbourne (15:15 local)
+[2027-10-10 15:15]
+Argentina v Spain
+
+# Pool B: South Africa v Georgia — Brisbane Stadium, Brisbane (16:45 local)
+[2027-10-10 17:45]
+South Africa v Georgia
+
+# Pool D: Ireland v Scotland — Perth Stadium, Perth (17:45 local)
+[2027-10-10 20:45]
+Ireland v Scotland
+
+# Pool D: Uruguay v Portugal — Newcastle Stadium, Newcastle (17:15 local)
+[2027-10-11 17:15]
+Uruguay v Portugal
+
+# Pool B: Italy v Romania — Sydney Football Stadium, Sydney (19:45 local)
+[2027-10-11 19:45]
+Italy v Romania
+
+# Pool A: New Zealand v Hong Kong China — Docklands Stadium, Melbourne (17:15 local)
+[2027-10-15 17:15]
+New Zealand v Hong Kong China
+
+# Pool E: Japan v USA — Adelaide Oval, Adelaide (20:00 local)
+[2027-10-15 20:30]
+Japan v USA
+
+# Pool F: Tonga v Zimbabwe — North Queensland Stadium, Townsville (20:15 local)
+[2027-10-15 21:15]
+Tonga v Zimbabwe
+
+# Pool C: Argentina v Fiji — Adelaide Oval, Adelaide (13:15 local)
+[2027-10-16 13:45]
+Argentina v Fiji
+
+# Pool A: Australia v Chile — Brisbane Stadium, Brisbane (15:10 local)
+[2027-10-16 16:10]
+Australia v Chile
+
+# Pool F: England v Wales — Stadium Australia, Sydney (19:45 local)
+[2027-10-16 19:45]
+England v Wales
+
+# Pool C: Spain v Canada — North Queensland Stadium, Townsville (20:15 local)
+[2027-10-16 21:15]
+Spain v Canada
+
+# Pool B: Italy v Georgia — Newcastle Stadium, Newcastle (12:15 local)
+[2027-10-17 12:15]
+Italy v Georgia
+
+# Pool D: Ireland v Uruguay — Docklands Stadium, Melbourne (14:45 local)
+[2027-10-17 14:45]
+Ireland v Uruguay
+
+# Pool D: Scotland v Portugal — Brisbane Stadium, Brisbane (16:15 local)
+[2027-10-17 17:15]
+Scotland v Portugal
+
+# Pool E: France v Samoa — Sydney Football Stadium, Sydney (19:45 local)
+[2027-10-17 19:45]
+France v Samoa
+
+# Pool B: South Africa v Romania — Perth Stadium, Perth (19:15 local)
+[2027-10-17 22:15]
+South Africa v Romania
+
+# Round of 16: Runners-up Pool C v Runners-up Pool F — Sydney Football Stadium, Sydney (14:15 local)
+[2027-10-23 14:15]
+
+# Round of 16: Winners Pool A v 3rd Pool C/E/F — Brisbane Stadium, Brisbane (15:45 local)
+[2027-10-23 16:45]
+
+# Round of 16: Winners Pool E v Runners-up Pool D — Docklands Stadium, Melbourne (19:15 local)
+[2027-10-23 19:15]
+
+# Round of 16: Winners Pool B v 3rd Pool D/E/F — Perth Stadium, Perth (18:45 local)
+[2027-10-23 21:45]
+
+# Round of 16: Winners Pool C v 3rd Pool A/E/F — Sydney Football Stadium, Sydney (14:15 local)
+[2027-10-24 14:15]
+
+# Round of 16: Winners Pool D v 3rd Pool B/E/F — Docklands Stadium, Melbourne (16:45 local)
+[2027-10-24 16:45]
+
+# Round of 16: Runners-up Pool A v Runners-up Pool E — Brisbane Stadium, Brisbane (18:15 local)
+[2027-10-24 19:15]
+
+# Round of 16: Winners Pool F v Runners-up Pool B — Perth Stadium, Perth (18:45 local)
+[2027-10-24 21:45]
+
+# Quarter-finals: Quarter-final: Winner R16 2 v Winner R16 4 — Stadium Australia, Sydney (16:45 local)
+[2027-10-30 16:45]
+
+# Quarter-finals: Quarter-final: Winner R16 1 v Winner R16 3 — Brisbane Stadium, Brisbane (18:45 local)
+[2027-10-30 19:45]
+
+# Quarter-finals: Quarter-final: Winner R16 5 v Winner R16 6 — Brisbane Stadium, Brisbane (16:00 local)
+[2027-10-31 17:00]
+
+# Quarter-finals: Quarter-final: Winner R16 7 v Winner R16 8 — Stadium Australia, Sydney (20:00 local)
+[2027-10-31 20:00]
+
+# Semi-finals: Semi-final 1 — Stadium Australia, Sydney (20:00 local)
+[2027-11-05 20:00]
+
+# Semi-finals: Semi-final 2 — Stadium Australia, Sydney (20:00 local)
+[2027-11-06 20:00]
+
+# Bronze final: Bronze final — Stadium Australia, Sydney (19:45 local)
+[2027-11-12 19:45]
+
+# Final: Final — Stadium Australia, Sydney (20:00 local)
+[2027-11-13 20:00]

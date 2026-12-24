@@ -1,13 +1,14 @@
 # ============================================================
 # FIFA Women's World Cup Brazil 2027 — fixtures and results
 # ============================================================
-# Headers are the match date in Brazil (Brasília time). Don't change them.
+# Headers are the date and kick-off in Brazil (Brasília time). Don't change them.
+# Two matches share a header when they kick off at the same time: write both under it.
 #
 # HOW TO WRITE A MATCH (one per line, under its date):
 #   Not played yet:   England v Morocco
 #   Result:           England 2-0 Morocco
 #   Penalties etc.:   Spain 1-1 England | Spain win 4-3 on penalties   (shoot-out winner first)
-# Knockout dates have no matches yet: add them as the teams are known.
+# Knockout matches: add the teams under their header as they're known.
 # When the three play-off places are decided (Feb–Mar 2027), replace e.g. "Austria/El Salvador"
 # with the winner everywhere in this file and add them under [players].
 #
@@ -50,125 +51,218 @@ Philippines | ph
 Ireland | ie
 Sweden | se
 
-# Thu 24 Jun — Group A
+# Group A: Brazil v New Zealand — Estádio do Maracanã, Rio de Janeiro
 [2027-06-24 16:00]
 Brazil v New Zealand
 
-# Fri 25 Jun — Group A, Group B, Group B
-[2027-06-25 matches]
-North Korea v Austria/El Salvador
-England v Morocco
+# Group B: Colombia v Denmark — Estádio Nacional, Brasília
+[2027-06-25 13:00]
 Colombia v Denmark
 
-# Sat 26 Jun — Group C, Group C, Group D, Group D
-[2027-06-26 matches]
-Spain v Australia
-Malawi v Argentina
-Canada v China
+# Group B: England v Morocco — Arena Corinthians, São Paulo
+[2027-06-25 16:00]
+England v Morocco
+
+# Group A: North Korea v Austria/El Salvador — Arena Fonte Nova, Salvador
+[2027-06-25 20:00]
+North Korea v Austria/El Salvador
+
+# Group D: Italy v Venezuela/South Africa — Castelão, Fortaleza
+[2027-06-26 12:30]
 Italy v Venezuela/South Africa
 
-# Sun 27 Jun — Group E, Group E, Group F, Group F
-[2027-06-27 matches]
+# Group C: Spain v Australia — Mineirão, Belo Horizonte
+[2027-06-26 15:00]
+Spain v Australia
+
+# Group C: Malawi v Argentina — Beira-Rio, Porto Alegre
+[2027-06-26 18:00]
+Malawi v Argentina
+
+# Group D: Canada v China — Estádio do Maracanã, Rio de Janeiro
+[2027-06-26 21:00]
+Canada v China
+
+# Group E: Germany v Haiti/Ghana — Arena de Pernambuco, Recife
+[2027-06-27 12:30]
 Germany v Haiti/Ghana
-South Korea v Norway
+
+# Group F: France v Iceland — Arena Fonte Nova, Salvador
+[2027-06-27 15:00]
 France v Iceland
+
+# Group F: Cameroon v Jamaica — Arena Corinthians, São Paulo
+[2027-06-27 18:00]
 Cameroon v Jamaica
 
-# Mon 28 Jun — Group G, Group G, Group H
-[2027-06-28 matches]
-Japan v Mexico
+# Group E: South Korea v Norway — Estádio Nacional, Brasília
+[2027-06-27 21:00]
+South Korea v Norway
+
+# Group G: Netherlands v Algeria — Castelão, Fortaleza
+[2027-06-28 15:00]
 Netherlands v Algeria
+
+# Group G: Japan v Mexico — Mineirão, Belo Horizonte
+[2027-06-28 18:00]
+Japan v Mexico
+
+# Group H: United States v Philippines — Beira-Rio, Porto Alegre
+[2027-06-28 21:00]
 United States v Philippines
 
-# Tue 29 Jun — Group H, Group A, Group A
-[2027-06-29 matches]
-Ireland v Sweden
+# Group A: Austria/El Salvador v New Zealand — Arena de Pernambuco, Recife
+[2027-06-29 13:00]
 Austria/El Salvador v New Zealand
+
+# Group H: Ireland v Sweden — Arena Fonte Nova, Salvador
+[2027-06-29 16:00]
+Ireland v Sweden
+
+# Group A: Brazil v North Korea — Arena Corinthians, São Paulo
+[2027-06-29 20:00]
 Brazil v North Korea
 
-# Wed 30 Jun — Group B, Group B, Group C
-[2027-06-30 matches]
-England v Colombia
+# Group B: Denmark v Morocco — Beira-Rio, Porto Alegre
+[2027-06-30 15:00]
 Denmark v Morocco
+
+# Group B: England v Colombia — Mineirão, Belo Horizonte
+[2027-06-30 18:00]
+England v Colombia
+
+# Group C: Argentina v Australia — Estádio do Maracanã, Rio de Janeiro
+[2027-06-30 21:00]
+Argentina v Australia
+
+# Group C: Spain v Malawi — Estádio Nacional, Brasília
+[2027-07-01 14:00]
 Spain v Malawi
 
-# Thu 1 Jul — Group C, Group D, Group D
-[2027-07-01 matches]
-Argentina v Australia
+# Group D: Canada v Italy — Arena Corinthians, São Paulo
+[2027-07-01 17:00]
 Canada v Italy
+
+# Group D: Venezuela/South Africa v China — Arena de Pernambuco, Recife
+[2027-07-01 20:00]
 Venezuela/South Africa v China
 
-# Fri 2 Jul — Group E, Group E, Group F
-[2027-07-02 matches]
-Germany v South Korea
-Norway v Haiti/Ghana
-France v Cameroon
-
-# Sat 3 Jul — Group F, Group G, Group G
-[2027-07-03 matches]
+# Group F: Jamaica v Iceland — Mineirão, Belo Horizonte
+[2027-07-02 13:00]
 Jamaica v Iceland
-Japan v Netherlands
+
+# Group E: Germany v South Korea — Castelão, Fortaleza
+[2027-07-02 16:00]
+Germany v South Korea
+
+# Group E: Norway v Haiti/Ghana — Arena Fonte Nova, Salvador
+[2027-07-02 19:00]
+Norway v Haiti/Ghana
+
+# Group G: Algeria v Mexico — Arena de Pernambuco, Recife
+[2027-07-03 13:00]
 Algeria v Mexico
 
-# Sun 4 Jul — Group H, Group H, Group A, Group A
-[2027-07-04 matches]
-United States v Ireland
+# Group F: France v Cameroon — Beira-Rio, Porto Alegre
+[2027-07-03 16:00]
+France v Cameroon
+
+# Group G: Japan v Netherlands — Estádio do Maracanã, Rio de Janeiro
+[2027-07-03 19:00]
+Japan v Netherlands
+
+# Group H: Sweden v Philippines — Castelão, Fortaleza
+[2027-07-04 13:00]
 Sweden v Philippines
+
+# Group H: United States v Ireland — Arena Corinthians, São Paulo
+[2027-07-04 16:00]
+United States v Ireland
+
+# Group A: New Zealand v North Korea — Arena Fonte Nova, Salvador | Group A: Austria/El Salvador v Brazil — Estádio Nacional, Brasília
+[2027-07-04 19:00]
 New Zealand v North Korea
 Austria/El Salvador v Brazil
 
-# Mon 5 Jul — Group B, Group B, Group C, Group C
-[2027-07-05 matches]
+# Group B: Denmark v England — Estádio do Maracanã, Rio de Janeiro | Group B: Morocco v Colombia — Arena de Pernambuco, Recife
+[2027-07-05 16:00]
 Denmark v England
 Morocco v Colombia
+
+# Group C: Argentina v Spain — Mineirão, Belo Horizonte | Group C: Australia v Malawi — Beira-Rio, Porto Alegre
+[2027-07-05 19:00]
 Argentina v Spain
 Australia v Malawi
 
-# Tue 6 Jul — Group D, Group D
-[2027-07-06 matches]
-Venezuela/South Africa v Canada
+# Group D: China v Italy — Estádio Nacional, Brasília | Group D: Venezuela/South Africa v Canada — Castelão, Fortaleza
+[2027-07-06 20:00]
 China v Italy
+Venezuela/South Africa v Canada
 
-# Wed 7 Jul — Group E, Group E, Group F, Group F
-[2027-07-07 matches]
-Norway v Germany
+# Group E: Haiti/Ghana v South Korea — Recife or Belo Horizonte (venue to be confirmed) | Group E: Norway v Germany — Belo Horizonte or Recife (venue to be confirmed)
+[2027-07-07 14:00]
 Haiti/Ghana v South Korea
-Jamaica v France
-Iceland v Cameroon
+Norway v Germany
 
-# Thu 8 Jul — Group G, Group G, Group H, Group H
-[2027-07-08 matches]
+# Group F: Iceland v Cameroon — Estádio do Maracanã, Rio de Janeiro | Group F: Jamaica v France — Arena Fonte Nova, Salvador
+[2027-07-07 17:00]
+Iceland v Cameroon
+Jamaica v France
+
+# Group G: Algeria v Japan — Fortaleza or São Paulo (venue to be confirmed) | Group G: Mexico v Netherlands — São Paulo or Fortaleza (venue to be confirmed)
+[2027-07-08 16:00]
 Algeria v Japan
 Mexico v Netherlands
+
+# Group H: Sweden v United States — Estádio Nacional, Brasília | Group H: Philippines v Ireland — Beira-Rio, Porto Alegre
+[2027-07-08 21:00]
 Sweden v United States
 Philippines v Ireland
 
-# Round of 16 — Winners A v Runners-up B · Winners C v Runners-up D
-[2027-07-10 matches]
+# Round of 16: Winners A v Runners-up B — Castelão, Fortaleza
+[2027-07-10 16:00]
 
-# Round of 16 — Winners B v Runners-up A · Winners D v Runners-up C
-[2027-07-11 matches]
+# Round of 16: Winners C v Runners-up D — Arena de Pernambuco, Recife
+[2027-07-10 20:00]
 
-# Round of 16 — Winners E v Runners-up F · Winners G v Runners-up H
-[2027-07-12 matches]
+# Round of 16: Winners B v Runners-up A — Mineirão, Belo Horizonte
+[2027-07-11 13:00]
 
-# Round of 16 — Winners F v Runners-up E · Winners H v Runners-up G
-[2027-07-13 matches]
+# Round of 16: Winners D v Runners-up C — Arena Corinthians, São Paulo
+[2027-07-11 17:00]
 
-# Quarter-finals — Two quarter-finals
-[2027-07-16 matches]
+# Round of 16: Winners E v Runners-up F — Beira-Rio, Porto Alegre
+[2027-07-12 16:00]
 
-# Quarter-finals — Two quarter-finals
-[2027-07-17 matches]
+# Round of 16: Winners G v Runners-up H — Arena Fonte Nova, Salvador
+[2027-07-12 20:00]
 
-# Semi-finals — First semi-final
-[2027-07-20 matches]
+# Round of 16: Winners F v Runners-up E — Castelão, Fortaleza
+[2027-07-13 14:00]
 
-# Semi-finals — Second semi-final
-[2027-07-21 matches]
+# Round of 16: Winners H v Runners-up G — Estádio Nacional, Brasília
+[2027-07-13 18:00]
 
-# Third-place match — Third-place match in São Paulo
-[2027-07-24 matches]
+# Quarter-final 1 — Mineirão, Belo Horizonte
+[2027-07-16 16:00]
 
-# Final — The final at the Estádio do Maracanã, Rio de Janeiro
-[2027-07-25 matches]
+# Quarter-final 2 — Estádio do Maracanã, Rio de Janeiro
+[2027-07-16 20:00]
+
+# Quarter-final 3 — Castelão, Fortaleza
+[2027-07-17 13:00]
+
+# Quarter-final 4 — Arena Corinthians, São Paulo
+[2027-07-17 17:00]
+
+# Semi-final 1 — Arena Corinthians, São Paulo
+[2027-07-20 16:00]
+
+# Semi-final 2 — Estádio do Maracanã, Rio de Janeiro
+[2027-07-21 16:00]
+
+# Third-place match — Arena Corinthians, São Paulo
+[2027-07-24 16:00]
+
+# Final — Estádio do Maracanã, Rio de Janeiro
+[2027-07-25 16:00]

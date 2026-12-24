@@ -1,0 +1,24 @@
+# ============================================================
+# FIBA Basketball World Cup 2027 (Qatar) — results
+# ============================================================
+# Headers are [date day] and [date final] — Doha dates. Don't change them.
+# More headers will be added once FIBA publishes the full game schedule.
+#
+# HOW TO WRITE A GAME:
+#   Not played yet:   USA v Serbia
+#   Result:           USA 98-91 Serbia | OT
+#
+# TEAMS: name | flag | photo | info | full name
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Qatar | qa | | Hosts
+Germany | de | | 2023 champions
+
+# Opening day
+[2027-08-27 day]
+
+# Final and bronze medal game
+[2027-09-12 final]

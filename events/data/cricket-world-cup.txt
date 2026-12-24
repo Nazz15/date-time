@@ -1,0 +1,192 @@
+# ============================================================
+# ICC Men's Cricket World Cup 2027 — fixtures and results
+# ============================================================
+# Headers are [date matches] and [date final] — South Africa dates. Don't change them.
+#
+# HOW TO WRITE A MATCH (one-day internationals):
+#   Not played yet:   India v Australia
+#   Result:           India 1-0 Australia | India 312/6 (50) beat Australia 289 (48.2) by 23 runs
+#   (write 1-0 for the winner; put the scorecard summary after the |)
+#   Super 7 / knockouts: replace codes like A2 v B3 with the teams once known.
+#
+# TEAMS: name | flag | photo | captain | full name
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+India | in
+Australia | au
+Pakistan | pk
+Afghanistan | af
+Zimbabwe | zw
+New Zealand | nz
+South Africa | za
+Sri Lanka | lk
+England | gb-eng
+Bangladesh | bd
+
+# Super Series: Qualifier 1 v Qualifier 3 — Wanderers Cricket Ground, Windhoek
+[2027-10-02 matches]
+
+# Super Series: Qualifier 1 v Qualifier 2 — Wanderers Cricket Ground, Windhoek
+[2027-10-04 matches]
+
+# Super Series: Qualifier 2 v Qualifier 3 — Wanderers Cricket Ground, Windhoek
+[2027-10-06 matches]
+
+# Group A: India v Australia — Newlands, Cape Town
+[2027-10-07 matches]
+India v Australia
+
+# Group A: Pakistan v Afghanistan — SuperSport Park, Centurion | Group B: England v Bangladesh — Wanderers Cricket Ground, Windhoek
+[2027-10-08 matches]
+Pakistan v Afghanistan
+England v Bangladesh
+
+# Group A: Zimbabwe v Qualifier A — Queens Sports Club, Bulawayo | Group B: South Africa v New Zealand — Newlands, Cape Town
+[2027-10-09 matches]
+Zimbabwe v Qualifier A
+South Africa v New Zealand
+
+# Group A: India v Pakistan — Wanderers Stadium, Johannesburg | Group B: Sri Lanka v Qualifier B — Wanderers Cricket Ground, Windhoek
+[2027-10-10 matches]
+India v Pakistan
+Sri Lanka v Qualifier B
+
+# Group A: Zimbabwe v Afghanistan — Queens Sports Club, Bulawayo
+[2027-10-11 matches]
+Zimbabwe v Afghanistan
+
+# Group A: Australia v Qualifier A — Boland Park, Paarl | Group B: New Zealand v Bangladesh — Buffalo Park, KuGompo City (East London)
+[2027-10-12 matches]
+Australia v Qualifier A
+New Zealand v Bangladesh
+
+# Group B: England v Sri Lanka — Wanderers Cricket Ground, Windhoek | Group B: South Africa v Qualifier B — Boland Park, Paarl
+[2027-10-13 matches]
+England v Sri Lanka
+South Africa v Qualifier B
+
+# Group A: India v Afghanistan — SuperSport Park, Centurion
+[2027-10-14 matches]
+India v Afghanistan
+
+# Group A: Pakistan v Qualifier A — Mangaung Oval, Bloemfontein | Group A: Zimbabwe v Australia — Harare Sports Club, Harare
+[2027-10-15 matches]
+Pakistan v Qualifier A
+Zimbabwe v Australia
+
+# Group B: Sri Lanka v Bangladesh — Kingsmead, Durban | Group B: South Africa v England — St George's Park, Gqeberha
+[2027-10-16 matches]
+Sri Lanka v Bangladesh
+South Africa v England
+
+# Group A: India v Qualifier A — Mangaung Oval, Bloemfontein | Group B: New Zealand v Qualifier B — Harare Sports Club, Harare
+[2027-10-17 matches]
+India v Qualifier A
+New Zealand v Qualifier B
+
+# Group A: Australia v Afghanistan — Buffalo Park, KuGompo City (East London)
+[2027-10-18 matches]
+Australia v Afghanistan
+
+# Group A: Zimbabwe v Pakistan — Harare Sports Club, Harare | Group B: South Africa v Bangladesh — Kingsmead, Durban
+[2027-10-19 matches]
+Zimbabwe v Pakistan
+South Africa v Bangladesh
+
+# Group B: New Zealand v Sri Lanka — Wanderers Stadium, Johannesburg | Group B: England v Qualifier B — Harare Sports Club, Harare
+[2027-10-20 matches]
+New Zealand v Sri Lanka
+England v Qualifier B
+
+# Group A: Afghanistan v Qualifier A — Buffalo Park, KuGompo City (East London)
+[2027-10-21 matches]
+Afghanistan v Qualifier A
+
+# Group A: Australia v Pakistan — Boland Park, Paarl | Group B: South Africa v Sri Lanka — Wanderers Stadium, Johannesburg
+[2027-10-22 matches]
+Australia v Pakistan
+South Africa v Sri Lanka
+
+# Group B: England v New Zealand — St George's Park, Gqeberha | Group B: Bangladesh v Qualifier B — SuperSport Park, Centurion
+[2027-10-23 matches]
+England v New Zealand
+Bangladesh v Qualifier B
+
+# Group A: Zimbabwe v India — Victoria Falls Stadium, Victoria Falls
+[2027-10-24 matches]
+Zimbabwe v India
+
+# Super 7: A2 v B3 — Wanderers Stadium, Johannesburg
+[2027-10-25 matches]
+
+# Super 7: B1 v A3 — St George's Park, Gqeberha
+[2027-10-26 matches]
+
+# Super 7: B2 v AB4 — SuperSport Park, Centurion
+[2027-10-27 matches]
+
+# Super 7: A1 v A2 — Victoria Falls Stadium, Victoria Falls
+[2027-10-28 matches]
+
+# Super 7: B1 v B3 — Buffalo Park, KuGompo City (East London)
+[2027-10-29 matches]
+
+# Super 7: A3 v AB4 — Victoria Falls Stadium, Victoria Falls
+[2027-10-30 matches]
+
+# Super 7: B2 v A1 — Wanderers Stadium, Johannesburg
+[2027-10-31 matches]
+
+# Super 7: A2 v B1 — Victoria Falls Stadium, Victoria Falls
+[2027-11-01 matches]
+
+# Super 7: B3 v AB4 — Newlands, Cape Town
+[2027-11-02 matches]
+
+# Super 7: B2 v A3 — Kingsmead, Durban
+[2027-11-03 matches]
+
+# Super 7: A1 v B1 — Boland Park, Paarl
+[2027-11-04 matches]
+
+# Super 7: A2 v AB4 — Kingsmead, Durban
+[2027-11-05 matches]
+
+# Super 7: B2 v B3 — Mangaung Oval, Bloemfontein
+[2027-11-06 matches]
+
+# Super 7: A1 v A3 — Newlands, Cape Town
+[2027-11-07 matches]
+
+# Super 7: B1 v AB4 — Kingsmead, Durban
+[2027-11-08 matches]
+
+# Super 7: B2 v A2 — St George's Park, Gqeberha
+[2027-11-09 matches]
+
+# Super 7: A3 v B3 — Mangaung Oval, Bloemfontein
+[2027-11-10 matches]
+
+# Super 7: A1 v AB4 — St George's Park, Gqeberha
+[2027-11-11 matches]
+
+# Super 7: B2 v B1 — Newlands, Cape Town
+[2027-11-12 matches]
+
+# Super 7: A2 v A3 — Mangaung Oval, Bloemfontein
+[2027-11-13 matches]
+
+# Super 7: A1 v B3 — Kingsmead, Durban
+[2027-11-14 matches]
+
+# Semi-finals: Semi-final 1 — Newlands, Cape Town
+[2027-11-17 matches]
+
+# Semi-finals: Semi-final 2 — SuperSport Park, Centurion
+[2027-11-18 matches]
+
+# Final: Final — Wanderers Stadium, Johannesburg
+[2027-11-21 final]

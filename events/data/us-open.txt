@@ -1,0 +1,64 @@
+# ============================================================
+# US Open 2027 — results
+# ============================================================
+# Headers are [date day], [date night] and [date final] — New York dates. Don't change them.
+#
+# HOW TO WRITE A MATCH (under the day it was played; winner first for results):
+#   Not played yet:   Sinner v Alcaraz
+#   Result:           Sinner 3-1 Alcaraz | 6-4 6-7(5) 6-3 6-2
+#   Women's matches:  Sabalenka 2-1 Gauff | 6-3 4-6 6-2
+#
+# PLAYERS: name | flag | photo | info | full name   (photo = file in /events/players/,
+#   only images you have the rights to; with no photo the flag fills the circle)
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Zverev | de | | 2026 men's champion | Alexander Zverev
+Rybakina | kz | | 2026 women's champion | Elena Rybakina
+
+# Day 1 · First round
+[2027-08-29 day]
+
+# Day 2 · First round
+[2027-08-30 day]
+
+# Day 3 · First round
+[2027-08-31 day]
+
+# Day 4 · Second round
+[2027-09-01 day]
+
+# Day 5 · Second round
+[2027-09-02 day]
+
+# Day 6 · Third round
+[2027-09-03 day]
+
+# Day 7 · Third round
+[2027-09-04 day]
+
+# Day 8 · Fourth round
+[2027-09-05 day]
+
+# Day 9 · Fourth round
+[2027-09-06 day]
+
+# Day 10 · Quarter-finals
+[2027-09-07 day]
+
+# Day 11 · Quarter-finals
+[2027-09-08 day]
+
+# Women's semi-finals
+[2027-09-09 night]
+
+# Men's semi-finals
+[2027-09-10 day]
+
+# Women's singles final
+[2027-09-11 final]
+
+# Men's singles final
+[2027-09-12 final]

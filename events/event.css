@@ -464,3 +464,6 @@
 /* ---------- theme: cycling ---------- */
 .ev-page.ev-cycling{--glow1:rgba(255,209,0,.30);--glow2:rgba(43,90,61,.36);--glow3:rgba(255,255,255,.10);--stripe:linear-gradient(90deg,#FFD100 0 25%,#15151E 25% 50%,#fff 50% 75%,#2B5A3D 75%);--stripe2:linear-gradient(90deg,#FFD100 0 25%,#15151E 25% 50%,#2B5A3D 50% 75%,#1E5EFF 75%);--icon:#FFD100;--herobg:#0E2238}
 .ev-cycling .ev-board{transform:rotate(-5deg)}
+.ev-page.ev-basketball{--glow1:rgba(240,124,30,.42);--glow2:rgba(138,27,58,.28);--glow3:rgba(255,244,230,.14);--stripe:linear-gradient(90deg,#8A1B3A 0 25%,#F07C1E 25% 50%,#FFF4E6 50% 75%,#3A1A0B 75%);--stripe2:linear-gradient(90deg,#8A1B3A 0 25%,#F07C1E 25% 50%,#C98A4B 50% 75%,#3A1A0B 75%);--icon:#FFB25C;--herobg:#2A0F14}
+.ev-basketball .ev-board{transform:rotate(-8deg)}
+.ev-basketball .ev-day.rel-today .ev-dayhd{background:linear-gradient(90deg,#F07C1E,#8A1B3A)}
