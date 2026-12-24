@@ -1,6 +1,6 @@
 /* ===== Holiday hub (/holiday/) — visual theme only =====
-   Loads after holiday.css on the hub page. Country pages do not use this file.
-   To undo the redesign, remove this file's <link> from holiday/index.html. */
+   Shared TimezoneBudy holiday theme: loads after holiday.css on the hub AND every country page.
+   Country pages then load holiday-country.css on top. */
 :root{
   --hb-blue:#1769E8;--hb-blue-d:#1257C4;--hb-navy:#142B50;
   --hb-sky:#EAF4FF;--hb-yellow:#FFF4D6;--hb-green:#E5F7EF;--hb-pink:#FCE8EE;--hb-grey:#F5F7FB;--hb-violet:#F1EBFE;--hb-violet-l:#DDD0F8;
@@ -32,6 +32,8 @@ body .tzb-links a.on::after{content:"";position:absolute;left:5px;right:5px;bott
 body .tzb-ctl .nav-btn{background:#EAF4FF;border-color:#CFE2FB;color:#142B50;border-radius:999px;min-height:34px;padding:7px 11px;}
 body .tzb-ctl .nav-btn:hover{background:#CFE2FB;border-color:#1769E8;}
 body .tzb-dlist>a.on{background:#EAF4FF;color:#1257C4;}
+
+@media(min-width:1201px) and (max-width:1260px){body .tzb-links .tzb-ic{display:none;}}
 
 /* hero: sky + illustration, search panel overlaps its lower edge, popular pills sit below it */
 .hl-hero{--under:104px;position:relative;z-index:45;isolation:isolate;color:var(--hb-navy);padding:26px 0 18px;background:none;}
