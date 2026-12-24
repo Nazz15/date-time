@@ -2,11 +2,12 @@
 # South Africa events — shown on /location/south-africa/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (South Africa time, 24h) | photo | link
+#   start | end | name | category | place | start time (South Africa time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. johannesburg. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,4 +16,7 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2027-10-02 | 2027-11-21 | ICC Men’s Cricket World Cup | Cricket | Co-hosted with Zimbabwe and Namibia |  | /events/img/thumbs/cricket-world-cup.webp | /events/cricket-world-cup/
+2027-03-14 | 2027-03-14 | Cape Town Cycle Tour | Sport | Cape Peninsula | | | https://capetowncycletour.com/ | cape-town
+2027-04-03 | 2027-04-04 | Two Oceans Marathon | Sport | Cape Town | | | https://www.twooceansmarathon.org.za/ | cape-town
+2027-06-13 | 2027-06-13 | Comrades Marathon | Sport | Durban and Pietermaritzburg | | | https://www.comrades.com/ | durban
+2027-10-02 | 2027-11-21 | ICC Men’s Cricket World Cup | Cricket | Co-hosted with Zimbabwe and Namibia |  | /events/img/thumbs/cricket-world-cup.webp | /events/cricket-world-cup/ | johannesburg,cape-town,durban,pretoria

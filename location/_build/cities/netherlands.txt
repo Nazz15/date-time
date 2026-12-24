@@ -1,0 +1,71 @@
+@amsterdam
+region: North Holland
+area: 219 km²
+intro: Seventeenth-century canals, great museums and more bikes than people. Amsterdam is compact, and best seen on foot or from the water.
+months: CCFBBBBBBFCC
+best: April to June and September
+why: Tulips bloom in April, and days are long and mild before the summer peak.
+hot: July
+cold: January
+wet: July to November, with showers in every season
+air: Amsterdam Airport Schiphol (AMS)
+move: Trams and metro take contactless cards, trains reach Schiphol in about 15 minutes, and free ferries cross to Noord. Keep out of the bike lanes.
+stay: Jordaan, De Pijp, Canal Ring, Oud-West and Amsterdam-Noord
+eat: Stroopwafels, bitterballen, raw herring, rijsttafel and Dutch apple pie
+p Rijksmuseum | Museumplein | Museum | | Rembrandt's Night Watch hangs in a gallery of its own, with Vermeer close by. A public bike path runs right through the middle of the building.
+p Anne Frank House | Prinsengracht | Museum | | The hidden annexe where Anne Frank wrote her diary. Tickets are sold only online for a set time, released weeks ahead, and they go within hours.
+p Van Gogh Museum | Museumplein | Museum | | The largest Van Gogh collection anywhere, from dark early work to Sunflowers and Almond Blossom. Timed tickets must be reserved online.
+p Canals of Amsterdam | Canal Ring | UNESCO site | Canals of Amsterdam | A 17th-century ring of canals and gabled houses, listed in 2010. Reguliersgracht is known for its line of seven bridges, lit up after dark.
+p Vondelpark | Oud-Zuid | Park | | The city's living room, opened in 1865. Cyclists, picnickers and wild parakeets share it, and the open-air theatre stages shows in summer.
+p Royal Palace of Amsterdam | Dam Square | Palace | Royal Palace of Amsterdam | Built as a town hall during the Golden Age, it is still used by the king for state events. The marble Citizens' Hall has world maps in its floor.
+q When is tulip season near Amsterdam? | Tulips usually bloom from late March to early May, with mid-April the safest bet. Keukenhof gardens, near Lisse, open only for about eight weeks each spring. In Amsterdam itself, you can see tulips in parks and at the Tulip Festival in April.
+q How far ahead should I book the Anne Frank House? | Tickets are sold online only, and a new batch is released each Tuesday for visits about six weeks later. Popular days sell out very quickly, so be ready when they appear. There are no tickets at the door, and resale sites are not authorised.
+q What is King's Day in Amsterdam? | King's Day, on 27 April, celebrates the Dutch king's birthday. The city turns orange, canals fill with boats and residents sell second-hand goods on the street. If the 27th is a Sunday, it moves to the 26th. Public transport is limited in the centre.
+
+@rotterdam
+region: South Holland
+area: 324 km²
+intro: Rebuilt after 1940, Rotterdam became Europe's playground for architects. It also runs the continent's biggest port.
+months: CCFBBBBBBFCC
+best: May to September
+why: Rooftops, waterfront bars and festivals make the most of long evenings.
+hot: July
+cold: January
+wet: July to December, with wind common near the river
+air: Rotterdam The Hague Airport (RTM), with Schiphol (AMS) about 25 minutes by fast train
+move: Metro, trams and Waterbus boats cover the city. Water taxis are a fun shortcut across the Maas.
+stay: Centrum, Kop van Zuid, Witte de Withstraat, Delfshaven and Katendrecht
+eat: Kapsalon, which was invented here, herring, Surinamese sandwiches and Markthal snacks
+p Erasmusbrug | Kop van Zuid | Bridge | Erasmusbrug | A single angled pylon gives this 1996 bridge its nickname, the Swan. Walk across for views of the towers on the Wilhelminapier.
+p Cube Houses | Blaak | Architecture | Cube house | Piet Blom tilted ordinary houses 45 degrees and set them on poles, like a village of trees. One is furnished as a museum so you can see how people live inside.
+p Markthal | Blaak | Food market | Markthal (Rotterdam) | An arch of apartments curves over a food hall, with a giant colourful mural of fruit and flowers covering the inside. Eat your way around it at lunch.
+p Euromast | Het Park | Observation tower | Euromast | The Netherlands' tallest public viewpoint, at 185 metres. A rotating glass lift climbs the last section, and on clear days you can see the port spread to the sea.
+p Depot Boijmans Van Beuningen | Museumpark | Museum | Depot Boijmans Van Beuningen | A mirrored bowl where the museum stores its art in full view. Trees grow on the roof terrace, and the main museum beside it is under renovation.
+p Kinderdijk | Alblasserwaard | UNESCO site | Kinderdijk | Nineteen 18th-century windmills line the canals about 15 km east of the city. Arrive by Waterbus and rent a bike along the dyke.
+q Why does Rotterdam look so modern? | German bombing on 14 May 1940 destroyed most of the city centre. Rather than copy what was lost, Rotterdam chose to rebuild with new ideas, and it has kept experimenting since. Older streets survive in Delfshaven, where the Pilgrim Fathers prayed before leaving in 1620.
+q How do I visit Kinderdijk from Rotterdam? | Take the Waterbus from beside the Erasmusbrug, which gets you to the windmills in about 30 to 45 minutes, sometimes with a change. Services are fuller in the warmer months. You can also bring a bike on board and cycle back along the river.
+q Is Rotterdam a good alternative to Amsterdam? | Yes, especially if you like architecture, food and fewer crowds. Hotels are often cheaper, and fast trains reach Amsterdam in about 40 minutes and The Hague in 25. It lacks a canal ring, but Delft and Gouda are both a short ride away.
+
+@the-hague
+region: South Holland
+area: 98 km²
+intro: The seat of Dutch government is also the UN's city of peace and justice. Vermeer's most famous painting is here, and so is a proper sandy beach.
+months: CCFBBBBBBFCC
+best: May to September
+why: Scheveningen beach is open for business and the city parks are in bloom.
+hot: July
+cold: January
+wet: August to December, with a steady sea breeze
+air: Rotterdam The Hague Airport (RTM), with Schiphol (AMS) about 30 minutes by train
+move: Trams link the centre, both main stations and the beach. Everything central is walkable or quick by bike.
+stay: Centrum, Zeeheldenkwartier, Statenkwartier and Scheveningen
+eat: Fresh herring, Indonesian rijsttafel, kibbeling and Haagse hopjes sweets
+p Mauritshuis | Centrum | Museum | | A small palace with a remarkable collection, including Vermeer's Girl with a Pearl Earring and Rembrandt's Anatomy Lesson. You can see it properly in about two hours.
+p Binnenhof | Centrum | Government complex | | Dutch politics has been run from here for centuries. The complex is closed for a lengthy renovation, but the view across the Hofvijver pond remains a classic.
+p Peace Palace | Zorgvliet | Landmark | | Home of the International Court of Justice since 1946. The visitor centre explains its work, and guided tours inside run only on selected dates.
+p Scheveningen | Scheveningen | Beach | | The Netherlands' best-known seaside resort, with a pier, Ferris wheel and beach clubs. It is about 15 minutes by tram from the centre.
+p Madurodam | Scheveningseweg | Family attraction | | The Netherlands in miniature at 1:25 scale, with moving trains, planes and locks. It is an easy win with younger children.
+p Kunstmuseum Den Haag | Statenkwartier | Museum | Kunstmuseum Den Haag | Berlage's yellow-brick Art Deco building holds the world's largest Mondrian collection, including his last work, Victory Boogie Woogie.
+q Is The Hague the capital of the Netherlands? | No. Amsterdam is the constitutional capital, but The Hague is the seat of government, parliament and the royal working palace. It also hosts the International Court of Justice and the International Criminal Court, which is why it is often called the city of peace and justice.
+q Where can I see Girl with a Pearl Earring? | Vermeer's painting hangs in the Mauritshuis in central The Hague, next to the Binnenhof. It rarely travels, but the museum does sometimes lend works, so check its website before a special trip. Book a time slot online for weekends and holidays.
+q Does The Hague have a beach? | Yes, two main ones. Scheveningen is lively, with a pier, restaurants and beach clubs, while Kijkduin to the south is quieter and better for families. Trams reach Scheveningen from the centre in roughly 15 minutes. The North Sea is cool, warming to around 18 to 20°C in August.

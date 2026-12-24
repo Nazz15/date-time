@@ -2,11 +2,12 @@
 # India events — shown on /location/india/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (IST, 24h) | photo | link
+#   start | end | name | category | place | start time (IST, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. delhi. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - Add an event only when its dates are officially confirmed.
 # Lines starting with # are notes and are ignored.
@@ -14,10 +15,12 @@
 # Dates last checked: 24 Dec 2026
 
 2027-01-14 | 2027-01-18 | Jaipur Literature Festival | Culture | Hotel Clarks Amer, Jaipur | | photo-1481627834876-b7833e8f5570 | https://www.jaipurliteraturefestival.org/
-2027-01-21 | 2027-03-03 | India v Australia Test series | Cricket | Nagpur, Chennai, Guwahati, Ranchi, Ahmedabad | 09:30 | photo-1531415074968-036ba1b575da | https://www.bcci.tv/
-2027-01-23 | 2027-01-24 | Lollapalooza India | Music | Mahalaxmi Race Course, Mumbai | | photo-1459749411175-04bf5292ceea | https://www.lollaindia.com/
-2027-02-08 | 2027-02-12 | Aero India | Exhibition | Yelahanka Air Force Station, Bengaluru | | photo-1583207062953-91712cb271a7 | https://aeroindia.gov.in/
-2027-03-22 | 2027-03-22 | Holi | Culture | Across India | | photo-1603228254119-e6a4d095dc59 | /holiday/india/#2027-03-22
+2027-01-17 | 2027-01-17 | Tata Mumbai Marathon | Sport | CSMT, Mumbai | 05:00 | | https://tatamumbaimarathon.procam.in/ | mumbai
+2027-01-21 | 2027-03-03 | India v Australia Test series | Cricket | Nagpur, Chennai, Guwahati, Ranchi, Ahmedabad | 09:30 | photo-1531415074968-036ba1b575da | https://www.bcci.tv/ | chennai
+2027-01-23 | 2027-01-24 | Lollapalooza India | Music | Mahalaxmi Race Course, Mumbai | | photo-1459749411175-04bf5292ceea | https://www.lollaindia.com/ | mumbai
+2027-02-04 | 2027-02-07 | India Art Fair | Exhibition | NSIC Exhibition Grounds, Okhla, New Delhi | | | https://indiaartfair.in/ | delhi
+2027-02-08 | 2027-02-12 | Aero India | Exhibition | Yelahanka Air Force Station, Bengaluru | | photo-1583207062953-91712cb271a7 | https://aeroindia.gov.in/ | bengaluru
+2027-03-22 | 2027-03-22 | Holi | Culture | Across India | | photo-1603228254119-e6a4d095dc59 | /holiday/india/#2027-03-22 | delhi,mumbai,hyderabad,kolkata
 2027-03-27 | 2027-05-30 | IPL 2027 | Cricket | Host cities to be announced | | photo-1540747913346-19e32dc3e97e | https://www.iplt20.com/
-2027-10-09 | 2027-10-09 | Dussehra | Culture | Across India | | | /holiday/india/#2027-10-09
-2027-10-29 | 2027-10-29 | Diwali | Culture | Across India | | | /holiday/india/#2027-10-29
+2027-10-09 | 2027-10-09 | Dussehra | Culture | Across India | | | /holiday/india/#2027-10-09 | delhi,kolkata
+2027-10-29 | 2027-10-29 | Diwali | Culture | Across India | | | /holiday/india/#2027-10-29 | delhi,mumbai,bengaluru,hyderabad,chennai,kolkata

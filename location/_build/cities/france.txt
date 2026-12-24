@@ -1,0 +1,95 @@
+@paris
+region: Île-de-France
+area: 105 km²
+intro: Boulevards, bridges and bakeries, with a monument at the end of nearly every view. The restored Notre-Dame has been open again since December 2024.
+months: CCFBBBFFBBFC
+best: April to June and September to October
+why: Weather is mild and café terraces are full, without the heat and holiday closures of August.
+hot: July
+cold: January
+wet: Rain is spread through the year, with May and December often a little wetter
+air: Charles de Gaulle (CDG) and Orly (ORY)
+move: The Métro and RER are quick, and line 14 runs to Orly. Many central sights are linked by lovely riverside walks.
+stay: Le Marais, Saint-Germain-des-Prés, Latin Quarter, Montmartre and Opéra
+eat: Croissants, steak frites, onion soup, falafel in the Marais and macarons
+p Eiffel Tower | 7th arrondissement | Landmark | | Built for the 1889 World's Fair and now 330 metres tall. Thousands of lights sparkle for a few minutes each hour after dark. Book lift tickets well ahead.
+p Louvre Museum | 1st arrondissement | Museum | Louvre | The most visited museum in the world, housed in a former royal palace. Pick a wing or two instead of trying everything, and note it normally closes on Tuesdays.
+p Notre-Dame Cathedral | Île de la Cité | Cathedral | Notre-Dame de Paris | Reopened in December 2024 after the 2019 fire, with bright cleaned stone and a new spire. Entry is free, and reserving a slot online shortens the wait.
+p Arc de Triomphe | Place Charles de Gaulle | Monument | | Twelve avenues meet at Napoleon's arch. The rooftop view down the Champs-Élysées is superb, and the flame at the Unknown Soldier's tomb is rekindled every evening.
+p Sacré-Cœur | Montmartre | Basilica | Sacré-Cœur, Paris | A white domed basilica on the highest hill in Paris. Walk up through Montmartre's back lanes to avoid the crowded main steps.
+p Musée d'Orsay | 7th arrondissement | Museum | Musée d'Orsay | A former railway station filled with Monet, Van Gogh, Degas and Renoir. The giant clock window upstairs frames the Seine and the Louvre.
+q When does the Eiffel Tower sparkle? | The tower sparkles for about five minutes at the start of each hour after nightfall, on top of its steady golden lighting. The last show comes earlier than it used to because of energy savings, so do not leave it too late. Check today's sunset above to time it.
+q Do I need to book the Louvre in advance? | Yes, it is strongly advised. The Louvre limits daily numbers and timed tickets regularly sell out, especially at weekends and during school holidays. It is normally closed on Tuesdays, when the Musée d'Orsay is a good alternative. The Orsay closes on Mondays instead.
+q Is Paris quiet in August? | Partly. Many Parisians go on holiday, so some family-run shops and restaurants close for two to four weeks. Main sights, department stores and most hotels stay open and remain busy with visitors. On the plus side, traffic is lighter and Paris Plages sets up along the water.
+
+@marseille
+region: Provence-Alpes-Côte d'Azur
+area: 241 km²
+intro: France's oldest city faces the Mediterranean with a working port, North African flavours and white limestone coves on its doorstep.
+months: FFFBBBHHBBFF
+best: April to June and September to October
+why: Sea and hiking weather overlap, and the Calanques are less likely to be closed for fire risk.
+hot: July and August
+cold: January
+wet: September to November, often in short, heavy downpours
+air: Marseille Provence (MRS)
+move: Two metro lines, trams and buses cover the city, and ferries link the Vieux-Port with nearby coves. TGV trains reach Paris in just over three hours.
+stay: Vieux-Port, Le Panier, Cours Julien, Endoume and Prado
+eat: Bouillabaisse, panisse, navettes, pizza and couscous
+p Notre-Dame de la Garde | 6th arrondissement | Basilica | Notre-Dame de la Garde | A gilded Madonna watches over sailors from the city's highest point. Inside are ship models left in thanks, and outside is the finest view in Marseille.
+p Old Port of Marseille | Vieux-Port | Harbour | Old Port of Marseille | Boats have docked here since Greek traders arrived around 600 BC. Fishermen still sell their catch in the morning beside Foster's mirrored canopy.
+p Mucem | J4 Esplanade | Museum | Museum of European and Mediterranean Civilisations | A dark concrete lace building joined by a footbridge to Fort Saint-Jean. The rooftops and ramparts are free to wander even without a museum ticket.
+p Château d'If | Frioul archipelago | Fortress island | Château d'If | The island prison made famous by The Count of Monte Cristo. Boats leave from the Vieux-Port, but rough seas can stop landings.
+p Calanques National Park | South of the city | National park | Calanques National Park | White cliffs plunge into turquoise inlets between Marseille and Cassis. Access can be limited in summer because of fire danger, so check on the day.
+p Marseille Cathedral | La Joliette | Cathedral | Marseille Cathedral | A huge striped cathedral in Byzantine-Roman style, consecrated in 1893. It stands between the port and Le Panier, the oldest neighbourhood.
+q Do I need a permit for the Calanques? | Only for some places at certain times. In summer, Sugiton needs a free reservation made online in advance. The whole area can also close on days with high fire risk, usually between June and September. Check the national park's app or website the evening before.
+q What is the mistral in Marseille? | The mistral is a strong, cold, dry wind that funnels down the Rhône valley to the coast. It can blow for days, most often in winter and spring, and sweeps the sky clear. It makes temperatures feel much lower, and it can halt boat trips to the islands.
+q How long does the train from Paris to Marseille take? | Direct TGV trains cover the journey from Paris Gare de Lyon in about three hours and ten to twenty minutes. They arrive at Saint-Charles station, which sits above the centre and has a grand staircase with a view towards Notre-Dame de la Garde.
+
+@lyon
+region: Auvergne-Rhône-Alpes
+area: 48 km²
+intro: France's food capital sits where the Rhône meets the Saône. Renaissance passageways, Roman theatres and silk-weaving hills fill a UNESCO-listed centre.
+months: CCFBBBFFBBFC
+best: April to June and September to October
+why: Temperatures suit walking the hills. In early December, the Festival of Lights is worth the cold.
+hot: July
+cold: January
+wet: April to May and September to October, with summer storms too
+air: Lyon-Saint Exupéry (LYS)
+move: Metro, trams and two funiculars climb to Fourvière. TGV trains reach Paris in about two hours.
+stay: Vieux Lyon, Presqu'île, Croix-Rousse and Confluence
+eat: Quenelles, saucisson brioché, salade lyonnaise and praline tart, ideally in a bouchon
+p Basilica of Notre-Dame de Fourvière | Fourvière | Basilica | Basilica of Notre-Dame de Fourvière | A glittering 19th-century basilica on the hill above town. The terrace beside it looks over red roofs and, in clear air, as far as Mont Blanc.
+p Vieux Lyon | 5th arrondissement | Historic quarter | Vieux Lyon | One of Europe's largest Renaissance districts, threaded with covered passages called traboules. Many cross private buildings, so go through quietly.
+p Ancient Theatre of Fourvière | Fourvière | Roman ruins | Ancient Theatre of Fourvière | Built around 15 BC, this Roman theatre once held about 10,000 people. It returns to life each summer during the Nuits de Fourvière festival.
+p Place Bellecour | 2nd arrondissement | Public square | Place Bellecour | One of the largest open squares in Europe, with Louis XIV on horseback in the middle. The main shopping streets begin here.
+p Parc de la Tête d'Or | 6th arrondissement | Park | Parc de la Tête d'Or | A 117-hectare park with a boating lake, rose gardens, greenhouses and a small free zoo. Families come at weekends to ride the little train.
+p Musée des Confluences | Confluence | Museum | Musée des Confluences | A steel and glass cloud at the meeting of the two rivers. Displays mix natural science and anthropology, from dinosaurs to masks.
+q What are the traboules of Lyon? | Traboules are covered passageways that cut through buildings from one street to another. Silk workers used them to keep cloth dry, and the Resistance used them in the Second World War. Dozens are open to the public, mostly in Vieux Lyon and on the Croix-Rousse hill.
+q When is the Festival of Lights in Lyon? | The Fête des Lumières takes place over four days around 8 December. The tradition dates from 1852, when residents placed candles in their windows. Light artists now transform the main squares and façades. Hotels fill up early, and some central metro stops close in the evening.
+q What is a bouchon? | A bouchon is a small, traditional Lyon restaurant serving hearty local dishes such as quenelles, tripe and saucisson. They began as inns for silk workers. Look for the Les Bouchons Lyonnais label, which marks recognised addresses, and reserve for weekend dinners.
+
+@nice
+region: Provence-Alpes-Côte d'Azur
+area: 72 km²
+intro: The Riviera's main city curves around a pebble beach backed by the Alps. Nice blends Italian colours, French cooking and around 300 sunny days a year.
+months: FFFBBBHHBBFF
+best: May to June and September
+why: The sea is swimmable and the seafront less crowded than in July and August.
+hot: August
+cold: January
+wet: October and November
+air: Nice Côte d'Azur (NCE), beside the sea
+move: Tram line 2 runs from the airport to the port. Coastal trains reach Monaco in about 25 minutes and Cannes in around 35.
+stay: Vieux Nice, Carré d'Or, Port Lympia and Cimiez
+eat: Socca, salade niçoise, pan bagnat, pissaladière and petits farcis
+p Promenade des Anglais | Seafront | UNESCO area | Promenade des Anglais | Seven kilometres of seafront lined with palms and blue chairs. It is part of the UNESCO listing that recognises Nice as a winter resort town.
+p Castle Hill | Colline du Château | Viewpoint | Castle of Nice | The castle was razed in 1706, but the hill still has the best view over the bay. Climb the steps or use the free lift, and find the waterfall.
+p Vieux Nice | Old Town | Historic quarter | Cours Saleya | Ochre façades and narrow lanes surround Cours Saleya, where a flower and food market runs most mornings. Try socca hot from the oven.
+p Place Masséna | City centre | Main square | Place Masséna | Red arcades, a chequerboard floor and seven glowing figures on poles. The Promenade du Paillon gardens stretch away on both sides.
+p Musée Matisse | Cimiez | Museum | Musée Matisse (Nice) | Works from every stage of Matisse's career hang in a red Genoese villa. Olive groves and Roman ruins surround it, and the painter is buried nearby.
+p St Nicholas Orthodox Cathedral | Le Piol | Church | St Nicholas Orthodox Cathedral, Nice | Six bright onion domes recall the Russian nobles who wintered here. Finished in 1912, it is among the largest Russian Orthodox churches in Western Europe.
+q Is the beach in Nice sandy? | No. Nice's beaches are made of smooth grey pebbles, which keep the water very clear but are hard on bare feet. Bring water shoes and a thick mat. For sand, take the coastal train to Villefranche-sur-Mer, Antibes or Cannes, all within about 40 minutes.
+q When is the Nice Carnival? | Nice Carnival, one of the largest in Europe, runs for about two weeks in February, sometimes into early March. Giant floats parade around Place Masséna and flower battles take place on the Promenade des Anglais. Dates and themes change each year, so check the official programme.
+q How do I get from Nice to Monaco? | Regional trains take about 25 minutes and run frequently along the coast. Buses are slower but have better views. If you have time, stop at Villefranche or Èze on the way. Monaco uses the same time and currency as France.

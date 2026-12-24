@@ -1,0 +1,25 @@
+@singapore-city
+name: Singapore
+title: Singapore
+region: Singapore
+area: 736 km²
+intro: One city, one country and four official languages, just north of the equator. Expect garden domes, hawker food and warm rain in any month.
+months: FBBBFFFFFFRR
+best: February to April
+why: These months tend to be a little drier and sunnier, though showers can fall at any time of year.
+hot: May
+cold: December and January
+wet: November to January, during the north-east monsoon
+air: Changi Airport (SIN)
+move: The MRT and buses reach nearly everything, and you can tap in with a contactless bank card. Walks are often covered, which helps in the rain.
+stay: Marina Bay, Chinatown, Bugis, Orchard Road and Sentosa
+eat: Hainanese chicken rice, chilli crab, laksa, satay and kaya toast
+p Marina Bay Sands | Marina Bay | Modern landmark | | Three towers topped by a ship-like SkyPark with a famous hotel pool. Anyone can visit the observation deck, and a free light and water show runs on the bay most nights.
+p Gardens by the Bay | Marina Bay | Garden | | Steel Supertrees up to 50 metres tall stand beside two cooled glasshouses, one with an indoor waterfall. The evening light show under the trees is free.
+p Merlion | Merlion Park | Statue | Merlion Park | The half-lion, half-fish statue has spouted water into the bay since 1972. It gives you the classic view of Marina Bay Sands across the water.
+p Singapore Botanic Gardens | Tanglin | UNESCO site | | Tropical gardens founded in 1859 and listed by UNESCO in 2015. Do not miss the National Orchid Garden, and arrive early while the paths are cool.
+p Buddha Tooth Relic Temple | Chinatown | Buddhist temple | Buddha Tooth Relic Temple and Museum | A Tang-style temple opened in 2007 with a golden stupa upstairs and a roof garden. Maxwell Food Centre is directly opposite for lunch.
+p Sentosa | Sentosa Island | Resort island | | Beaches, Universal Studios and cable cars on an island linked by monorail, footbridge and road. It is an easy full day with children.
+q Is it always hot in Singapore? | Yes. Singapore lies about one degree north of the equator, so daytime temperatures stay around 31 to 33°C all year and nights rarely fall below 24°C. The difference between months is mainly rain. Pack light clothes, an umbrella and a layer for strong air conditioning.
+q Why does the sun rise so late in Singapore? | Singapore uses UTC+8 although its longitude would suit UTC+7. The clock was aligned with Peninsular Malaysia's change in 1982. As a result sunrise is close to 7 AM and sunset around 7 PM all year, with only a few minutes of difference in day length.
+q Which hawker centre should I visit first? | Maxwell Food Centre in Chinatown is an easy start, near the Buddha Tooth Relic Temple. Lau Pa Sat is handy for satay after a walk around Marina Bay. Singapore's hawker culture has been on UNESCO's intangible heritage list since 2020.

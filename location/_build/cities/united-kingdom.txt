@@ -1,0 +1,149 @@
+@london
+region: Greater London, England
+code: ENG
+area: 1,572 km²
+intro: Two thousand years of history line the Thames, from Roman walls to glass towers. London's great free museums make rainy days easy.
+months: CCFBBBBBBFFC
+best: April to June and September
+why: Parks are green, days are long and crowds are lighter than in July and August.
+hot: July
+cold: January
+wet: October to January, though light rain is possible in any month
+air: Heathrow (LHR), Gatwick (LGW), Stansted (STN), Luton (LTN) and City (LCY)
+move: The Tube, Elizabeth line and buses all take contactless cards with daily price caps. Central sights are often closer on foot than the map suggests.
+stay: South Bank, Covent Garden, Kensington, Shoreditch and King's Cross
+eat: Sunday roast, fish and chips, salt beef bagels, afternoon tea and Brick Lane curries
+p Tower of London | Tower Hill | UNESCO site | | A royal fortress begun by William the Conqueror in the 1070s. See the Crown Jewels early, then join a tour led by the Yeoman Warders, known as Beefeaters.
+p British Museum | Bloomsbury | Museum | | Two million years of human history, including the Rosetta Stone and Lewis Chessmen, under a striking glass-roofed court. General admission is free, and booking a slot saves queuing.
+p Tower Bridge | Tower Hill | Bridge | | The bridge opened in 1894 and still lifts for tall ships about 800 times a year. High walkways with glass floors look straight down on the traffic.
+p Big Ben and Parliament | Westminster | UNESCO site | Big Ben | Big Ben is the nickname of the bell inside Elizabeth Tower. Westminster Bridge and the south bank path give the best views of the Houses of Parliament.
+p Buckingham Palace | Westminster | Royal residence | | The monarch's London headquarters has 775 rooms. State Rooms normally open to visitors in summer, and the Changing of the Guard takes place out front on set days.
+p St Paul's Cathedral | City of London | Cathedral | | Wren's great dome has crowned the City since the early 1700s. Climb to the Whispering Gallery, then cross the Millennium Bridge to Tate Modern.
+q What is the difference between GMT and BST in London? | London uses Greenwich Mean Time, UTC+0, in winter and British Summer Time, UTC+1, in summer. Clocks go forward on the last Sunday in March and back on the last Sunday in October. The current offset is shown at the top of this page.
+q Which London museums are free? | The British Museum, National Gallery, Natural History Museum, Science Museum, V&A and Tate Modern all have free general admission, with charges for some special exhibitions. Three of them stand next to each other in South Kensington. Some ask you to reserve a free slot online at busy times.
+q Which London airport is closest to the centre? | London City is the nearest but has limited routes. Heathrow is the most convenient major airport, about 30 to 40 minutes away on the Elizabeth line. Gatwick takes around 30 minutes by fast train to Victoria. Stansted and Luton are further out.
+
+@manchester
+region: Greater Manchester, England
+code: ENG
+area: 116 km²
+intro: The first industrial city reinvented itself through music, football and media. Red-brick mills now hold bars, flats and studios.
+months: CCFBBBBBBFFC
+best: May to September
+why: Long evenings and the mildest weather fill the beer gardens and outdoor stages.
+hot: July
+cold: January
+wet: October to January, with showers likely at any time
+air: Manchester Airport (MAN)
+move: Metrolink trams reach Old Trafford, the Etihad Stadium, Salford Quays and the airport. Free buses circle the centre.
+stay: Northern Quarter, Ancoats, Deansgate, Castlefield and Salford Quays
+eat: Rusholme curries, Chinatown dim sum, Eccles cakes and Manchester tart
+p Old Trafford | Trafford | Football stadium | | Manchester United's home since 1910 is the largest club ground in the UK. Tours visit the tunnel and museum, but they do not run on match days.
+p John Rylands Library | Deansgate | Library | John Rylands Library | A neo-Gothic reading room that looks like a cathedral of books. It opened in 1900 and displays one of the oldest known fragments of the New Testament.
+p Manchester Cathedral | Medieval Quarter | Cathedral | | A 15th-century church with one of the widest naves in England and superb carved choir stalls. The Harvest Moon pubs and Chetham's Library are close by.
+p Science and Industry Museum | Castlefield | Museum | Science and Industry Museum | Set on the site of the world's oldest surviving passenger railway station. Major restoration is under way, so check which halls are open.
+p Castlefield | Castlefield | Historic district | | Canals, viaducts and a reconstructed Roman fort gate sit side by side. The National Trust's sky park occupies a disused Victorian railway viaduct above.
+p Manchester Town Hall | Albert Square | Civic building | | A Victorian Gothic masterpiece completed in 1877. It has been closed for a long restoration, but the exterior and clock tower still dominate Albert Square.
+q Does it always rain in Manchester? | Not as much as its reputation suggests. Manchester gets around 800 to 900 mm of rain a year, less than Glasgow or Cardiff, but it falls lightly on many days. A waterproof jacket is more useful than an umbrella, since showers often pass quickly.
+q Can I visit both Manchester football stadiums in a day? | Yes. Old Trafford and the Etihad Stadium are both on the Metrolink tram, about 30 minutes apart with a change in the centre. Tours sell out in school holidays and stop on match days, so check both fixture lists before booking.
+q What music is Manchester famous for? | Manchester produced The Smiths, Joy Division, New Order, The Stone Roses, Happy Mondays and Oasis. The Haçienda club helped launch British dance culture in the 1980s. Today Co-op Live, the AO Arena and smaller Northern Quarter venues keep the calendar full.
+
+@birmingham
+region: West Midlands, England
+code: ENG
+area: 268 km²
+intro: Britain's second city has more miles of canal than Venice, a serious curry habit and chocolate in its history. It sits right in the middle of England.
+months: CCFBBBBBBFFC
+best: May to September
+why: Canal towpaths and the many parks are at their best in long summer daylight.
+hot: July
+cold: January
+wet: October to January, with rain spread fairly evenly over the year
+air: Birmingham Airport (BHX)
+move: The centre is walkable. West Midlands Metro trams, local trains and buses go further, and fast trains reach London in about 80 minutes.
+stay: Brindleyplace, Jewellery Quarter, Digbeth and Colmore Row
+eat: Balti, Indian street food, Bournville chocolate and several Michelin-starred tasting menus
+p Library of Birmingham | Centenary Square | Library | | Interlocking metal circles wrap this 2013 library. Rooftop terraces and the Shakespeare Memorial Room are free to enjoy when open.
+p Birmingham Museum and Art Gallery | Chamberlain Square | Museum | Birmingham Museum and Art Gallery | Known for one of the finest Pre-Raphaelite collections anywhere and pieces of the Staffordshire Hoard. Galleries have been reopening in stages after building work.
+p Bullring and Grand Central | City centre | Shopping district | Bull Ring, Birmingham | A market has stood here since the 12th century. Today it is known for the disc-covered Selfridges building and the bronze bull that guards the entrance.
+p Cadbury World | Bournville | Family attraction | Cadbury World | A chocolate-themed attraction beside the historic Cadbury factory. Afterwards, walk through Bournville, the garden village built for the workers in the 1890s.
+p Gas Street Basin | Brindleyplace | Canal basin | Gas Street Basin | Painted narrowboats moor at the meeting point of two historic canals. It is a good starting point for towpath walks or a short boat trip.
+p Birmingham Botanical Gardens | Edgbaston | Garden | Birmingham Botanical Gardens | Victorian gardens opened in 1832, with glasshouses that range from rainforest to desert. Restoration of the glasshouses is planned, so check what is accessible.
+q Does Birmingham really have more canals than Venice? | By length, yes. Birmingham has about 35 miles of canals within the city, compared with roughly 26 miles in Venice, although Venice's are far more central to daily life. Gas Street Basin and Brindleyplace are the easiest places to see them on foot.
+q What is a Birmingham balti? | A balti is a fast-cooked curry served in the same thin steel bowl it is made in, developed by Pakistani restaurants in Birmingham in the 1970s. You eat it with naan rather than rice. The Balti Triangle is south of the centre, around Sparkbrook and Ladypool Road.
+q Is Birmingham a good base for Shakespeare's Stratford? | Yes. Trains to Stratford-upon-Avon take around 50 minutes from Birmingham Moor Street, so it works well as a day trip. Warwick Castle is also about half an hour away by train, and you could combine the two with an early start.
+
+@edinburgh
+region: Scotland
+code: SCT
+area: 263 km²
+intro: A castle on a volcanic rock, a medieval Old Town and a Georgian New Town. In August the festivals make Edinburgh the busiest stage in the world.
+months: CCFBBBBBBFCC
+best: May to September
+why: Days are long, with light until after 10 PM in June. August is exciting, crowded and expensive.
+hot: July
+cold: January
+wet: October to January, although rain can arrive in any month
+air: Edinburgh Airport (EDI)
+move: The centre is compact but hilly. Trams link the airport, New Town and Leith, and Lothian Buses cover the rest.
+stay: Old Town, New Town, Stockbridge, Leith and Bruntsfield
+eat: Haggis, neeps and tatties, Cullen skink, Scottish seafood in Leith and whisky
+p Edinburgh Castle | Castlehill | Castle | | Scotland's crown jewels and the tiny 12th-century St Margaret's Chapel sit high on Castle Rock. The One o'Clock Gun is fired at 1 PM every day except Sunday.
+p Royal Mile | Old Town | Historic street | | A run of streets between the castle and Holyrood, lined with narrow closes. Step into the side alleys to find quiet courtyards away from the tartan shops.
+p Arthur's Seat | Holyrood Park | Hill | Arthur's Seat | An extinct volcano 251 metres high, right beside the city. Allow about an hour to the top, wear proper shoes and expect wind at the summit.
+p Palace of Holyroodhouse | Holyrood | Royal palace | Holyrood Palace | The monarch's official residence in Scotland, once home to Mary, Queen of Scots. The ruined abbey beside it dates from 1128.
+p National Museum of Scotland | Chambers Street | Museum | | Dolly the sheep, the Lewis Chessmen and a soaring Victorian gallery share one free museum. The roof terrace gives a fine view of the castle.
+p Calton Hill | New Town | Viewpoint | | A short climb to a cluster of monuments, including an unfinished Parthenon. It is the easiest place to photograph the skyline at sunset.
+q How late does it stay light in Edinburgh in summer? | Around the longest day in late June, sunset in Edinburgh is close to 10 PM and twilight lingers towards 11 PM. Sunrise is before 4:30 AM, so light sleepers may want an eye mask. In late December the reverse applies, with sunset before 3:45 PM.
+q What is the Edinburgh Fringe? | The Fringe is the world's largest performing arts festival, held each August with thousands of shows across the city. It overlaps with the International Festival, Book Festival and Military Tattoo. Book rooms months ahead, because prices climb and availability disappears early.
+q Is Edinburgh walkable? | Yes, although it is hilly. The castle, Royal Mile, National Museum, Princes Street and Calton Hill are all within about 20 minutes of each other on foot. Cobbles and steep closes can be hard on ankles and wheels, so choose sturdy shoes.
+
+@glasgow
+region: Scotland
+code: SCT
+area: 175 km²
+intro: Scotland's largest city has bold Victorian buildings, free museums and one of the best live music scenes in Europe. Loch Lomond is under an hour away.
+months: CCFBBBBBBFCC
+best: May to September
+why: These are the driest, brightest months, with parks and street events in full swing.
+hot: July
+cold: January
+wet: October to January, on Scotland's rainier west side
+air: Glasgow Airport (GLA)
+move: A simple circular Subway links the centre and West End. Trains to Edinburgh take around 50 minutes.
+stay: West End, Merchant City, Finnieston and the city centre
+eat: Seafood in Finnieston, curry, haggis, square sausage rolls and vegan cafés
+p Kelvingrove Art Gallery and Museum | West End | Museum | | A Spitfire hangs near a stuffed elephant in this grand red sandstone museum. Dalí's Christ of Saint John of the Cross is the star painting, and entry is free.
+p Glasgow Cathedral | Cathedral precinct | Cathedral | | One of the few medieval Scottish cathedrals to survive the Reformation almost whole. The hillside Necropolis behind it is a Victorian city of tombs.
+p University of Glasgow | Gilmorehill | Historic campus | | Founded in 1451, the university moved here in the 1870s. Its cloisters and Gothic tower explain the constant Hogwarts comparisons.
+p George Square | City centre | Public square | | The city's main square, faced by the marble-filled City Chambers. It is being redesigned, so expect building work and some statues to be missing for now.
+p Riverside Museum | Clydeside | Museum | Riverside Museum | Zaha Hadid's zigzag-roofed building is packed with trams, locomotives and a recreated street. The tall ship Glenlee is moored outside on the Clyde.
+p Glasgow Botanic Gardens | West End | Garden | Glasgow Botanic Gardens | The curved Victorian Kibble Palace shelters tree ferns and marble statues. The gardens lead down to a riverside path through the West End.
+q Is Glasgow or Edinburgh better to visit? | Edinburgh has the castle and medieval skyline, while Glasgow has stronger music, shopping and nightlife, and many free museums. They are only about 50 minutes apart by train, so you can stay in one and visit the other. Glasgow is often cheaper in August.
+q How do I get to Loch Lomond from Glasgow? | Trains from Glasgow Queen Street reach Balloch, at the southern end of the loch, in around 50 minutes. Boat trips and easy walks start close to the station. For hills and quieter shores, continue by bus or car to Luss or Balmaha.
+q Who was Charles Rennie Mackintosh? | He was a Glasgow architect and designer, born in 1868, whose clean lines and rose motifs shaped the Glasgow Style. The Mackintosh House, the Willow Tea Rooms building and Scotland Street School show his work. The Glasgow School of Art was badly damaged by fires in 2014 and 2018.
+
+@liverpool
+region: Merseyside, England
+code: ENG
+area: 112 km²
+intro: The Beatles, two great football clubs and a grand waterfront shaped by the sea. Liverpool has more museums than any English city outside London.
+months: CCFBBBBBBFFC
+best: May to September
+why: Waterfront walks and outdoor festivals are most enjoyable in the longer days.
+hot: July
+cold: January
+wet: October to December, with a sea breeze all year
+air: Liverpool John Lennon Airport (LPL), with Manchester (MAN) for more long-haul routes
+move: The centre and docks are walkable. Merseyrail trains reach the beaches at Crosby and Formby, and ferries cross the Mersey.
+stay: Royal Albert Dock, Ropewalks, Georgian Quarter and Baltic Triangle
+eat: Scouse stew, Bold Street's global cafés and Chinatown, the oldest in Europe
+p Royal Albert Dock | Waterfront | Historic dock | Royal Albert Dock, Liverpool | Brick and iron warehouses from 1846, once the first fireproof stores of their type. They now hold museums, bars and The Beatles Story.
+p Royal Liver Building | Pier Head | Landmark | | Two copper Liver Birds watch over the city and sea from this 1911 building. A tour climbs to the clock tower for views along the Mersey.
+p Liverpool Cathedral | St James's Mount | Cathedral | | Britain's largest cathedral took 74 years to build and was finished in 1978. Entry is free, and lifts plus steps lead to the top of the tower.
+p Anfield | Anfield | Football stadium | | Liverpool FC's home since 1892, famous for the Kop and You'll Never Walk Alone. Stadium tours include the dressing rooms and club museum.
+p The Cavern Club | Mathew Street | Music venue | The Cavern Club | The Beatles played here 292 times between 1961 and 1963. Today's club is a close rebuild on much of the same site, with live music every day.
+p Museum of Liverpool | Pier Head | Museum | Museum of Liverpool | A free waterfront museum on the city's people, sport and music. The upstairs window frames the Three Graces perfectly.
+q What Beatles sights can I visit in Liverpool? | Start with The Beatles Story at Royal Albert Dock and the Cavern Club on Mathew Street. The National Trust runs tours of the childhood homes of John Lennon and Paul McCartney, which must be booked. Buses and taxis also visit Penny Lane and Strawberry Field.
+q Is Liverpool still a UNESCO World Heritage Site? | No. Liverpool's Maritime Mercantile City was listed in 2004 but removed in July 2021, after UNESCO objected to waterfront development, including a new football stadium. The historic docks and Three Graces are still there to visit, and the city remains a UNESCO City of Music.
+q How far is Liverpool from Manchester? | The cities are about 50 km apart. Fast trains take 35 to 50 minutes from Liverpool Lime Street, so a day trip works easily in either direction. This route was the world's first inter-city passenger railway when it opened in 1830.

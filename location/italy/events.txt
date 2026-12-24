@@ -2,11 +2,12 @@
 # Italy events — shown on /location/italy/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (Italy time, 24h) | photo | link
+#   start | end | name | category | place | start time (Italy time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. rome. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,4 +16,7 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2027-09-04 | 2027-09-05 | F1 Italian Grand Prix | Sport | Monza |  | /events/img/thumbs/formula-1.webp | /events/formula-1/
+2027-01-23 | 2027-02-09 | Venice Carnival | Culture | Across Venice | | | https://www.carnevale.venezia.it/en/ | venice
+2027-04-13 | 2027-04-18 | Salone del Mobile | Exhibition | Fiera Milano, Rho | | | https://www.salonemilano.it/en | milan
+2027-05-08 | 2027-11-21 | Venice Architecture Biennale | Exhibition | Giardini and Arsenale, Venice | | | https://www.labiennale.org/en | venice
+2027-09-04 | 2027-09-05 | F1 Italian Grand Prix | Sport | Monza |  | /events/img/thumbs/formula-1.webp | /events/formula-1/ | milan

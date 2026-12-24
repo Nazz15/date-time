@@ -1,0 +1,95 @@
+@rome
+region: Lazio
+area: 1,285 km²
+intro: Italy's capital layers ancient ruins, Baroque fountains and the Vatican into one walkable centre. Evenings are for piazzas and long dinners.
+months: CFFBBFHHBBFC
+best: April to May and mid-September to October
+why: It is warm but not punishing, which matters at shadeless sites such as the Forum.
+hot: July and August
+cold: January
+wet: October to December
+air: Fiumicino (FCO) and Ciampino (CIA)
+move: The historic centre is best on foot. Two main metro lines serve the Colosseum and Vatican areas, with buses and trams beyond.
+stay: Centro Storico, Trastevere, Monti, Prati and Testaccio
+eat: Carbonara, cacio e pepe, amatriciana, supplì, artichokes and pizza al taglio
+p Colosseum | Celio | UNESCO site | | The largest amphitheatre of the ancient world held at least 50,000 spectators. Combined tickets include the Forum and Palatine Hill, and time slots sell out quickly.
+p Roman Forum | Campitelli | UNESCO site | | Temples, arches and courts at the centre of the Roman world. Walk the Via Sacra from the Arch of Titus, and look down on it all from Palatine Hill.
+p Trevi Fountain | Trevi | Fountain | | A Baroque showpiece finished in 1762. Coins thrown in go to charity. Access close to the water is now controlled at busy times, so try early morning.
+p Pantheon | Pigna | Ancient temple | Pantheon, Rome | Nearly 1,900 years old and still roofed by the world's largest unreinforced concrete dome. Rain falls through the open oculus and drains away in the floor.
+p St Peter's Basilica | Vatican City | Basilica | St. Peter's Basilica | The largest church in the world holds Michelangelo's Pietà and Bernini's bronze canopy. Climb the dome for a view of the square. Shoulders and knees must be covered.
+p Castel Sant'Angelo | Borgo | Fortress museum | Castel Sant'Angelo | Hadrian's mausoleum became a papal fortress and hiding place. The rooftop looks across the Tiber to St Peter's, and is especially good at dusk.
+q Is Vatican City in a different time zone from Rome? | No. Vatican City sits inside Rome and uses the same clock, Central European Time, with summer time from late March to late October. There is no border check at St Peter's Square, although you do pass security to enter the basilica and museums.
+q How many days do you need in Rome? | Three days is comfortable for a first visit. Give one to the Colosseum, Forum and Palatine, one to the Vatican Museums and St Peter's, and one to the Pantheon, Trevi Fountain and Piazza Navona. A fourth day suits Ostia Antica or Villa Borghese.
+q Can you drink from Rome's street fountains? | Yes. More than 2,000 small iron fountains, called nasoni, run constantly with clean, cold drinking water from the city supply. Bring a bottle and refill for free. Block the spout with a finger and water arcs from a small hole on top.
+
+@milan
+region: Lombardy
+area: 182 km²
+intro: Italy's business and fashion capital has a marble cathedral, Leonardo's Last Supper and a serious aperitivo hour. Lake Como is an easy escape.
+months: CCFBBBHHBBCC
+best: April to June and September to October
+why: Terraces are open and temperatures comfortable. Design Week in April and fashion weeks fill hotels.
+hot: July
+cold: January
+wet: October and November, with another wet spell in spring
+air: Malpensa (MXP), Linate (LIN) and Bergamo (BGY)
+move: Five metro lines cover the city, and the M4 reaches Linate Airport. Historic trams still rattle through the centre.
+stay: Duomo, Brera, Navigli, Porta Nuova and Isola
+eat: Risotto alla milanese, cotoletta, ossobuco, panettone and panzerotti
+p Milan Cathedral | Piazza del Duomo | Cathedral | | A forest of marble spires and more than 3,000 statues took nearly six centuries to complete. Go up to the rooftop terraces to walk among them.
+p Galleria Vittorio Emanuele II | Piazza del Duomo | Historic arcade | | A glass-domed shopping arcade from the 1870s, home to luxury names and old cafés. Tradition says a spin on the mosaic bull brings luck.
+p The Last Supper | Santa Maria delle Grazie | UNESCO site | Santa Maria delle Grazie, Milan | Leonardo painted his mural in a convent dining hall in the 1490s. Small groups get 15 minutes each, and tickets usually vanish weeks or months ahead.
+p Sforza Castle | Parco Sempione | Castle | Sforza Castle | The dukes of Milan ruled from this brick fortress. Its museums include Michelangelo's final, unfinished Pietà, and the park behind is ideal for a break.
+p La Scala | Piazza della Scala | Opera house | La Scala | The world's most famous opera house opened in 1778. The season begins on 7 December, and the museum lets you peek into the auditorium.
+p Navigli | Porta Ticinese | Canal district | Navigli | Canals that once carried marble for the cathedral are now lined with bars. Come at aperitivo time, or on the last Sunday of the month for antiques.
+q How do I get tickets for The Last Supper? | Tickets go on sale in blocks on the official Cenacolo Vinciano website, usually a few months ahead, and disappear quickly. Each group gets only 15 minutes. If you miss out, check early for cancellations or choose a guided city tour that includes entry.
+q What is aperitivo in Milan? | Aperitivo is the early evening drink, roughly from 6 PM to 9 PM, served with snacks and sometimes a small buffet. Campari and the Negroni Sbagliato both have Milanese roots. Navigli, Brera and Isola are the most popular areas for it.
+q Can I visit Lake Como from Milan in a day? | Yes. Trains from Milano Centrale reach Varenna in about an hour, and ferries cross to Bellagio in around 15 minutes. Trains to Como town take 40 to 60 minutes. Start early in summer, because boats and restaurants fill up by lunchtime.
+
+@naples
+region: Campania
+area: 119 km²
+intro: The birthplace of pizza is loud, layered and full of life. Vesuvius looms over the bay, with Pompeii, Capri and the Amalfi Coast within reach.
+months: FFFBBBHHBBFF
+best: April to June and September to October
+why: These are the most pleasant months for Pompeii, where there is little shade.
+hot: July and August
+cold: January
+wet: October to December
+air: Naples International (NAP), about 7 km from the centre
+move: Metro line 1 has striking art stations, and funiculars climb to Vomero. Circumvesuviana trains run to Pompeii and Sorrento.
+stay: Centro Storico, Chiaia, Vomero and the Lungomare
+eat: Pizza margherita, fried pizza, sfogliatella, ragù and babà
+p Pompeii | Pompei | UNESCO site | Pompeii | A Roman town buried by Vesuvius in AD 79, about 35 minutes away by train. Bring water and sun protection, and allow at least three hours.
+p Naples National Archaeological Museum | Centro Storico | Museum | National Archaeological Museum, Naples | The best finds from Pompeii and Herculaneum are here, including the Alexander Mosaic. See it before or after the ruins to bring them to life.
+p Mount Vesuvius | Vesuvius National Park | Volcano | Mount Vesuvius | The only volcano on mainland Europe to erupt in the last century. A gravel path climbs to the crater rim, with timed tickets booked online.
+p Castel dell'Ovo | Borgo Marinari | Castle | Castel dell'Ovo | The city's oldest castle stands on a small seafront island. Legend says Virgil hid an egg in its foundations. Restoration has limited access, so check first.
+p San Domenico Maggiore and Spaccanapoli | Centro Storico | Historic street | Spaccanapoli (street) | A ruler-straight street that splits the old city along its ancient Greek grid. Churches, workshops and street food crowd every corner.
+p Royal Palace of Naples | Piazza del Plebiscito | Palace | Royal Palace of Naples | Spanish viceroys and Bourbon kings lived here from the 17th century. It faces the vast curve of Piazza del Plebiscito, next to the San Carlo opera house.
+q How do I get from Naples to Pompeii? | The Circumvesuviana train from Napoli Garibaldi to Pompei Scavi takes around 35 to 40 minutes and stops by the entrance. It can be crowded, so watch your bag. In the main season, the Campania Express offers a more comfortable service with fewer stops.
+q Where was pizza invented? | Modern pizza comes from Naples. The Margherita is said to have been named after Queen Margherita in 1889. In 2017 UNESCO recognised the art of the Neapolitan pizza maker. Around Via dei Tribunali you will find several of the city's best-known pizzerias, often with queues.
+q Is Naples safe for tourists? | Naples is generally fine for visitors who use normal big-city care. The main problem is petty theft, so keep phones and bags secure on trains, around the central station and in crowds. Traffic is chaotic, so cross roads with confidence and patience.
+
+@venice
+region: Veneto
+area: 415 km²
+intro: More than a hundred islands joined by bridges, with no cars at all. Venice is most magical early in the morning, late at night and out of season.
+months: CFFBBFHHBBFC
+best: April to May and September to October
+why: Light is beautiful and the heat is bearable. Winter is quiet, atmospheric and sometimes flooded.
+hot: July
+cold: January
+wet: April to June and October to November, with high tides most likely in late autumn
+air: Venice Marco Polo (VCE) and Treviso (TSF)
+move: Walk, or take a vaporetto water bus. Day passes pay off quickly, and traghetto gondolas cross the Grand Canal for a small fare.
+stay: San Marco, Dorsoduro, Cannaregio, Castello and Giudecca
+eat: Cicchetti, sarde in saor, squid ink risotto, bigoli and spritz
+p St Mark's Basilica | San Marco | Basilica | St Mark's Basilica | Gold mosaics cover the ceilings of this Byzantine church, which was the doges' own chapel. Bags are not allowed inside, and modest dress is required.
+p Doge's Palace | San Marco | Palace | Doge's Palace | The seat of Venetian power for centuries, in pink and white Gothic stone. The route crosses the Bridge of Sighs into the old prison.
+p Rialto Bridge | San Polo | Bridge | Rialto Bridge | The oldest of the four Grand Canal bridges was completed in 1591. Visit the fish market beside it in the morning, before the crowds arrive.
+p Grand Canal | City-wide | Waterway | Grand Canal (Venice) | A 3.8 km water highway lined with more than 170 palaces. Vaporetto line 1 travels all of it slowly, which makes for a good-value tour.
+p Murano | Venetian Lagoon | Island | Murano | Glassmakers were moved to this island in 1291 because of the fire risk. See a furnace at work, then continue by boat to colourful Burano.
+p Gallerie dell'Accademia | Dorsoduro | Museum | Gallerie dell'Accademia | The finest collection of Venetian painting, with Bellini, Titian, Giorgione and Veronese. Leonardo's Vitruvian Man belongs here but is rarely displayed.
+q Do I have to pay to enter Venice? | On certain busy days, day visitors must register and pay an access fee, a scheme introduced in 2024 and extended since. Overnight guests do not pay it but still need to register, as they pay tourist tax instead. The dates change each year, so check the official city website.
+q When does Venice flood? | High tides, called acqua alta, are most likely between October and January. Since 2020 the MOSE barriers have been raised to block the highest tides, so serious flooding is now less common. Low spots such as St Mark's Square can still get wet at moderate levels.
+q How much does a gondola ride cost in Venice? | The city sets official gondola prices, which are higher after 7 PM and cover the whole boat of up to five people, not each person. Confirm the price and length before boarding. For a cheap crossing, use a traghetto, a shared gondola over the Grand Canal.

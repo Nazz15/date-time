@@ -1,0 +1,97 @@
+@mexico-city
+region: Mexico City (CDMX)
+area: 1,485 km²
+intro: An Aztec capital, a Spanish colonial centre and a modern megacity in one, at 2,240 metres above sea level. Museums and tacos are both world class.
+months: BBBBFRRRRFBB
+best: November to April
+why: Skies are dry and sunny, with cool nights. Late February to March brings purple jacaranda trees into bloom.
+hot: April and May
+cold: January
+wet: June to September, typically as late afternoon storms
+air: Benito Juárez International (MEX) and Felipe Ángeles (NLU)
+move: The metro is cheap and extensive, but packed at rush hour. App taxis and the Metrobús are easier with luggage.
+stay: Roma, Condesa, Centro Histórico, Polanco and Coyoacán
+eat: Tacos al pastor, tamales, chilaquiles, tlacoyos and churros with chocolate
+p Zócalo | Centro Histórico | UNESCO site | Zócalo | One of the largest squares in the world, built over the Aztec capital. The cathedral, National Palace and a giant flag surround it.
+p Templo Mayor | Centro Histórico | Archaeological site | Templo Mayor | Ruins of the main Aztec temple, uncovered after electrical workers struck a carved stone in 1978. The museum displays the finds next door.
+p National Museum of Anthropology | Chapultepec | Museum | National Museum of Anthropology (Mexico) | Mexico's most important museum, home of the Aztec Sun Stone. A single column holds up the giant courtyard roof. Give it at least three hours.
+p Palacio de Bellas Artes | Centro Histórico | Theatre and museum | Palacio de Bellas Artes | White marble outside and Art Deco inside, with murals by Rivera, Orozco and Siqueiros. Ballet Folklórico performs here regularly.
+p Frida Kahlo Museum | Coyoacán | Museum | Frida Kahlo Museum | The cobalt Casa Azul where Kahlo was born and died. Tickets are sold online for set times and often sell out days ahead.
+p Teotihuacan | State of Mexico | UNESCO site | Teotihuacan | Pyramids of the Sun and Moon line an ancient avenue about 50 km north-east. Arrive at opening time, and bring a hat and water.
+q Will the altitude affect me in Mexico City? | It might. The city is about 2,240 metres above sea level, and some visitors feel short of breath, tired or mildly headachy for a day or two. Take it slowly at first, drink water and go easy on alcohol. Speak to a doctor beforehand if you have a heart or lung condition.
+q Does Mexico City still use daylight saving time? | No. Mexico abolished daylight saving for most of the country in October 2022, so the capital stays on UTC-6 all year. Some towns along the US border still change their clocks. The gap with New York and Los Angeles therefore shifts by an hour in summer.
+q Is Teotihuacan an easy day trip? | Yes. Buses leave from the Terminal del Norte and take about an hour, and tours and app taxis also go. Half a day is enough. There is almost no shade, so go early. Climbing the pyramids has been restricted in recent years, so check the current rules.
+
+@guadalajara
+region: Jalisco
+code: JAL
+area: 151 km²
+intro: Mariachi, tequila and charro rodeo all come from Guadalajara and its surroundings. Mexico's second metropolis has a near-perfect climate.
+months: BBBBHRRRRBBB
+best: October to April
+why: Days are warm, dry and sunny, with cool nights.
+hot: May
+cold: January
+wet: June to September
+air: Guadalajara International (GDL)
+move: Light rail line 3 links the centre with Tlaquepaque and Zapopan. App taxis are easy to use.
+stay: Colonia Americana, Centro Histórico, Tlaquepaque and Providencia
+eat: Torta ahogada, birria, carne en su jugo, tejuino and tequila
+p Guadalajara Cathedral | Centro Histórico | Cathedral | Guadalajara Cathedral | Yellow-tiled twin spires rebuilt after an earthquake in 1818 are the city's symbol. Four plazas form a cross around the building.
+p Hospicio Cabañas | Centro Histórico | UNESCO site | Hospicio Cabañas | A vast former orphanage decorated with José Clemente Orozco's murals. Lie on a bench to look up at The Man of Fire in the dome.
+p Tlaquepaque | Tlaquepaque | Craft town | Tlaquepaque | Galleries, glassmakers and pottery shops fill colonial houses on pedestrian streets. Mariachis play at El Parián, a ring of cantinas around a courtyard.
+p Teatro Degollado | Centro Histórico | Theatre | Teatro Degollado | A neoclassical theatre from 1866 with a painted ceiling inspired by Dante. The Jalisco Philharmonic is based here.
+p Tequila | Jalisco | UNESCO area | Tequila, Jalisco | The town that gave the spirit its name, surrounded by blue agave fields. Tours visit distilleries, and a themed train runs on some days.
+p Lake Chapala | Jalisco | Lake | Lake Chapala | Mexico's largest lake is about an hour south. Ajijic, with its murals and cafés, and Chapala's promenade are the best stops.
+q Can I visit Tequila from Guadalajara? | Yes. The town of Tequila is about 65 km north-west, roughly an hour by road. Buses run often, and tours include several distilleries. A tourist train operates mostly at weekends. If you plan to taste, leave the car behind and book a driver or tour.
+q What is a torta ahogada? | It is Guadalajara's signature sandwich, a crusty birote roll filled with pork and drowned in tomato and chilli sauce. Order it media ahogada for less heat, since the chile de árbol sauce is fierce. It is messy, and locals say it cures a hangover.
+q Is Guadalajara the home of mariachi? | Mariachi grew out of rural Jalisco, with the town of Cocula often named as its cradle, and Guadalajara made it famous. UNESCO recognised it as intangible heritage in 2011. The city hosts a big international mariachi festival, usually around late August and early September.
+
+@monterrey
+region: Nuevo León
+code: NLE
+area: 324 km²
+intro: Mexico's industrial capital is ringed by jagged mountains. Come for canyons, climbing and grilled beef, plus a park in an old steelworks.
+months: FBBBFHHHRBBF
+best: February to April and October to November
+why: Hiking weather is at its best, avoiding both summer heat and winter cold fronts.
+hot: July and August
+cold: January
+wet: August to October, with September normally wettest
+air: Monterrey International (MTY)
+move: The Metrorrey lines cover the centre and Fundidora Park. A car or app taxi is needed for the mountains.
+stay: San Pedro Garza García, Centro, Barrio Antiguo and Valle Oriente
+eat: Cabrito, arrachera, machaca con huevo, frijoles con veneno and glorias sweets
+p Fundidora Park | Centro | Park | Fundidora Park | Blast furnaces from a century-old steelworks stand in a large green park. Ride to the top of furnace number three, now a steel museum.
+p Macroplaza | Centro | Public square | Macroplaza | One of the biggest city squares in the world, running from the cathedral to the Government Palace. The orange Lighthouse of Commerce fires a green laser at night.
+p Cerro de la Silla | Guadalupe | Mountain | Cerro de la Silla | The saddle-shaped mountain on every postcard of the city. A stiff hike leads to an abandoned cable car station and wide views.
+p MARCO | Centro | Museum | Museo de Arte Contemporáneo de Monterrey | A contemporary art museum by Ricardo Legorreta, marked by Juan Soriano's giant bronze dove. It sits at the southern end of the Macroplaza.
+p García Caves | García | Caves | Grutas de García | Caverns with huge stalactites and marine fossils, first explored in 1843. A cable car climbs to the entrance, around 45 minutes from the centre.
+p Paseo Santa Lucía | Centro | Canal walk | Paseo Santa Lucía | A 2.5 km man-made river lined with fountains and restaurants. Boats run between the Macroplaza and Fundidora Park.
+q What are the best hikes near Monterrey? | Chipinque, above San Pedro, has marked trails with city views and is the easiest start. Cerro de la Silla is steeper. La Huasteca canyon is famous for climbing and dramatic rock walls. Start early, carry plenty of water and avoid summer afternoons.
+q Is Monterrey on the same time as Texas? | Only for part of the year. Monterrey stays on UTC-6 all year because Mexico ended daylight saving in 2022. It matches Houston, Dallas and San Antonio in winter, but is one hour behind them from March to November. Some border towns do follow the US change.
+q What food is Monterrey known for? | Monterrey is known for cabrito, young goat roasted over coals, and for carne asada, which is close to a weekend ritual. Machaca con huevo, dried beef with eggs, is the classic breakfast. Flour tortillas are more common here than corn.
+
+@cancun
+region: Quintana Roo
+code: ROO
+intro: White sand and turquoise water on the Caribbean, with Maya ruins and cenotes close by. Cancún keeps Eastern Standard Time all year.
+months: BBBBFFFFRRFB
+best: December to April
+why: Days are sunny and dry with lower humidity. March is spring break season, so expect parties and high prices.
+hot: August
+cold: January
+wet: September and October, inside the June to November hurricane season
+air: Cancún International (CUN)
+move: Buses R1 and R2 run the length of the Hotel Zone. ADO coaches, ferries and the Tren Maya reach other destinations.
+stay: Hotel Zone, Downtown Cancún, Puerto Juárez and Costa Mujeres
+eat: Cochinita pibil, tikin xic fish, sopa de lima, panuchos and marquesitas
+p Playa Delfines | Hotel Zone | Beach | Cancún | A wide public beach without a wall of hotels behind it, and the spot for the colourful Cancún sign. Waves can be strong, so obey the flags.
+p El Rey Ruins | Hotel Zone | Archaeological site | El Rey (archaeological site) | A small Maya site opposite the beach hotels, dating mostly from 1200 to 1500. Dozens of large iguanas now rule the platforms.
+p Isla Mujeres | Mujeres Bay | Island | Isla Mujeres | A slow-paced island 20 to 30 minutes away by ferry. Playa Norte is one of Mexico's best beaches, and golf carts replace cars.
+p Cancún Underwater Museum | Mujeres Bay | Underwater museum | Cancún Underwater Museum | Hundreds of sculptures on the sea floor, made to encourage coral growth. See them by snorkel, scuba or glass-bottom boat.
+p Chichen Itza | Yucatán | UNESCO site | Chichen Itza | The great Maya city and its El Castillo pyramid are about two and a half hours inland. Leave early to beat the tour buses and the heat.
+p Tulum | Tulum | Archaeological site | Tulum | A walled Maya port on a cliff above the Caribbean, two hours south. Arrive at opening time, and pair it with a swim in a cenote.
+q What time zone is Cancún in? | Cancún uses Eastern Standard Time, UTC-5, all year without daylight saving. It is one hour ahead of Mexico City. It matches New York and Miami in winter, but is an hour behind them from March to November. Check your tour times if you cross into Yucatán, which is on Central time.
+q When is seaweed season in Cancún? | Sargassum seaweed can arrive from about March or April to October, with amounts that vary widely by week and beach. Hotels and crews clear it daily. Isla Mujeres and the north-facing side of the Hotel Zone are usually less affected. Check recent beach reports before you travel.
+q Is it better to stay in Cancún or Playa del Carmen? | Cancún has bigger resorts, livelier nightlife and is closer to the airport. Playa del Carmen, about an hour south, is more walkable, with shops and restaurants along Quinta Avenida and ferries to Cozumel. For ruins and cenotes, Playa is slightly more central.

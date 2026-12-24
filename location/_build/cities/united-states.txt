@@ -1,0 +1,149 @@
+@new-york
+region: New York State
+code: NY
+area: 778 km²
+intro: Five boroughs, countless neighbourhoods and a skyline everyone knows. New York is best explored on foot, one district at a time.
+months: CCFBBBHHBBBC
+best: April to June and September to early November
+why: Temperatures are comfortable for walking, and Central Park shows off its spring blossom or autumn colour.
+hot: July
+cold: January
+wet: Rain is spread evenly through the year, with thunderstorms in summer and snow possible from December to March
+air: John F. Kennedy (JFK), LaGuardia (LGA) and Newark (EWR)
+move: The subway runs all day and night, and you can tap in with a bank card. The Staten Island Ferry is free.
+stay: Midtown, Lower East Side, Upper West Side, Williamsburg and Long Island City
+eat: Pizza by the slice, bagels with lox, pastrami on rye, dim sum and cheesecake
+p Statue of Liberty | New York Harbor | UNESCO site | | A gift from France, dedicated in 1886. Ferries also stop at Ellis Island and its immigration museum. Crown access is limited and needs booking well ahead.
+p Central Park | Manhattan | Park | | An 843-acre landscaped park in the middle of Manhattan. Bethesda Terrace, the Ramble and the Bow Bridge are highlights, and rowing boats operate in the warmer months.
+p Empire State Building | Midtown | Skyscraper | | The Art Deco tower was the world's tallest building from 1931 until about 1970. Its open-air 86th-floor deck stays busy into the night.
+p Times Square | Midtown | Public square | | Billboards, Broadway theatres and crowds at every hour. The New Year's Eve ball drop has been held here since 1907.
+p Brooklyn Bridge | Lower Manhattan and Brooklyn | Bridge | | An 1883 suspension bridge with a raised walkway. Start from the Brooklyn side so that the Manhattan skyline is in front of you.
+p Metropolitan Museum of Art | Upper East Side | Museum | | One of the world's great museums, with an Egyptian temple, European masters and arms and armour. Choose a few galleries, because you will not see it all.
+q What is the difference between EST and EDT in New York? | New York uses Eastern Standard Time, UTC-5, in winter and Eastern Daylight Time, UTC-4, in summer. Clocks go forward on the second Sunday in March and back on the first Sunday in November. People often just say ET, which covers both.
+q Which New York airport is best for Manhattan? | LaGuardia is closest but has no rail link. JFK connects by AirTrain to the subway and Long Island Rail Road, and Newark by train to Penn Station. Allow around an hour from any of them, and more by road at rush hour.
+q How many days do you need in New York? | Four days gives a good first look: one for Lower Manhattan and the Statue of Liberty, one for Midtown, one for Central Park and the museums, and one for Brooklyn. Group sights by area to cut down on subway time.
+
+@los-angeles
+region: California
+code: CA
+area: 1,299 km²
+intro: Beaches, film studios and canyon trails spread across a vast, sunny city. Plan by neighbourhood, because crossing LA takes time.
+months: FFFBBBFFBBBF
+best: March to May and September to November
+why: Weather is warm and dry, with fewer visitors than in summer. Coastal mornings are often grey in May and June.
+hot: August
+cold: December and January
+wet: December to March, with almost no rain in summer
+air: Los Angeles International (LAX), plus Burbank (BUR) and Long Beach (LGB)
+move: Most people drive, but Metro rail reaches Hollywood, Downtown and Santa Monica. Avoid the freeways at rush hour.
+stay: Santa Monica, West Hollywood, Hollywood, Downtown and Venice
+eat: Tacos, Korean barbecue, smash burgers, French dip sandwiches and sushi
+p Griffith Observatory | Griffith Park | Observatory | | An Art Deco observatory with free exhibits and views from Downtown to the Pacific. It is one of the best places to photograph the Hollywood Sign.
+p Hollywood Sign | Hollywood Hills | Landmark | | Put up in 1923 as an advert for a housing development called Hollywoodland. Trails in Griffith Park lead to viewpoints behind and below the letters.
+p Santa Monica Pier | Santa Monica | Pier | | A 1909 pier with a small amusement park and a solar-powered Ferris wheel. It marks the traditional end of Route 66, and sunset is the time to visit.
+p Getty Center | Brentwood | Museum | | A hilltop art museum with gardens and wide city views, reached by a short tram ride. Admission is free, though parking is charged.
+p Hollywood Walk of Fame | Hollywood | Landmark | | More than 2,700 stars line Hollywood Boulevard and Vine Street. The TCL Chinese Theatre, with its celebrity handprints, is on the same stretch.
+p Venice Beach | Venice | Beach | Venice, Los Angeles | Skaters, street performers and Muscle Beach share a busy boardwalk. A few streets inland, the quiet Venice Canals make a lovely short walk.
+q Do I need a car in Los Angeles? | Not always. If you stay near Santa Monica, Hollywood or Downtown, Metro rail and ride-hailing apps cover the main sights. A car helps for Malibu, canyon hikes and theme parks. Check parking charges first, because they add up quickly.
+q What is June Gloom in Los Angeles? | June Gloom is a layer of low cloud that forms over the cool ocean and drifts inland, mostly in May and June. Beaches can stay grey until midday or later, while inland areas are sunny. Plan museums or the hills for the morning.
+q When will Los Angeles host the Olympics? | Los Angeles hosts the Summer Olympics from 14 to 30 July 2028, with the Paralympics following in August. The city also staged the Games in 1932 and 1984. Expect high demand for rooms, and check official channels for tickets.
+
+@chicago
+region: Illinois
+code: IL
+area: 607 km²
+intro: The birthplace of the skyscraper faces a lake as wide as a sea. Architecture, blues and deep-dish pizza are the city's calling cards.
+months: CCCFBBBBBFCC
+best: May to September
+why: Lakefront beaches, festivals and architecture cruises are all running.
+hot: July
+cold: January
+wet: April to August, often as thunderstorms, with snow from about November to March
+air: O'Hare International (ORD) and Midway (MDW)
+move: The 'L' trains reach both airports and circle Downtown on elevated tracks. The Lakefront Trail is ideal by bike.
+stay: The Loop, River North, West Loop, Wicker Park and Lincoln Park
+eat: Deep-dish and tavern-style pizza, Italian beef, Chicago-style hot dogs and caramel popcorn
+p Millennium Park | The Loop | Park | | Home of Cloud Gate, the mirrored sculpture everyone calls the Bean. Frank Gehry's bandshell hosts free summer concerts, and there is an ice rink in winter.
+p Willis Tower | The Loop | Skyscraper | | Formerly the Sears Tower, it was the world's tallest building for about 25 years. Glass boxes at the Skydeck stick out from the 103rd floor.
+p Art Institute of Chicago | The Loop | Museum | | Bronze lions guard one of America's top art museums. Look for Seurat's La Grande Jatte, Hopper's Nighthawks and Grant Wood's American Gothic.
+p Navy Pier | Streeterville | Pier | | A long pier on Lake Michigan with a giant Ferris wheel, theatres and boat trips. Fireworks light up the lake on some summer evenings.
+p Field Museum | Museum Campus | Museum | | Meet SUE, one of the most complete Tyrannosaurus rex skeletons ever found. The Shedd Aquarium and Adler Planetarium are within walking distance.
+p Lincoln Park Zoo | Lincoln Park | Zoo | | A free zoo founded in 1868, set in a lakeside park. The nearby conservatory and nature boardwalk give a fine view of the skyline.
+q Why is Chicago called the Windy City? | The nickname dates from the 19th century, and its origin is debated. Some link it to boastful politicians, others simply to the breeze off Lake Michigan. Chicago is not America's windiest city, but winter gusts between tall buildings can feel bitter.
+q What is the best way to see Chicago's architecture? | Take a river cruise, which usually runs from spring to autumn and passes dozens of landmark buildings with a guide. The Chicago Architecture Center also leads walking tours all year. For the view from above, choose Willis Tower or the former John Hancock Center.
+q How cold does Chicago get in winter? | January highs average around freezing, and nights are well below it. Arctic spells can push temperatures under -20°C, and wind makes it feel colder. Bring proper boots, gloves and a windproof coat, and allow for flight delays when snow is forecast.
+
+@houston
+region: Texas
+code: TX
+area: 1,740 km²
+intro: The home of Mission Control is one of America's most diverse cities, with superb museums and a food scene to match. Summers are hot and sticky.
+months: FBBBFHHHHBBF
+best: February to April and October to November
+why: Humidity eases, so parks and patios are far more enjoyable.
+hot: August
+cold: January
+wet: May to October, with hurricane season running from June to November
+air: George Bush Intercontinental (IAH) and William P. Hobby (HOU)
+move: Houston is built for driving. METRORail links Downtown, the Museum District and NRG Park.
+stay: Downtown, Museum District, Montrose, The Heights and Galleria
+eat: Tex-Mex, brisket, Viet-Cajun crawfish, kolaches and Nigerian food
+p Space Center Houston | Clear Lake | Space museum | Space Center Houston | The visitor centre for NASA's Johnson Space Center. Tram tours go to the restored Apollo Mission Control room and a real Saturn V rocket.
+p Museum of Fine Arts, Houston | Museum District | Museum | Museum of Fine Arts, Houston | One of the largest art museums in the United States, joined by light-filled tunnels. The Kinder Building added modern and contemporary galleries in 2020.
+p Buffalo Bayou Park | Downtown and Montrose | Park | Buffalo Bayou | Trails and skyline views follow the city's historic waterway. An underground cistern hosts art, and bats emerge from Waugh Drive Bridge at dusk.
+p Houston Museum of Natural Science | Hermann Park | Museum | Houston Museum of Natural Science | Known for a huge dinosaur hall, gems and Egyptian galleries. The butterfly centre is a warm glass pyramid with a waterfall.
+p The Menil Collection | Montrose | Museum | Menil Collection | A free museum of Surrealism, antiquities and modern art in a peaceful leafy campus. The Rothko Chapel is a short walk away.
+p San Jacinto Monument | La Porte | Monument | San Jacinto Monument | A 172-metre column topped with a star marks where Texas won independence in 1836. It is among the tallest masonry columns in the world.
+q How far is Space Center Houston from Downtown? | It is about 40 km south-east of Downtown, usually 30 to 45 minutes by car outside rush hour. Public transport is slow, so most visitors drive or take a tour. Allow at least four hours, and reserve a time slot for the tram tours.
+q When is the Houston Rodeo? | The Houston Livestock Show and Rodeo runs for about three weeks each year, usually from late February or early March, at NRG Park. It combines rodeo, a carnival and big-name concerts, and is one of the largest events of its kind anywhere.
+q Is Houston at risk from hurricanes? | Yes. The Atlantic hurricane season runs from June to November and peaks between mid-August and October. Flooding from heavy rain is often the main danger, as during Harvey in 2017. If you visit then, follow National Weather Service updates and keep bookings flexible.
+
+@miami
+region: Florida
+code: FL
+area: 145 km²
+intro: Art Deco hotels, Cuban coffee and warm water all year. Miami is America's gateway to Latin America, and winter is its high season.
+months: BBBBFRRRRRFB
+best: December to April
+why: Days are dry, sunny and warm without the summer humidity.
+hot: August
+cold: January
+wet: May to October, with hurricane season from June to November
+air: Miami International (MIA), with Fort Lauderdale (FLL) to the north
+move: A free Metromover loops Downtown and Brickell. Buses and ride-hailing connect the mainland with Miami Beach.
+stay: South Beach, Brickell, Wynwood, Coconut Grove and Coral Gables
+eat: Cuban sandwiches, stone crab in season, ceviche, croquetas and key lime pie
+p South Beach | Miami Beach | Beach | | White sand, bright lifeguard towers and Ocean Drive's neon hotels. The surrounding Art Deco District has hundreds of buildings from the 1920s to 1940s.
+p Wynwood Walls | Wynwood | Street art | Wynwood Art District | An outdoor museum of murals that turned a warehouse area into an art district. The surrounding streets are covered in work you can see for free.
+p Vizcaya Museum and Gardens | Coconut Grove | Historic house | | An Italian-style villa finished in 1916 on Biscayne Bay. Formal gardens, grottoes and a stone barge in the water make it feel very far from South Beach.
+p Little Havana | Calle Ocho | Historic district | | The heart of Cuban Miami. Watch domino players in Máximo Gómez Park, order a cafecito at a street window and listen for live music.
+p Pérez Art Museum Miami | Downtown | Museum | Pérez Art Museum Miami | A bayfront museum of modern art with hanging gardens, designed by Herzog & de Meuron. The Frost Museum of Science is next door.
+p Everglades National Park | South Florida | UNESCO site | | A slow river of grass with alligators, wading birds and mangroves, about an hour away. The dry season, from December to April, has the best wildlife viewing.
+q Is Miami the same as Miami Beach? | No. Miami is on the mainland, while Miami Beach is a separate city on islands across Biscayne Bay, joined by causeways. South Beach is in Miami Beach. Both use Eastern Time, and the trip between them takes about 20 minutes without traffic.
+q When is hurricane season in Miami? | The season runs from 1 June to 30 November, with the highest risk from August to October. Many summer trips pass with nothing worse than afternoon storms. Consider travel insurance, and follow the National Hurricane Center if a system develops.
+q Can I visit the Everglades from Miami in a day? | Yes. Shark Valley, on the Tamiami Trail, is about an hour from Downtown and has a tram and a cycling loop. The main Ernest Coe entrance near Homestead is also around an hour away. Go early, and take water and insect repellent.
+
+@san-francisco
+region: California
+code: CA
+area: 121 km²
+intro: Steep hills, cable cars and a bridge that vanishes into fog. San Francisco is small enough to see by foot and transit, with redwoods close by.
+months: FFFBBFFFBBBF
+best: April to May and September to November
+why: Early autumn is usually the warmest, clearest time, once the summer fog has retreated.
+hot: September
+cold: December and January
+wet: November to March
+air: San Francisco International (SFO), with Oakland (OAK) and San José (SJC) nearby
+move: BART runs from the airport to Downtown. Muni buses, trams and cable cars cover the hills.
+stay: Union Square, Fisherman's Wharf, North Beach, Hayes Valley and the Marina
+eat: Sourdough, cioppino, Mission burritos, dim sum and Dungeness crab in season
+p Golden Gate Bridge | Presidio | Bridge | | The 1937 suspension bridge is painted International Orange so ships can see it in fog. Walk or cycle across, or view it from Battery Spencer.
+p Alcatraz Island | San Francisco Bay | Historic prison | | The former federal prison held Al Capone and others until 1963. Ferries leave from Pier 33 and often sell out. The audio tour is excellent.
+p Fisherman's Wharf | Northern Waterfront | Waterfront | Fisherman's Wharf, San Francisco | Touristy but fun, with sea lions at Pier 39, historic ships and crab stands. Cable cars finish their run close by.
+p Golden Gate Park | Richmond and Sunset | Park | | Larger than New York's Central Park, with bison, a Japanese tea garden, the de Young Museum and the California Academy of Sciences.
+p Lombard Street | Russian Hill | Street | Lombard Street (San Francisco) | One block squeezes eight hairpin bends between flower beds. Walk down the steps at the side, then look back up from the bottom.
+p Palace of Fine Arts | Marina District | Landmark | Palace of Fine Arts | A Roman-style rotunda and lagoon left from the 1915 world's fair, and rebuilt in the 1960s. Early morning brings calm reflections.
+q Why is San Francisco so cold in summer? | Hot air rising inland pulls cool, foggy ocean air through the Golden Gate, so July and August are often grey with highs in the high teens Celsius. Locals call the fog Karl. Bring layers, and expect the warmest days in September and October.
+q How far ahead should I book Alcatraz? | Book several weeks ahead in summer and at holiday periods, as day and night tours both sell out. Tickets come from the official ferry operator, and boats leave from Pier 33. Dress warmly, because it is windy on the water all year.
+q Can I visit San Francisco without a car? | Yes, and it is often easier. Parking is scarce and expensive, and car break-ins are a known problem. BART, Muni and cable cars reach the main sights. Hire a car only for the day you visit Muir Woods, Napa or the coast.

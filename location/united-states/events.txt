@@ -2,11 +2,12 @@
 # United States events — shown on /location/united-states/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (New York time, 24h) | photo | link
+#   start | end | name | category | place | start time (New York time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. new-york. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,9 +16,12 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2027-02-14 | 2027-02-14 | Super Bowl LXI | Sport | SoFi Stadium, Inglewood, California | 18:30 | /events/img/thumbs/super-bowl.webp | /events/super-bowl/
+2027-02-14 | 2027-02-14 | Super Bowl LXI | Sport | SoFi Stadium, Inglewood, California | 18:30 | /events/img/thumbs/super-bowl.webp | /events/super-bowl/ | los-angeles
+2027-03-02 | 2027-03-21 | Houston Livestock Show and Rodeo | Culture | NRG Park, Houston | | | https://www.rodeohouston.com/ | houston
 2027-04-08 | 2027-04-11 | The Masters | Sport | Augusta National, Georgia |  | /events/img/thumbs/the-masters.webp | /events/the-masters/
-2027-05-01 | 2027-05-02 | F1 Miami Grand Prix | Sport | Miami, Florida |  | /events/img/thumbs/formula-1.webp | /events/formula-1/
-2027-08-29 | 2027-09-12 | US Open tennis | Sport | Flushing Meadows, New York |  | /events/img/thumbs/us-open.webp | /events/us-open/
+2027-05-01 | 2027-05-02 | F1 Miami Grand Prix | Sport | Miami, Florida |  | /events/img/thumbs/formula-1.webp | /events/formula-1/ | miami
+2027-08-29 | 2027-09-12 | US Open tennis | Sport | Flushing Meadows, New York |  | /events/img/thumbs/us-open.webp | /events/us-open/ | new-york
+2027-10-10 | 2027-10-10 | Chicago Marathon | Sport | Grant Park, Chicago | | | https://www.chicagomarathon.com/ | chicago
 2027-10-23 | 2027-10-24 | F1 United States Grand Prix | Sport | Austin, Texas |  | /events/img/thumbs/formula-1.webp | /events/formula-1/
+2027-11-07 | 2027-11-07 | New York City Marathon | Sport | Staten Island to Central Park | | | https://www.nyrr.org/tcsnycmarathon | new-york
 2027-11-19 | 2027-11-20 | F1 Las Vegas Grand Prix | Sport | Las Vegas, Nevada |  | /events/img/thumbs/formula-1.webp | /events/formula-1/

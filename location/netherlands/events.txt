@@ -2,11 +2,12 @@
 # Netherlands events — shown on /location/netherlands/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (the Netherlands time, 24h) | photo | link
+#   start | end | name | category | place | start time (the Netherlands time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. amsterdam. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,3 +16,4 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
+2027-04-27 | 2027-04-27 | King’s Day | Culture | Across the Netherlands | | | https://www.iamsterdam.com/en | amsterdam,rotterdam,the-hague

@@ -2,11 +2,12 @@
 # Saudi Arabia events — shown on /location/saudi-arabia/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (Saudi Arabia time, 24h) | photo | link
+#   start | end | name | category | place | start time (Saudi Arabia time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. riyadh. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,4 +16,4 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2027-12-23 | 2028-01-21 | AFC Asian Cup | Sport | Cities across Saudi Arabia |  | /events/img/thumbs/afc-asian-cup.webp | /events/afc-asian-cup/
+2027-12-23 | 2028-01-21 | AFC Asian Cup | Sport | Cities across Saudi Arabia |  | /events/img/thumbs/afc-asian-cup.webp | /events/afc-asian-cup/ | riyadh,jeddah

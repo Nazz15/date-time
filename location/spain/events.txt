@@ -2,11 +2,12 @@
 # Spain events — shown on /location/spain/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (Madrid time, 24h) | photo | link
+#   start | end | name | category | place | start time (Madrid time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. madrid. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,5 +16,6 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2027-06-05 | 2027-06-05 | UEFA Champions League Final | Sport | Estadio Metropolitano, Madrid |  | /events/img/thumbs/cup-finals.webp | /events/cup-finals/
-2027-09-11 | 2027-09-12 | F1 Spanish Grand Prix | Sport | Madrid |  | /events/img/thumbs/formula-1.webp | /events/formula-1/
+2027-03-15 | 2027-03-19 | Las Fallas | Culture | Across Valencia | | | https://www.visitvalencia.com/en | valencia
+2027-06-05 | 2027-06-05 | UEFA Champions League Final | Sport | Estadio Metropolitano, Madrid |  | /events/img/thumbs/cup-finals.webp | /events/cup-finals/ | madrid
+2027-09-11 | 2027-09-12 | F1 Spanish Grand Prix | Sport | Madrid |  | /events/img/thumbs/formula-1.webp | /events/formula-1/ | madrid

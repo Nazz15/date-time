@@ -2,11 +2,12 @@
 # United Kingdom events — shown on /location/united-kingdom/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (the United Kingdom time, 24h) | photo | link
+#   start | end | name | category | place | start time (the United Kingdom time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. london. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,9 +16,11 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2026-12-11 | 2027-01-03 | World Darts Championship | Sport | Alexandra Palace, London |  | /events/img/thumbs/pdc-world-darts-championship.webp | /events/pdc-world-darts-championship/
-2027-06-09 | 2027-06-13 | World Test Championship Final | Cricket | The Oval, London |  | /events/img/thumbs/world-test-championship-final.webp | /events/world-test-championship-final/
-2027-06-18 | 2027-08-02 | The Ashes | Cricket | Grounds across England |  | /events/img/thumbs/the-ashes.webp | /events/the-ashes/
-2027-06-28 | 2027-07-11 | Wimbledon | Sport | All England Club, London |  | /events/img/thumbs/wimbledon.webp | /events/wimbledon/
-2027-07-02 | 2027-07-04 | Tour de France opening stages | Sport | Edinburgh to Cardiff |  | /events/img/thumbs/tour-de-france.webp | /events/tour-de-france/
+2026-12-11 | 2027-01-03 | World Darts Championship | Sport | Alexandra Palace, London |  | /events/img/thumbs/pdc-world-darts-championship.webp | /events/pdc-world-darts-championship/ | london
+2027-04-24 | 2027-04-25 | London Marathon | Sport | Greenwich to The Mall, London | | | https://www.londonmarathonevents.co.uk/ | london
+2027-06-09 | 2027-06-13 | World Test Championship Final | Cricket | The Oval, London |  | /events/img/thumbs/world-test-championship-final.webp | /events/world-test-championship-final/ | london
+2027-06-18 | 2027-08-02 | The Ashes | Cricket | Grounds across England |  | /events/img/thumbs/the-ashes.webp | /events/the-ashes/ | london,birmingham
+2027-06-28 | 2027-07-11 | Wimbledon | Sport | All England Club, London |  | /events/img/thumbs/wimbledon.webp | /events/wimbledon/ | london
+2027-07-02 | 2027-07-04 | Tour de France opening stages | Sport | Edinburgh to Cardiff |  | /events/img/thumbs/tour-de-france.webp | /events/tour-de-france/ | edinburgh
 2027-07-03 | 2027-07-04 | F1 British Grand Prix | Sport | Silverstone |  | /events/img/thumbs/formula-1.webp | /events/formula-1/
+2027-08-06 | 2027-08-30 | Edinburgh Festival Fringe | Culture | Across Edinburgh | | | https://www.edfringe.com/ | edinburgh

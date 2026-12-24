@@ -1,0 +1,67 @@
+@riyadh
+region: Riyadh Province
+area: 1,973 km²
+intro: Saudi Arabia's capital is changing fast, with a new metro, a restored mud-brick heart at Diriyah and a huge winter festival season.
+months: BBBFHHHHHFBB
+best: November to March
+why: Days are mild, nights are cool and most big events take place outdoors.
+hot: July and August
+cold: January
+wet: November to April, though rain is light and brief
+air: King Khalid International (RUH)
+move: The Riyadh Metro opened in December 2024 with six driverless lines, including one to the airport. App taxis fill the gaps.
+stay: Al Olaya, KAFD, Diplomatic Quarter and Diriyah
+eat: Kabsa, jareesh, mandi, mutabbaq, dates and cardamom coffee
+p Diriyah | Diriyah | UNESCO site | At-Turaif District | The mud-brick birthplace of the first Saudi state, founded in the 15th century. Walk the At-Turaif ruins at dusk, then eat on the terraces of Bujairi opposite.
+p Masmak Fort | Al Dirah | Fort | Masmak Fort | A clay and mud-brick fort stormed by Abdulaziz Ibn Saud in 1902, the start of modern Saudi Arabia. A spear tip from the battle remains lodged in the door.
+p Kingdom Centre | Al Olaya | Skyscraper | Kingdom Centre | A 302-metre tower with a giant opening at the top, crossed by a sky bridge. The shopping mall below is one of the city's smartest.
+p National Museum of Saudi Arabia | Al Murabba | Museum | National Museum of Saudi Arabia | Eight halls run from prehistoric rock art to the unification of the kingdom. It is set in a green park beside the old Murabba Palace.
+p Al Faisaliah Tower | Al Olaya | Skyscraper | Al Faisaliah Centre | Riyadh's first skyscraper, opened in 2000, narrows to a point above a huge golden glass ball. The sphere holds a restaurant, and there is a viewing deck.
+q What days are the weekend in Riyadh? | The weekend in Saudi Arabia is Friday and Saturday, and the working week runs from Sunday to Thursday. On Fridays many shops open only in the afternoon after midday prayers. If you work with Europe or the US, that leaves four shared business days.
+q When is Riyadh Season? | Riyadh Season is a large entertainment festival that usually runs from October to around March, with concerts, sport, food and pop-up zones across the city. The programme changes every year. Check the official listings for dates before you book hotels, as prices rise.
+q Is Riyadh open to tourists? | Yes. Saudi Arabia introduced tourist visas in 2019, and citizens of many countries can apply online. Dress modestly, avoid public displays of affection and note that alcohol is heavily restricted. Rules can change, so confirm visa details on the official site before you travel.
+
+@jeddah
+region: Makkah Province
+area: 1,600 km²
+intro: The Red Sea port has welcomed pilgrims for centuries. Coral-stone houses, a long corniche and good diving give Jeddah an easy-going feel.
+months: BBBFHHHHHFBB
+best: November to March
+why: Humidity is lower and evenings on the corniche are at their best.
+hot: August
+cold: January
+wet: November to January, when rare storms can cause flash floods
+air: King Abdulaziz International (JED)
+move: App taxis are the standard way around. The Haramain high-speed train connects Jeddah with Makkah and Madinah.
+stay: Al-Balad, Al Hamra, Ash Shati and Al Rawdah
+eat: Grilled Red Sea fish, sayadieh, saleeg, mutabbaq and foul with tamees bread
+p Al-Balad | Old Jeddah | UNESCO site | Al-Balad, Jeddah | Tall coral-stone houses with carved wooden balconies crowd the old port quarter. Many are being restored as galleries and cafés, and evenings are cooler for wandering.
+p King Fahd's Fountain | Al Hamra | Landmark | King Fahd's Fountain | The tallest fountain of its kind shoots seawater more than 250 metres into the air. It usually runs from late afternoon and is lit after dark.
+p Jeddah Corniche | Red Sea shore | Waterfront | Jeddah Corniche | A 30 km seafront of beaches, sculptures and playgrounds. Families arrive after sunset to picnic, and the rebuilt northern section is the best place to walk.
+p Nassif House | Al-Balad | Historic house | Nasseef House | A merchant's mansion finished in the 1880s, with a staircase wide enough for camels to carry goods up. King Abdulaziz stayed here in 1925.
+q How far is Jeddah from Mecca? | Makkah is about 80 km inland. The Haramain high-speed train takes under an hour from Jeddah, and driving takes 60 to 90 minutes outside Hajj and Ramadan peaks. Only Muslims may enter central Makkah, and checkpoints on the road enforce this.
+q Is Jeddah good for diving? | Yes. The Red Sea off Jeddah has clear water, healthy reefs and several wrecks, and water stays warm enough to dive all year. Obhur, north of the city, is the main base for boats and dive centres. Winter is more comfortable on deck.
+q What are weekends and prayer times like in Jeddah? | The weekend is Friday and Saturday. Five daily prayers follow the sun, so times shift a little each day. Many businesses now stay open during prayers, but some still pause, and most shops open late on Fridays. Evenings are when the city is busiest.
+
+@mecca
+region: Makkah Province
+intro: Islam's holiest city, also spelled Makkah, receives millions of pilgrims for Hajj and Umrah each year. Entry to the central area is for Muslims only.
+months: BBBFHHHHHFBB
+best: November to February
+why: Cooler days make Umrah easier. Ramadan and the Hajj season are far busier whatever the weather.
+hot: June
+cold: January
+wet: November to January, with short, sometimes heavy storms
+air: King Abdulaziz International (JED) in Jeddah is the nearest major airport
+move: The Haramain high-speed train links Makkah with Jeddah and Madinah. A dedicated metro runs between the holy sites during Hajj.
+stay: Ajyad, Al Aziziyah and the streets around the Grand Mosque
+eat: Saleeg, mandi, mutabbaq, dates and Zamzam water
+p Masjid al-Haram | Central Makkah | Holy mosque | Masjid al-Haram | The largest mosque in the world surrounds the Kaaba and never closes. It has been expanded repeatedly to hold the huge numbers who come for Umrah and Hajj.
+p Kaaba | Masjid al-Haram | Holy site | Kaaba | The cube-shaped building that Muslims everywhere face in prayer. Pilgrims circle it seven times in the ritual called tawaf. Its black and gold cloth is replaced every year.
+p The Clock Towers | Ajyad | Skyscraper | The Clock Towers | A hotel complex beside the Grand Mosque, crowned by the world's largest clock face at about 43 metres across. The main tower reaches 601 metres.
+p Jabal al-Nour | North-east Makkah | Mountain | Jabal al-Nour | The hill that holds the Cave of Hira, where Muslims believe the first verses of the Quran were revealed. The steep climb takes one to two hours.
+p Mount Arafat | Arafat | Holy site | Mount Arafat | A granite hill about 20 km from the city where pilgrims gather in prayer on the ninth day of Dhu al-Hijjah. This is the high point of Hajj.
+p Mina | Mina | Holy site | Mina, Saudi Arabia | A valley of more than 100,000 air-conditioned tents that house pilgrims during Hajj. The symbolic stoning takes place at the Jamarat Bridge here.
+q Can non-Muslims visit Mecca? | No. Saudi law allows only Muslims to enter central Makkah and the area around the holy sites, and road signs and checkpoints mark the boundary. Travellers of other faiths can visit Jeddah, about 80 km away, and learn about Islamic history in its museums and old town.
+q When is Hajj? | Hajj takes place from the 8th to the 12th or 13th of Dhu al-Hijjah, the last month of the Islamic calendar. Because that calendar is lunar, the dates move about 11 days earlier each year. The exact start depends on the official moon sighting in Saudi Arabia.
+q What is the difference between Umrah and Hajj? | Hajj is required once in a lifetime for Muslims who are able, and happens on fixed dates each year over several days. Umrah is shorter, voluntary and possible at almost any time. Both include tawaf around the Kaaba, but only Hajj includes Arafat and Mina.

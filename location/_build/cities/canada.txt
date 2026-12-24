@@ -1,0 +1,126 @@
+@toronto
+region: Ontario
+code: ON
+area: 631 km²
+intro: Canada's largest city is a patchwork of neighbourhoods on Lake Ontario, where about half the residents were born abroad.
+months: CCCFBBBBBFCC
+best: May to September
+why: The islands, patios and festivals are in full swing, and September is especially pleasant.
+hot: July
+cold: January
+wet: Rain is spread through the year, with snow from about December to March
+air: Toronto Pearson (YYZ) and Billy Bishop City Airport (YTZ)
+move: Subway, streetcars and buses share one fare. The UP Express train reaches Pearson in 25 minutes.
+stay: Downtown, Queen West, Yorkville, Distillery District and The Annex
+eat: Peameal bacon sandwiches, roti, dim sum, butter tarts and food from everywhere
+p CN Tower | Entertainment District | Tower | | The 553-metre tower was the world's tallest free-standing structure until 2007. Walk on the glass floor, or lean over the edge on the outdoor EdgeWalk.
+p Royal Ontario Museum | Bloor Street | Museum | | Dinosaurs, Chinese temple art and natural history behind Daniel Libeskind's crystal façade. Renovation work is under way, so check which galleries are open.
+p Toronto Islands | Lake Ontario | Islands | Toronto Islands | A short ferry ride to beaches, bike paths and the best skyline view. The islands are car-free, and quieter towards Ward's Island.
+p Casa Loma | Midtown | Historic house | | A Gothic Revival mansion finished in 1914 for a financier who later lost his fortune. Secret passages and towers make it popular with families and film crews.
+p Distillery District | Old Toronto | Historic district | | Victorian whisky buildings turned into galleries, shops and restaurants on brick lanes. A large winter market opens here before Christmas.
+p St. Lawrence Market | Old Toronto | Food market | | A food market with roots in 1803. Pick up a peameal bacon sandwich, local cheese and mustard, and visit the farmers on Saturday morning.
+q How do I get to Niagara Falls from Toronto? | The falls are about 130 km away, roughly 90 minutes by car outside rush hour. GO Transit runs trains and buses, with more services in summer and at weekends, and coach tours leave daily. Boat trips to the base usually operate from spring to late autumn.
+q Is Toronto very cold in winter? | January highs average just below freezing, with colder nights and wind off the lake. Snow is common but rarely stays deep for long. The PATH, an underground walkway of about 30 km, links offices, shops and stations Downtown, so you can avoid the worst of it.
+q Does Toronto change its clocks? | Yes. Toronto uses Eastern Standard Time, UTC-5, in winter and Eastern Daylight Time, UTC-4, from the second Sunday in March to the first Sunday in November. It matches New York all year, so there is never a time difference between the two.
+
+@vancouver
+region: British Columbia
+code: BC
+area: 115 km²
+intro: Ocean on one side and ski mountains on the other. Vancouver is green, mild and one of the easiest cities for getting outdoors.
+months: FFFBBBBBBFFF
+best: May to September
+why: Summers are sunny and dry, while winters are mild but very wet.
+hot: July and August
+cold: December and January
+wet: October to March
+air: Vancouver International (YVR)
+move: SkyTrain runs from the airport to Downtown in about 25 minutes. SeaBus crosses to the North Shore, and seaside bike paths are excellent.
+stay: Downtown, Yaletown, Gastown, Kitsilano and the West End
+eat: Sushi, spot prawns in season, dim sum in Richmond, salmon and Japadog
+p Stanley Park | West End | Park | | A forested peninsula ringed by a seawall path of roughly 9 km. Totem poles, beaches and old cedars make it the city's best half day.
+p Capilano Suspension Bridge | North Vancouver | Attraction | | A swaying 140-metre footbridge hangs 70 metres above the river. Treetop walkways and a glass cliff path are part of the visit.
+p Granville Island | False Creek | Market district | | An industrial island turned arts and food quarter, under a bridge. Browse the public market, then take a tiny ferry back across False Creek.
+p Museum of Anthropology | UBC | Museum | Museum of Anthropology at UBC | A concrete and glass hall by Arthur Erickson with major Northwest Coast Indigenous art, including Bill Reid's The Raven and the First Men.
+p Grouse Mountain | North Vancouver | Mountain | | A gondola climbs to alpine views, ski runs and a wildlife refuge. The Grouse Grind trail is a steep local fitness test when snow-free.
+p Gastown | Downtown | Historic district | | Vancouver's oldest quarter has brick buildings, bars and a whistling steam clock built in 1977. It is prettiest at dusk, under the street lamps.
+q Did Vancouver stop changing its clocks? | British Columbia moved to permanent daylight time after the March 2026 clock change, so Vancouver stays on UTC-7 all year. In winter it is one hour ahead of Seattle and Los Angeles, and in summer it matches them. Older devices may show the wrong winter time until updated.
+q Can you ski and go to the beach in Vancouver on the same day? | Yes, in late winter or early spring, if you do not mind a cold beach. Grouse, Cypress and Seymour mountains are about 30 minutes from Downtown, and Kitsilano or English Bay is close to the centre. For bigger terrain, Whistler is two hours north.
+q How rainy is Vancouver? | Vancouver is one of Canada's wettest big cities, with most rain falling from October to March. It is usually light and steady rather than stormy, and snow is occasional at sea level. July and August are the opposite, with weeks of dry sunshine.
+
+@montreal
+region: Quebec
+code: QC
+area: 365 km²
+lang: French, with English widely spoken
+intro: A French-speaking island city with cobbled streets, bagels and a festival for every week of summer. Winters are long, snowy and well organised.
+months: CCCFBBBBBFCC
+best: May to September
+why: Warm weather brings the Jazz Festival, terraces and street fairs.
+hot: July
+cold: January
+wet: Rain and snow fall evenly through the year, with heavy snow from December to March
+air: Montréal-Trudeau (YUL)
+move: The Métro is quick and links with the underground city. BIXI bikes are popular from spring to autumn.
+stay: Old Montreal, Plateau-Mont-Royal, Mile End, Downtown and Little Italy
+eat: Poutine, smoked meat, wood-fired bagels, tourtière and maple everything
+p Notre-Dame Basilica | Old Montreal | Basilica | Notre-Dame Basilica (Montreal) | A deep blue and gold Gothic Revival interior covered in stars and carved wood. An immersive light show fills it on many evenings.
+p Mount Royal | Le Plateau | Park | Mount Royal | The hill that named the city, with a park designed by Frederick Law Olmsted. Climb to the Kondiaronk lookout for the classic Downtown view.
+p Old Montreal | Ville-Marie | Historic quarter | Old Montreal | Stone buildings from the 17th to 19th centuries line cobbled streets beside the river. The Old Port has a Ferris wheel and winter skating.
+p Montreal Botanical Garden | Rosemont | Garden | | One of the largest botanical gardens in the world, with Chinese, Japanese and First Nations gardens. The Olympic Stadium stands across the road.
+p Saint Joseph's Oratory | Côte-des-Neiges | Church | Saint Joseph's Oratory | Canada's largest church has one of the biggest domes in the world. Pilgrims climb its central wooden steps on their knees.
+p Montreal Museum of Fine Arts | Golden Square Mile | Museum | | Several linked pavilions hold Canadian, Indigenous, European and design collections, on both sides of Sherbrooke Street.
+q Do I need to speak French in Montreal? | No, but a few words are welcome. French is the official language, and signs and menus are mostly in French. Many residents speak both languages, especially in the centre. Starting with bonjour is polite, and people will often switch to English to help.
+q What is Montreal's underground city? | Known as RÉSO, it is a network of over 30 km of tunnels joining Métro stations, malls, universities and hotels. It lets people move around Downtown without a coat in January. Entrances are marked with a blue RÉSO sign, and it is free to use.
+q When is the Montreal Jazz Festival? | The Festival International de Jazz de Montréal usually runs for about ten days from late June into early July. Hundreds of concerts take place, and most outdoor shows around Place des Festivals are free. It is one of the largest jazz festivals in the world.
+
+@calgary
+region: Alberta
+code: AB
+area: 820 km²
+intro: Cowboy roots, energy money and the Rockies on the horizon. Calgary is Canada's sunniest big city and the main gateway to Banff.
+months: CCCFFBBBBFCC
+best: June to September
+why: Days are warm and dry, and mountain roads and trails are open.
+hot: July
+cold: January
+wet: May to July, with June usually wettest and snow possible from October to April
+air: Calgary International (YYC)
+move: The CTrain is free within the Downtown core. A car is best for Banff, though buses also run there.
+stay: Downtown, Beltline, Kensington, Inglewood and Mission
+eat: Alberta beef, ginger beef, which was invented here, bison and Caesar cocktails
+p Calgary Tower | Downtown | Tower | | A 191-metre tower from 1968 with a glass floor above the street. On clear days you can see the whole line of the Rocky Mountains.
+p Calgary Stampede | Victoria Park | Festival ground | Calgary Stampede | Ten days of rodeo, chuckwagon races and concerts every July. The whole city dresses in denim and hats, and free pancake breakfasts pop up everywhere.
+p Heritage Park | Glenmore Reservoir | Living museum | Heritage Park Historical Village | One of Canada's largest living history museums, with a steam train, paddle steamer and costumed staff. The outdoor village runs mainly from May to October.
+p Peace Bridge | Eau Claire | Bridge | Peace Bridge (Calgary) | Santiago Calatrava's red tube of a footbridge crosses the Bow River. It joins riverside paths that are part of a very long urban trail network.
+p Canada Olympic Park | North-west Calgary | Sports park | Canada Olympic Park | The ski-jump and bobsleigh site of the 1988 Winter Games. It is now a ski hill in winter and a mountain bike and zipline park in summer.
+p Calgary Zoo | St. George's Island | Zoo | Calgary Zoo | A large conservation-minded zoo on a river island, with Canadian Rockies animals, penguins and dinosaurs in replica.
+q How far is Banff from Calgary? | Banff is about 125 km west, roughly 90 minutes by car on the Trans-Canada Highway. Shuttle buses also run from the airport and Downtown. You need a Parks Canada pass to stop in the national park, and winter tyres are strongly advised from October to April.
+q What is a chinook in Calgary? | A chinook is a warm, dry wind that drops down from the Rockies in winter. It can raise the temperature by 20°C or more within hours and melt the snow, often under a curved band of cloud. It is why Calgary winters swing so sharply.
+q What time zone is Calgary in now? | Calgary is on Mountain Time. Current time zone data keeps Alberta on UTC-6 all year from 2026, without the usual autumn change. That puts it level with Chicago in winter and an hour behind it in summer. If your device disagrees, update its software.
+
+@ottawa
+region: Ontario
+code: ON
+area: 2,790 km²
+lang: English and French
+intro: Canada's capital sits on a river between two provinces. Come for national museums and tulips, or skate to work on a frozen canal.
+months: CCFFBBBBBFCC
+best: May to September
+why: The Tulip Festival opens the season in May, and long days suit cycling along the canal.
+hot: July
+cold: January
+wet: Rain and snow fall evenly through the year, with deep snow from December to March
+air: Ottawa Macdonald-Cartier (YOW)
+move: O-Train light rail crosses the city and connects to the airport. The centre is walkable, and Gatineau is just over the bridge.
+stay: ByWard Market, Centretown, The Glebe and Westboro
+eat: BeaverTails pastries, shawarma, poutine and farm-to-table menus
+p Parliament Hill | Downtown | Parliament | | Copper-roofed Gothic buildings overlook the Ottawa River. Centre Block is closed for a major restoration, but temporary chambers can be toured and the lawns are open.
+p Rideau Canal | City-wide | UNESCO site | | A 202 km waterway from 1832, still worked by hand. When the ice is thick enough in January and February, part of it becomes a giant skating rink.
+p National Gallery of Canada | Sussex Drive | Museum | | A glass and granite gallery with the leading collection of Canadian and Indigenous art. Louise Bourgeois's giant spider, Maman, guards the door.
+p Canadian Museum of History | Gatineau | Museum | | Curving stone buildings across the river hold towering totem poles and the story of Canada. The terrace has the best view of Parliament Hill.
+p ByWard Market | Lower Town | Market district | | One of Canada's oldest markets, established in the 1820s. Stalls, bakeries and patios fill the area, and it is the city's main nightlife zone.
+p Canadian War Museum | LeBreton Flats | Museum | | Tanks, art and personal stories in a low building with a grass roof. A window is aligned so that sunlight reaches a headstone on 11 November at 11 AM.
+q When can you skate on the Rideau Canal? | The Rideau Canal Skateway usually opens in January and closes in late February or early March, but only when the ice is thick enough. In 2023 it did not open at all because of mild weather. Check the National Capital Commission's daily ice report.
+q When is the Canadian Tulip Festival? | It takes place each May, normally for about ten days in the middle of the month, with around a million bulbs in bloom. The tradition began with a gift from the Dutch royal family, who sheltered in Ottawa during the Second World War. Dow's Lake is the main site.
+q Why is Ottawa the capital and not Toronto? | Queen Victoria chose Ottawa in 1857 as a compromise. It stood between English-speaking and French-speaking Canada, and was further from the American border than Toronto, Kingston or Montreal. It became the capital of the new country at Confederation in 1867.

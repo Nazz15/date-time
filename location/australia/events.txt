@@ -2,11 +2,12 @@
 # Australia events — shown on /location/australia/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (Sydney time, 24h) | photo | link
+#   start | end | name | category | place | start time (Sydney time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. sydney. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,6 +16,10 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2027-01-11 | 2027-01-31 | Australian Open | Sport | Melbourne Park |  | /events/img/thumbs/australian-open.webp | /events/australian-open/
-2027-04-03 | 2027-04-04 | F1 Australian Grand Prix | Sport | Melbourne |  | /events/img/thumbs/formula-1.webp | /events/formula-1/
-2027-10-01 | 2027-11-13 | Rugby World Cup | Sport | Cities across Australia |  | /events/img/thumbs/rugby-world-cup.webp | /events/rugby-world-cup/
+2027-01-11 | 2027-01-31 | Australian Open | Sport | Melbourne Park |  | /events/img/thumbs/australian-open.webp | /events/australian-open/ | melbourne
+2027-02-06 | 2027-02-07 | HSBC SVNS rugby sevens | Sport | HBF Park, Perth | | | https://www.svns.com/ | perth
+2027-02-12 | 2027-03-07 | Sydney Gay and Lesbian Mardi Gras | Culture | Across Sydney | | | https://www.mardigras.org.au/ | sydney
+2027-04-03 | 2027-04-04 | F1 Australian Grand Prix | Sport | Melbourne |  | /events/img/thumbs/formula-1.webp | /events/formula-1/ | melbourne
+2027-05-28 | 2027-06-19 | Vivid Sydney | Culture | Sydney Harbour | | | https://www.vividsydney.com/ | sydney
+2027-08-29 | 2027-08-29 | Sydney Marathon | Sport | North Sydney to the Opera House | | | https://www.tcssydneymarathon.com/ | sydney
+2027-10-01 | 2027-11-13 | Rugby World Cup | Sport | Cities across Australia |  | /events/img/thumbs/rugby-world-cup.webp | /events/rugby-world-cup/ | sydney,melbourne,brisbane,perth

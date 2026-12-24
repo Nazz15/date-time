@@ -1,0 +1,99 @@
+@sao-paulo
+region: São Paulo
+code: SP
+area: 1,521 km²
+intro: South America's largest city is a powerhouse of business, art and food. It has little beach glamour, but few places eat this well.
+months: RRFBBBBBFFFR
+best: April to August
+why: This is the drier, cooler season, with fewer afternoon storms.
+hot: February
+cold: July
+wet: December to February
+air: Guarulhos (GRU), Congonhas (CGH) and Viracopos (VCP)
+move: The metro is clean and fast, and beats the famous traffic. Use app taxis at night.
+stay: Jardins, Vila Madalena, Pinheiros, Itaim Bibi and Paulista
+eat: Mortadella sandwiches, pastel, feijoada on Saturdays, Japanese food in Liberdade and pizza
+p São Paulo Museum of Art | Avenida Paulista | Museum | São Paulo Museum of Art | MASP hangs between two red beams above an open plaza. Inside, paintings stand on clear glass easels designed by Lina Bo Bardi.
+p Ibirapuera Park | Ibirapuera | Park | | Oscar Niemeyer's white pavilions sit among lakes and running paths. It opened in 1954 for the city's 400th anniversary and hosts the art Bienal.
+p Paulista Avenue | Bela Vista | Avenue | Paulista Avenue | The city's main stage, lined with museums and cultural centres. It closes to cars on Sundays, when bands and cyclists take over.
+p Municipal Market | Centro | Food market | Municipal Market of São Paulo | Stained glass lights a grand 1930s market hall. The oversized mortadella sandwich and codfish pastel are the traditional order.
+p São Paulo Cathedral | Praça da Sé | Cathedral | São Paulo Cathedral | A neo-Gothic cathedral with a green dome and carved Brazilian animals and plants on its columns. The square outside marks the city's official centre.
+p Pinacoteca de São Paulo | Luz | Museum | Pinacoteca do Estado de São Paulo | The city's oldest art museum fills a stripped-brick building beside Luz station, with a strong survey of Brazilian art.
+q Is São Paulo or Rio better to visit? | Rio wins on scenery and beaches, São Paulo on restaurants, museums and nightlife. Flights between them take about an hour, so many travellers do both. Give São Paulo at least two full days, ideally including a Sunday, when Paulista Avenue closes to traffic.
+q Why is São Paulo so good for Japanese food? | Brazil has the largest community of Japanese descent outside Japan, and many families settled in São Paulo from 1908. Liberdade, with its red gates and street lamps, is the historic centre, with ramen bars, bakeries and a weekend street fair.
+q Does São Paulo use daylight saving time? | No. Brazil ended daylight saving in 2019, so São Paulo stays on Brasília Time, UTC-3, all year. The gap with New York and London still changes, because those cities move their own clocks. The time difference table on this page always shows the current gap.
+
+@rio-de-janeiro
+region: Rio de Janeiro
+code: RJ
+area: 1,200 km²
+intro: Granite peaks, rainforest and city beaches meet in one unforgettable setting. Rio lives outdoors, from morning swims to samba at night.
+months: RRFBBBBBBFFR
+best: April to October
+why: There is less rain and gentler heat, with clearer views from the peaks. Carnival falls in the hot, wet season.
+hot: February
+cold: July
+wet: December to March
+air: Galeão (GIG) and Santos Dumont (SDU)
+move: The metro links the centre with Copacabana, Ipanema and Barra. Use app taxis after dark.
+stay: Ipanema, Copacabana, Leblon, Botafogo and Santa Teresa
+eat: Feijoada, picanha, biscoito Globo, açaí and caipirinhas
+p Christ the Redeemer | Corcovado | Landmark | Christ the Redeemer (statue) | The 30-metre statue has stood on Corcovado since 1931. Take the cog train through the forest, and check for cloud before you go up.
+p Sugarloaf Mountain | Urca | Viewpoint | Sugarloaf Mountain | Two cable cars climb to a 396-metre peak at the mouth of the bay. Go up an hour before sunset and stay for the lights.
+p Copacabana | Zona Sul | Beach | Copacabana, Rio de Janeiro | Four kilometres of sand beside a famous wave-patterned pavement. Its New Year's Eve party draws over two million people, mostly dressed in white.
+p Ipanema | Zona Sul | Beach | Ipanema | A smarter, calmer beach with the Two Brothers peaks behind. People applaud the sunset from Arpoador rock at its eastern end.
+p Escadaria Selarón | Lapa | Public art | Escadaria Selarón | Chilean artist Jorge Selarón covered 215 steps with tiles from more than 60 countries. It links Lapa's nightlife with hilltop Santa Teresa.
+p Maracanã Stadium | Maracanã | Football stadium | Maracanã Stadium | Two World Cup finals have been played here. Tours show the dressing rooms and pitch, and a Flamengo match is a show in itself.
+q When is Rio Carnival? | Rio Carnival takes place in the days before Ash Wednesday, so it moves between February and early March. In 2027 Ash Wednesday is 10 February. The main samba schools parade at the Sambadrome over several nights, and free street parties, called blocos, run for weeks around it.
+q When is the best time to visit Christ the Redeemer? | Go early on a clear day, before the crowds and afternoon cloud. Cooler months from May to September usually have the best visibility. Look up at Corcovado before buying tickets. If you cannot see the statue from below, you will not see the city from above.
+q Is Rio de Janeiro safe for tourists? | Most visits are trouble-free, but street theft is common. Leave jewellery and passports in the hotel safe, carry little on the beach and use app taxis at night. Do not enter favelas without a trusted local guide, and check your government's current advice.
+
+@brasilia
+region: Federal District
+code: DF
+area: 5,761 km²
+intro: Built from nothing in under four years, Brazil's capital is a modernist city shaped like an aeroplane. Oscar Niemeyer's white curves are everywhere.
+months: RRFBBBBFFRRR
+best: April to July
+why: Skies are clear and the savannah is still green. August and September are extremely dry.
+hot: September and October
+cold: June and July
+wet: October to March
+air: Brasília International (BSB)
+move: Distances are long and designed for cars. Use app taxis, plus the metro for the southern wing.
+stay: The North and South Hotel Sectors, and Asa Sul
+eat: Pequi rice, pão de queijo, barbecue and food from every Brazilian state
+p Cathedral of Brasília | Monumental Axis | Cathedral | Cathedral of Brasília | Sixteen white concrete ribs hold up walls of blue and green glass. You enter through a dark tunnel, then step into light with angels hanging overhead.
+p National Congress | Praça dos Três Poderes | Government building | National Congress Palace | Twin towers stand between a dome and a bowl, one for each house of parliament. Guided visits are usually available when sessions allow.
+p Palácio da Alvorada | Lake Paranoá | Presidential residence | Palácio da Alvorada | The president's home, finished in 1958, seems to float on slender white columns. See it from the outside, across a reflecting pool.
+p TV Tower | Monumental Axis | Viewpoint | Brasília TV Tower | The free viewing deck shows how Lúcio Costa's city plan really works. A craft and street food fair sets up at the base.
+p Juscelino Kubitschek Bridge | Lake Paranoá | Bridge | Juscelino Kubitschek Bridge | Three steel arches leap diagonally over the lake road. It opened in 2002 and is at its best at sunset, from the water or the shore.
+p JK Memorial | Monumental Axis | Museum | Memorial JK | The tomb and museum of the president who built Brasília. Photographs and plans show the capital rising out of empty savannah.
+q Why is Brasília shaped like an aeroplane? | Planner Lúcio Costa crossed two axes to suit the land and lake. The curved residential axis forms the wings and the Monumental Axis the body. Costa himself compared it to a sign of the cross or a butterfly, but the aeroplane image stuck.
+q How dry does Brasília get? | Very dry. Between June and September weeks can pass without rain, and humidity sometimes drops below 20 percent in August and September. Drink more water than usual, use lip balm and moisturiser, and avoid hard exercise in the afternoon.
+q How many days do you need in Brasília? | One full day is enough for the main Niemeyer buildings along the Monumental Axis, and two lets you add Lake Paranoá and the museums. With a car and a few extra days, continue to Chapada dos Veadeiros National Park, about three hours north.
+
+@salvador
+region: Bahia
+code: BA
+area: 693 km²
+intro: Brazil's first capital is the heart of Afro-Brazilian culture, with pastel colonial streets, drumming and warm sea all year.
+months: BBFRRRFFBBBB
+best: September to March
+why: These are the sunniest months, with Carnival as the high point. April to June is the wettest period.
+hot: February
+cold: July
+wet: April to June
+air: Salvador Bahia Airport (SSA)
+move: The Lacerda Elevator links the upper and lower cities. Metro and buses reach the airport side, and app taxis are practical at night.
+stay: Pelourinho, Barra, Rio Vermelho and Santo Antônio
+eat: Acarajé, moqueca baiana, vatapá, bobó de camarão and cocada
+p Pelourinho | Historic Centre | UNESCO site | Historic Center of Salvador | Bright colonial houses and Baroque churches climb around cobbled squares. Olodum's drums often echo here on Tuesday evenings, when the whole quarter fills up.
+p Church and Convent of São Francisco | Pelourinho | Church | São Francisco Church and Convent | One of Brazil's most lavish Baroque churches, covered in gilded wood. Part of the ceiling collapsed in 2025, so check whether it has reopened.
+p Lacerda Elevator | Praça Tomé de Sousa | Landmark | Lacerda Elevator | An Art Deco lift, first opened in 1873, that carries people 72 metres between the two halves of the city. The view over the bay is free.
+p Church of Nosso Senhor do Bonfim | Bonfim | Church | Church of Nosso Senhor do Bonfim, Salvador | Thousands of coloured ribbons flutter on the railings. Tie one with three knots and make three wishes. The January washing of the steps is a major festival.
+p Barra Lighthouse | Barra | Lighthouse | Farol da Barra | A black and white lighthouse on a 17th-century fort, with a nautical museum. People gather on the grass to watch the sun set over the sea.
+p Mercado Modelo | Comércio | Craft market | Mercado Modelo | Two floors of lace, instruments and souvenirs in an old customs house. Capoeira groups often perform outside, and bargaining is expected.
+q How is Salvador's Carnival different from Rio's? | Salvador's Carnival is a street party rather than a stadium parade. Huge sound trucks called trios elétricos crawl along set routes with live bands, followed by crowds. Paying for an abadá shirt gets you inside a roped area. It usually lasts about a week before Ash Wednesday.
+q What is acarajé? | Acarajé is a black-eyed pea fritter fried in palm oil, split and filled with vatapá, dried shrimp and salad. Women in white lace, called baianas, sell it on the street. It has West African roots and is linked with Candomblé. Ask for less pepper if unsure.
+q Can you see the sun set over the sea in Salvador? | Yes, which is unusual on Brazil's Atlantic coast. Salvador sits on a peninsula, so its western side faces the Bay of All Saints. Porto da Barra beach, the Barra Lighthouse and the terraces near the Lacerda Elevator are the best places to watch.

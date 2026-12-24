@@ -1,0 +1,124 @@
+@berlin
+region: Berlin
+code: BE
+area: 891 km²
+intro: Germany's capital wears its history openly, from Prussian palaces to the Wall. It is also Europe's great city for museums, parks and late nights.
+months: CCFFBBBBBFCC
+best: May to September
+why: Lakes, beer gardens and open-air cinemas come alive in the warm, light evenings.
+hot: July
+cold: January
+wet: June to August, mostly in short thunderstorms
+air: Berlin Brandenburg (BER)
+move: One ticket covers U-Bahn, S-Bahn, trams and buses. The city is flat and spread out, so bikes are a good idea.
+stay: Mitte, Prenzlauer Berg, Kreuzberg, Friedrichshain and Charlottenburg
+eat: Currywurst, döner kebab, Königsberger Klopse, pretzels and Berliner doughnuts
+p Brandenburg Gate | Mitte | Monument | | Napoleon marched through it and the Wall ran beside it. The 1791 gate is now the symbol of German unity, and is most peaceful soon after sunrise.
+p Reichstag Building | Tiergarten | Parliament | Reichstag building | Norman Foster's glass dome sits above the German parliament, with a spiral ramp and free audio guide. You need to register online in advance.
+p East Side Gallery | Friedrichshain | Street art | | At 1.3 km, this is the longest surviving stretch of the Berlin Wall. Artists from around the world painted it in 1990.
+p Museum Island | Mitte | UNESCO site | | Five museums share an island in the Spree. Nefertiti's bust is in the Neues Museum. The Pergamon Museum is closed for long-term work, with a partial reopening expected in 2027.
+p Berlin Cathedral | Mitte | Cathedral | | An imposing domed Protestant church finished in 1905. Climb about 270 steps to the outer walkway for a view over Museum Island and the TV Tower.
+p Memorial to the Murdered Jews of Europe | Mitte | Memorial | Memorial to the Murdered Jews of Europe | A field of 2,711 concrete blocks on sloping ground, opened in 2005. The information centre underneath tells individual stories. Please treat it as a place of remembrance.
+q Where can I see the Berlin Wall today? | The East Side Gallery in Friedrichshain is the longest painted section. For real context, visit the free Berlin Wall Memorial on Bernauer Strasse, which keeps a stretch of the border strip and a watchtower. A double row of cobblestones marks the Wall's route through the centre.
+q Are shops open on Sundays in Berlin? | Mostly not. German law keeps supermarkets and shops closed on Sundays and public holidays, apart from a few special trading Sundays. Shops in large railway stations, bakeries and convenience stores still open. Museums, cafés and flea markets, such as the one at Mauerpark, carry on as normal.
+q How many days should I spend in Berlin? | Three days is a good minimum. Use one for the government district and Brandenburg Gate, one for Museum Island and Mitte, and one for Wall sites in Friedrichshain and Kreuzberg. A fourth day allows for Potsdam's palaces, about 40 minutes away on the S-Bahn.
+
+@munich
+region: Bavaria
+code: BY
+area: 311 km²
+intro: Bavaria's capital balances beer halls and royal palaces with world-class art. On clear days the Alps fill the southern horizon.
+months: CCFFBBBBBFFC
+best: May to September
+why: Beer gardens and lakes are open. Late September adds Oktoberfest, with the crowds and prices that come with it.
+hot: July
+cold: January
+wet: May to August, often as afternoon storms
+air: Munich Airport (MUC)
+move: S-Bahn, U-Bahn, trams and buses share tickets. The old town is a pedestrian zone and easy on foot.
+stay: Altstadt, Maxvorstadt, Schwabing, Glockenbachviertel and Haidhausen
+eat: Weisswurst before noon, pretzels, roast pork, Obatzda and Augustiner beer
+p Marienplatz | Altstadt | Main square | | The heart of Munich since 1158, dominated by the New Town Hall. Its carillon figures dance at 11 AM and noon, with an extra show at 5 PM in the warmer months.
+p Nymphenburg Palace | Neuhausen-Nymphenburg | Palace | | The Baroque summer residence of Bavaria's rulers, with canals, pavilions and a vast park. Swans and joggers share the grounds, which are free to enter.
+p English Garden | Schwabing | Park | English Garden, Munich | One of the world's largest city parks. Watch surfers ride the Eisbach wave, or sit under the Chinese Tower with a litre of beer.
+p Frauenkirche | Altstadt | Cathedral | Munich Frauenkirche | Twin onion-domed towers mark Munich's Gothic cathedral, finished in 1488. Look for the so-called devil's footprint just inside the entrance.
+p Munich Residenz | Altstadt | Palace | | The Wittelsbach family's city palace grew over four centuries. The long Renaissance Antiquarium hall is the highlight, followed by the treasury's crowns.
+p BMW Welt | Milbertshofen-Am Hart | Museum | BMW Welt | A swirling steel and glass showroom opposite the bowl-shaped BMW Museum. The 1972 Olympic Park, with its tent roofs, is right next door.
+q When is Oktoberfest in Munich? | Oktoberfest starts on a Saturday in mid to late September and runs for 16 to 18 days, ending around the first Sunday in October. The 2027 festival is due to open on 18 September. Entry is free, but tables in the tents are best reserved months ahead.
+q Can I visit Neuschwanstein Castle from Munich? | Yes, as a long day trip. Trains to Füssen take about two hours, followed by a short bus ride and an uphill walk. Entry is by timed guided tour only, and tickets often sell out in summer, so book before leaving Munich.
+q Can you see the Alps from Munich? | Often, yes. They are clearest on dry autumn and winter days, or when the warm föhn wind blows from the south. Try the tower of St Peter's Church or the hill in Olympic Park. By train, you can be at the foot of the mountains in about 90 minutes.
+
+@frankfurt
+region: Hesse
+code: HE
+area: 248 km²
+intro: Germany's finance capital has the country's only true skyline, plus a rebuilt old town and apple wine taverns across the river.
+months: CCFBBBBBBFCC
+best: May to September
+why: Riverside life on the Main is at its best. Major trade fairs push hotel prices up at any time of year.
+hot: July
+cold: January
+wet: May to August, mainly in short showers
+air: Frankfurt Airport (FRA)
+move: S-Bahn trains link the airport with the centre in about 15 minutes. U-Bahn, trams and walking cover the rest.
+stay: Altstadt, Sachsenhausen, Westend, Nordend and the station district
+eat: Grüne Sosse, Frankfurter sausages, Handkäse mit Musik and Apfelwein
+p Römerberg | Altstadt | Historic square | Römerberg (Frankfurt) | Half-timbered houses face the stepped gables of the Römer, Frankfurt's city hall since 1405. The Christmas market held here is among Germany's oldest.
+p Main Tower | Innenstadt | Viewpoint | Main Tower | A 200-metre office tower with a public rooftop deck. Come shortly before sunset to watch the banking district light up along the river.
+p Städel Museum | Sachsenhausen | Museum | Städel | Seven hundred years of European painting, from Botticelli and Vermeer to Richter. It anchors a whole row of museums on the south bank.
+p Goethe House | Altstadt | Museum | Goethe House | The birthplace of Germany's most famous writer, carefully rebuilt after the war with original furnishings. The Museum of German Romanticism is next door.
+p Palmengarten | Westend | Garden | Palmengarten | Botanical gardens opened in 1871, with a grand palm house, rose beds and a boating pond. Summer evenings bring open-air concerts.
+p Frankfurt Cathedral | Altstadt | Church | Frankfurt Cathedral | Holy Roman emperors were elected and later crowned in this red sandstone church. Climb the tower's 328 steps for a view across the old town.
+q What can I do on a layover in Frankfurt? | With five hours or more, take the S-Bahn into the centre, which needs about 15 minutes. Walk the Römerberg and new old town, cross the Eiserner Steg footbridge and go up the Main Tower. Leave at least two hours before your next flight for security.
+q Is Frankfurt worth visiting for more than a day? | Two days works well. Spend the first in the old town and on the Main Tower, and the second in the museums along the river and the taverns of Sachsenhausen. Heidelberg, the Rhine Valley and Mainz are all easy day trips by train.
+q What is Apfelwein? | Apfelwein, called Ebbelwoi locally, is a dry, slightly sour apple wine of around 5 to 6 percent alcohol. It is poured from a grey-blue stoneware jug into a ribbed glass. Sachsenhausen has the best-known taverns, where it is served with Handkäse or schnitzel in green sauce.
+
+@hamburg
+region: Hamburg
+code: HH
+area: 755 km²
+intro: Germany's gateway to the world is built on water, with a giant harbour, brick warehouses and more bridges than Venice and Amsterdam combined.
+months: CCFFBBBBBFCC
+best: May to September
+why: Harbour life moves outside and the Alster lakes fill with sails.
+hot: July
+cold: January
+wet: June to October, with drizzle common in every season
+air: Hamburg Airport (HAM)
+move: U-Bahn, S-Bahn, buses and harbour ferries use one ticket. Ferry 62 doubles as a cheap harbour tour.
+stay: HafenCity, St. Georg, Sternschanze, St. Pauli and Altona
+eat: Fischbrötchen, Labskaus, Franzbrötchen and Finkenwerder plaice
+p Elbphilharmonie | HafenCity | Concert hall | | A glass wave set on an old brick warehouse, opened in 2017. Even without a concert ticket you can ride the curved escalator up to the public plaza.
+p Speicherstadt | HafenCity | UNESCO site | | The world's largest warehouse district stands on oak piles between canals. Its red-brick buildings once stored coffee and spices, and look magical when lit at night.
+p Miniatur Wunderland | Speicherstadt | Family attraction | Miniatur Wunderland | The largest model railway in the world, with a working airport and tiny scenes that reward close looking. It is hugely popular, so reserve a time.
+p St. Michael's Church | Neustadt | Church | St. Michael's Church, Hamburg | Hamburg's best-loved Baroque church, known as the Michel. Its tower has guided sailors for centuries and gives a full view of the harbour.
+p Hamburg City Hall | Altstadt | Civic building | Hamburg Rathaus | A lavish neo-Renaissance town hall with 647 rooms, completed in 1897. The courtyard fountain and the nearby Alster arcades make a pleasant stroll.
+p Reeperbahn | St. Pauli | Nightlife district | Reeperbahn | Theatres, clubs and neon line Hamburg's famous nightlife mile. The Beatles learned their trade in clubs just off it in the early 1960s.
+q What is the Hamburg fish market? | It is a lively Sunday morning market by the harbour in Altona, held since 1703. Traders shout deals on fish, fruit and plants while bands play in the old auction hall. It opens very early and finishes by mid-morning, so many people arrive straight from a night out.
+q How can I see Hamburg harbour cheaply? | Take public ferry 62 from Landungsbrücken towards Finkenwerder. It is covered by a normal transit ticket and passes container terminals, the old fish auction hall and the beach at Övelgönne. Sit on the top deck, and get off at Neumühlen for a walk by the river.
+q Is Hamburg close to the sea? | Hamburg lies on the River Elbe, about 100 km inland from the North Sea, but the river is tidal and takes ocean-going ships. For a beach day, Travemünde on the Baltic Sea is around 75 minutes away by train.
+
+@cologne
+region: North Rhine-Westphalia
+code: NW
+area: 405 km²
+intro: A twin-spired cathedral towers over this friendly Rhine city. Cologne goes all out for Carnival, and its beer comes in small glasses that keep arriving.
+months: CCFBBBBBBFCC
+best: May to September
+why: Riverside terraces are open. Carnival in February and the December markets are great reasons to come in winter.
+hot: July
+cold: January
+wet: June to August, with rain possible in any month
+air: Cologne Bonn Airport (CGN)
+move: Trams and light rail cover the city, and the main station is right beside the cathedral. High-speed trains reach Frankfurt in about an hour.
+stay: Altstadt, Belgisches Viertel, Ehrenfeld and Deutz
+eat: Himmel un Ääd, Halve Hahn, Sauerbraten and Kölsch beer
+p Cologne Cathedral | Altstadt-Nord | UNESCO site | | Begun in 1248 and completed only in 1880, this Gothic giant rises 157 metres. Over 530 steps lead up the south tower, past an enormous bell.
+p Hohenzollern Bridge | Deutz | Bridge | Hohenzollern Bridge | Hundreds of thousands of padlocks hang on the fence beside the railway tracks. Cross to the Deutz side for the postcard view of the cathedral.
+p Museum Ludwig | Altstadt-Nord | Museum | | A leading museum of modern art with major Picasso and Pop Art collections. It stands directly behind the cathedral.
+p Romano-Germanic Museum | Altstadt-Nord | Museum | Romano-Germanic Museum | Roman Cologne's mosaics and glass belong here. The main building is under renovation, so part of the collection is shown at a temporary site nearby.
+p Great St. Martin Church | Altstadt | Church | Great St. Martin Church, Cologne | A Romanesque church whose four-turreted tower shapes the riverside skyline. Parts of a Roman warehouse survive beneath it.
+p Cologne Chocolate Museum | Rheinauhafen | Museum | Imhoff-Schokoladenmuseum | Follow cocoa from bean to bar in a glass building on the Rhine. A golden fountain of warm chocolate waits at the end.
+q When is Carnival in Cologne? | The season opens at 11:11 AM on 11 November, but the main street party runs from the Thursday before Ash Wednesday to the following Tuesday. The big Rose Monday parade falls on 8 February in 2027. Many shops and offices close, and costumes are expected.
+q Why did Cologne Cathedral take so long to build? | Work began in 1248 but stopped in the 16th century when money and interest ran out, leaving a crane on the unfinished tower for some 300 years. Building resumed in 1842 using the medieval plans, and it was completed in 1880, briefly the world's tallest structure.
+q What is Kölsch? | Kölsch is Cologne's pale, light beer, served in thin 0.2-litre glasses. Waiters, called Köbes, keep replacing empty glasses until you put a coaster on top. The word also names the local dialect, so people joke it is the only language you can drink.

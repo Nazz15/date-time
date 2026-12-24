@@ -1,0 +1,89 @@
+@dubai
+region: Emirate of Dubai
+intro: Dubai packs the world's tallest building, desert dunes and a historic creek into one city. Winter is beach weather, and summer life moves indoors.
+months: BBBFHHHHHFBB
+best: November to March
+why: Days are warm, nights are pleasant and outdoor markets and desert trips are at their best.
+hot: August
+cold: January
+wet: December to March, though rain falls on only a few days
+air: Dubai International Airport (DXB), with Al Maktoum International (DWC) in the south
+move: The driverless Dubai Metro serves the airport, Downtown and the Marina. Taxis are plentiful, and wooden abras cross the Creek.
+stay: Downtown Dubai, Dubai Marina, Deira, Jumeirah and Business Bay
+eat: Shawarma, machboos, luqaimat, karak chai and food from almost every country
+p Burj Khalifa | Downtown Dubai | Skyscraper | | At 828 metres it has been the world's tallest building since 2010. Observation decks open high above the city, and the Dubai Fountain performs in the lake below on most evenings.
+p Burj Al Arab | Umm Suqeim | Landmark hotel | | The sail-shaped hotel stands on its own island off Jumeirah. Public Umm Suqeim beach beside it gives the classic view, especially in the hour before sunset.
+p Al Fahidi Historical Neighbourhood | Bur Dubai | Historic quarter | Al Fahidi Historical Neighbourhood | Lanes of restored courtyard houses topped with wind towers, the old answer to air conditioning. Small museums, galleries and cafés fill many of them, close to the Creek.
+p Palm Jumeirah | Palm Jumeirah | Man-made island | | A palm-shaped island of hotels, apartments and beach clubs. A monorail runs along the trunk, and the outer crescent has a long walkway facing the open Gulf.
+p Museum of the Future | Trade Centre | Museum | | A ring-shaped building covered in Arabic calligraphy, opened in 2022. Its floors imagine space travel, climate and health decades from now. It is popular, so reserve ahead.
+p Dubai Creek | Deira and Bur Dubai | Waterfront | | The inlet where the city began as a pearling and trading port. Cross by abra to reach the gold and spice souks in Deira, and watch dhows load along the quay.
+q Is Dubai too hot to visit in summer? | June to September is extremely hot, with afternoons often above 40°C and high humidity near the sea. People still visit, because malls, museums and hotels are air-conditioned and rates are lower. Keep outdoor plans to early morning and drink plenty of water.
+q What are weekends in Dubai? | Since January 2022 the UAE has used a Monday to Friday working week for the federal government, with Friday afternoon off and Saturday and Sunday as the weekend. Many private companies follow it. This makes business overlap with Europe and Asia easier than before.
+q How many days do you need in Dubai? | Three to four days covers the main areas: one for Downtown and the Museum of the Future, one for the Creek and Al Fahidi, one for beaches and the Palm, and an evening for the desert. Add another day if you want to visit Abu Dhabi.
+
+@abu-dhabi
+region: Emirate of Abu Dhabi
+intro: The UAE's capital is calmer than Dubai, with a landmark mosque, a museum district on Saadiyat Island and mangroves close to downtown.
+months: BBBFHHHHHFBB
+best: November to March
+why: It is comfortable enough to walk the Corniche and kayak in the mangroves.
+hot: August
+cold: January
+wet: January to March, with very little rain in total
+air: Zayed International Airport (AUH)
+move: Taxis are the simplest option, backed by a good bus network. Sights are spread across several islands, so group them by area.
+stay: The Corniche, Al Maryah Island, Saadiyat Island and Yas Island
+eat: Machboos, harees, grilled hammour, dates and Arabic coffee
+p Sheikh Zayed Grand Mosque | Between the bridges | Mosque | | Eighty-two white domes, reflecting pools and one of the world's largest hand-knotted carpets. Visitors of all faiths are welcome outside prayers, with modest dress required. Stay to see it lit after sunset.
+p Louvre Abu Dhabi | Saadiyat Island | Museum | | Jean Nouvel's lattice dome scatters sunlight over galleries that tell a single story of world art. The museum opened in 2017 and sits partly surrounded by the sea.
+p Qasr Al Hosn | Al Hosn | Fort | | The city's oldest stone building began as a watchtower in the 18th century and became the ruling family's palace. Exhibits explain how a fishing settlement turned into a capital.
+p Qasr Al Watan | Al Ras Al Akhdar | Palace | | A working presidential palace that also welcomes visitors into its domed great hall and library. The scale and geometric detail are the draw, along with an evening light show.
+p Yas Island | Yas Island | Leisure island | | Home to the Formula 1 circuit, Ferrari World and several other theme parks. Most rides are indoors, which makes the island a sensible plan even in summer.
+p Jubail Island | Al Jubail Island | Nature reserve | Jubail Island | Boardwalks lead through tidal mangroves with crabs, herons and sometimes flamingos. High tide gives the best reflections, and early morning is cooler and quieter.
+q What should I wear to Sheikh Zayed Grand Mosque? | Wear loose clothing that covers arms and legs, and women also cover their hair. Tight, transparent or short clothes are turned away. Entry is arranged through the mosque's own free booking system, so register online first and check the latest visiting times, which change during Ramadan.
+q How far is Abu Dhabi from Dubai? | The two cities are roughly 140 km apart, about 90 minutes by road in normal traffic. Intercity buses run regularly between them. They share Gulf Standard Time, so you never need to change your watch when crossing between the emirates.
+q Is Abu Dhabi or Dubai better for families? | Both work well. Abu Dhabi is quieter and groups its theme parks on Yas Island, with beaches and the Louvre on nearby Saadiyat. Dubai has more variety and nightlife but busier roads. Many families stay in one and visit the other for a day.
+
+@sharjah
+region: Emirate of Sharjah
+intro: Sharjah is the UAE's culture capital, known for museums, restored souks and a busy arts calendar. It borders Dubai and keeps a more traditional pace.
+months: BBBFHHHHHFBB
+best: November to March
+why: It is cool enough to explore the heritage area and waterfront on foot.
+hot: August
+cold: January
+wet: December to March, with only occasional rain
+air: Sharjah International Airport (SHJ), with Dubai International (DXB) also close
+move: Taxis and local buses cover the city. Traffic to and from Dubai is heavy at rush hour, so travel mid-morning if you can.
+stay: Al Majaz, Al Khan, Al Qasimia and the Heart of Sharjah
+eat: Emirati fish dishes, Iranian bread, South Asian canteens and karak chai
+p Sharjah Museum of Islamic Civilization | Corniche Street | Museum | | A former waterfront souk with a gold dome now holds thousands of objects from across the Islamic world. Look up at the zodiac mosaic inside the dome.
+p Al Noor Mosque | Al Majaz | Mosque | Al Noor Mosque (Sharjah) | An Ottoman-style mosque on Khalid Lagoon, opened in 2005. It is one of the few in Sharjah that runs guided visits for people of other faiths.
+p Blue Souk | Al Majaz | Market | Blue Souk | Also called the Central Souk, it is two long vaulted halls covered in blue tiles. Upstairs is best for carpets and handicrafts, while gold shops fill the ground floor.
+p Sharjah Fort | Heart of Sharjah | Fort | Al Hisn Sharjah | The rulers' coral-stone fort dates from the 1820s and was largely rebuilt after demolition in the 20th century. It now tells the story of the Al Qasimi family.
+p Mleiha Archaeological Centre | Mleiha | UNESCO area | Mleiha Archaeological Centre | Tombs, fossils and early human sites in the desert about an hour inland. The wider Faya landscape joined the UNESCO list in 2025. Stargazing evenings run in the cooler months.
+p Al Qasba | Al Khan | Waterfront | Al Qasba | A canal lined with cafés and family attractions between two lagoons. It is an easy evening stroll, and Al Majaz Waterfront is a short drive away.
+q Is alcohol allowed in Sharjah? | No. Sharjah is a dry emirate, so alcohol is not sold in hotels, restaurants or shops. It also has stricter rules on public dress than neighbouring Dubai. Visitors who dress modestly and plan around this usually find it relaxed and family friendly.
+q Why is Sharjah called a cultural capital? | UNESCO named Sharjah Cultural Capital of the Arab World in 1998, and it was World Book Capital in 2019. The emirate runs a large group of museums, the Sharjah Biennial art event and a major international book fair, usually held in November.
+q What are weekends in Sharjah? | Sharjah's government works Monday to Thursday, with a three-day weekend from Friday to Sunday. The rest of the UAE's federal offices also work Friday mornings. Private companies vary, so confirm before arranging a Friday meeting or visiting an office.
+
+@ajman
+region: Emirate of Ajman
+intro: The smallest of the seven emirates has a long white beach, a fort museum and mangroves, all within half an hour of Dubai when roads are clear.
+months: BBBFHHHHHFBB
+best: November to March
+why: Sea and air temperatures both suit the beach.
+hot: August
+cold: January
+wet: December to March, with very few rainy days
+air: Sharjah International Airport (SHJ) and Dubai International (DXB) are the nearest
+move: Ajman has no metro or passenger airport. Taxis, app rides and intercity buses link it with Sharjah and Dubai.
+stay: The Corniche, Al Nuaimia, Al Rashidiya and Al Zorah
+eat: Fresh Gulf fish, grills, biryani and beachside cafés
+p Ajman Museum | Al Bustan | Fort museum | Ajman Museum | An 18th-century fort that served as the ruler's residence until 1970. Rooms show weapons, traditional trades and daily life, and wind towers still rise over the courtyard.
+p Ajman Corniche | Corniche | Beach | Ajman | A sandy public shoreline backed by hotels, cafés and a paved promenade. It faces west over the Gulf, so evenings are busiest and sunsets are the main event.
+p Al Zorah Nature Reserve | Al Zorah | Nature reserve | Al Zorah | Mangroves and lagoons that shelter flamingos, herons and turtles. Kayak tours follow the channels, and high tide in the cooler months is the most rewarding time to go.
+p Masfout | Masfout | Mountain village | Masfout | An inland exclave of Ajman in the Hajar Mountains, with an old fort and wadi walks. It sits near Hatta, around 100 km from the coast, and is cooler than the city.
+q Is Ajman worth visiting from Dubai? | Yes, for a quiet beach day. Ajman's shoreline is less crowded than Dubai's, the fort museum takes about an hour, and Al Zorah's mangroves are good for kayaking. Go outside rush hour, because the road through Sharjah can easily double the travel time.
+q How big is Ajman? | Ajman covers about 260 square kilometres, which makes it the smallest emirate in the UAE. Most people live in the coastal city, and the emirate also includes two inland areas, Masfout and Manama, which are separated from the coast by other emirates.
+q Does Ajman have an airport? | Not for regular passenger flights. Most visitors land at Sharjah International, roughly 20 km away, or Dubai International, about 30 km away. Taxis and app rides are straightforward from either, though evening traffic can be slow.

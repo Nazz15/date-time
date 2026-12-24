@@ -1,0 +1,149 @@
+@delhi
+region: Delhi (NCT)
+code: DL
+area: 1,483 km²
+intro: India's capital pairs Mughal monuments and old bazaars with Lutyens' wide avenues. Winters are cool and often foggy, while May and June are fiercely hot.
+months: BBBFHHRRRBBB
+best: October to March
+why: Days are mild and dry, though dense fog and poor air can disrupt mornings from December into January.
+hot: May and June
+cold: January
+wet: July to September, when the south-west monsoon brings most of the year's rain
+air: Indira Gandhi International Airport (DEL)
+move: The Delhi Metro reaches most major sights and the airport, and is usually the quickest way across town. Autos and app cabs cover the last stretch.
+stay: Connaught Place, Paharganj, Hauz Khas, Karol Bagh and Aerocity
+eat: Chole bhature, butter chicken, parathas and Old Delhi's kebabs and chaat
+p Red Fort | Old Delhi | Mughal fort | | Shah Jahan's red sandstone citadel anchored his 17th-century capital, Shahjahanabad. The prime minister still speaks from its ramparts every Independence Day, and Chandni Chowk market begins right outside.
+p India Gate | Kartavya Path | War memorial | | This 42-metre arch honours Indian soldiers who died in the First World War. The surrounding lawns fill with families in the evening, and the National War Memorial stands just behind it.
+p Qutb Minar | Mehrauli | UNESCO site | | A tapering 73-metre minaret begun around 1199, ringed by early Sultanate ruins and a famous iron pillar that has barely rusted in about 1,600 years.
+p Humayun's Tomb | Nizamuddin East | UNESCO site | | Built for the second Mughal emperor in the 16th century, this garden tomb set the pattern later perfected at the Taj Mahal. Late afternoon light suits the red sandstone best.
+p Lotus Temple | Kalkaji | House of worship | | Twenty-seven marble-clad petals form this Baháʼí house of worship, opened in 1986. People of any faith can enter and sit quietly, and the surrounding pools reflect the building at dusk.
+p Akshardham Temple | Pandav Nagar, East Delhi | Hindu temple | Swaminarayan Akshardham (Delhi) | A vast carved-stone Hindu complex opened in 2005, known for its dense figure work, gardens and evening water show. Phones and cameras are not allowed inside, so travel light.
+q Is Delhi the same as New Delhi? | Not quite. New Delhi is the planned capital district that holds Parliament and most ministries, while Delhi is the much larger city and territory around it, including Old Delhi. Both share the same clock, IST, so there is never a time difference between them.
+q What can I see in Delhi in one day? | Start at the Red Fort and Chandni Chowk in Old Delhi, then head south to India Gate and Humayun's Tomb, and finish at Qutb Minar before sunset. The metro links Old Delhi with Mehrauli directly on the Yellow Line, which saves a lot of traffic.
+q Does Delhi get fog in winter? | Yes. Dense fog is common on late December and January mornings, and it regularly delays flights and trains. If you are travelling then, a midday departure is usually safer than an early one, and it is worth checking your flight status before leaving.
+
+@mumbai
+region: Maharashtra
+code: MH
+area: 603 km²
+intro: India's financial capital runs along the Arabian Sea, from colonial Fort to Bollywood's suburbs. It stays warm all year and gets drenched from June to September.
+months: BBFFHRRRRFBB
+best: November to February
+why: Humidity drops, evenings are comfortable and rain is rare.
+hot: May
+cold: January
+wet: June to September, with July normally the wettest month
+air: Chhatrapati Shivaji Maharaj International Airport (BOM), with Navi Mumbai International Airport (NMI) also open
+move: Suburban trains are the fastest north to south route but are packed at rush hour. Metro lines, app cabs and the Coastal Road help fill the gaps.
+stay: Colaba, Fort, Bandra, Juhu and Andheri
+eat: Vada pav, pav bhaji, bhel puri, Irani café breakfasts and Koliwada seafood
+p Gateway of India | Colaba | Landmark | | The basalt arch on the harbour marks King George V's 1911 visit. Ferries to Elephanta leave from the jetty beside it, and the Taj Mahal Palace hotel stands opposite.
+p Chhatrapati Shivaji Maharaj Terminus | Fort | UNESCO site | Chhatrapati Shivaji Terminus | A working railway station with Gothic turrets, stained glass and carved animals, finished in 1887 as Victoria Terminus. It looks best after dark, when the façade is floodlit.
+p Marine Drive | South Mumbai | Seafront | Marine Drive, Mumbai | This curving seafront promenade links Nariman Point with Chowpatty beach. Locals call its street lights the Queen's Necklace, and sunset over the Arabian Sea is the time to come.
+p Elephanta Caves | Elephanta Island | UNESCO site | | Rock-cut temples to Shiva on an island about an hour away by ferry. The three-headed Sadashiva carving, roughly six metres tall, is the highlight of the main cave.
+p Haji Ali Dargah | Worli | Religious site | | A white mosque and tomb set on an islet off Worli, reached by a causeway that the tide can cover. Check the tide before you walk out.
+p Sanjay Gandhi National Park | Borivali | National park | | A forest inside city limits, with leopards, birdlife and walking trails. The Kanheri Caves, more than a hundred rock-cut Buddhist chambers, sit in the middle of it.
+q When does the monsoon start in Mumbai? | The south-west monsoon usually reaches Mumbai around the second week of June and withdraws by late September or early October. July is normally the wettest month. Heavy spells can flood low-lying roads and slow the local trains, so leave extra time on those days.
+q How do I get to Elephanta Caves from Mumbai? | Ferries leave from the Gateway of India in Colaba and take about an hour each way. From the island jetty there is a long flight of steps up to the caves. Boats can stop during rough monsoon seas, so check on the day.
+q Which area of Mumbai is best for a first visit? | Colaba and Fort suit most first-time visitors, because the Gateway of India, CSMT, museums and Marine Drive are all close together. Bandra is better for cafés and nightlife, while Andheri is handy for the airport and film studios.
+
+@bengaluru
+region: Karnataka
+code: KA
+area: 741 km²
+intro: India's tech capital sits about 900 metres above sea level, which keeps it milder than most big Indian cities. Expect parks, microbreweries and serious traffic.
+months: BBFHHFRRRRBB
+best: November to February
+why: Skies are mostly clear and nights are pleasantly cool for a city this far south.
+hot: April
+cold: December and January
+wet: May to October, with September and October often the wettest
+air: Kempegowda International Airport (BLR), about 35 km north of the centre
+move: Namma Metro is the dependable choice across the centre. Allow generous time for road trips, especially to Whitefield, Electronic City and the airport.
+stay: MG Road, Indiranagar, Koramangala, Jayanagar and Whitefield
+eat: Masala dosa, idli-vada, bisi bele bath, filter coffee and Karnataka-style biryani
+p Bangalore Palace | Vasanth Nagar | Palace | | A Tudor-style palace with turrets and wood carving, built in the 19th century and later owned by the Wadiyar family of Mysore. Concerts are often staged in its grounds.
+p Lalbagh Botanical Garden | Basavanagudi | Garden | Lal Bagh | Begun by Hyder Ali in 1760, Lalbagh is known for its glasshouse, old trees and a rock outcrop around three billion years old. Flower shows mark Republic Day and Independence Day.
+p Cubbon Park | Central Bengaluru | Park | | The green lung of the business district, with bamboo groves, old trees and red civic buildings. Weekend mornings bring runners, readers and dog walkers.
+p Vidhana Soudha | Ambedkar Veedhi | Government building | | Karnataka's granite state legislature, completed in 1956, is the city's most photographed building. Admire it from the road, and look for the Sunday evening illumination. Inside visits are limited, so check official tours first.
+p Tipu Sultan's Summer Palace | Chamarajpet | Palace | | A two-storey teak palace finished in 1791 for Tipu Sultan. Its painted walls and arches are small in scale, and the busy KR Market area is a short walk away.
+p ISKCON Temple | Rajajinagar | Hindu temple | ISKCON Temple, Bangalore | One of the largest Krishna temples in the world, opened in 1997 on Hare Krishna Hill. It mixes a traditional gopuram with glass, and serves vegetarian meals to visitors.
+q Why is Bengaluru cooler than other Indian cities? | Bengaluru sits on the Deccan Plateau at roughly 900 metres above sea level. That height trims several degrees off summer afternoons and keeps nights comfortable for most of the year. April is still hot, but it rarely feels like Delhi or Chennai at the same time.
+q Is it Bangalore or Bengaluru? | Both names mean the same city. Bengaluru has been the official English name since 2014, while Bangalore is still widely used in conversation and by some businesses. Airlines use the code BLR, and either spelling finds the same local time and weather.
+q What are the best day trips from Bengaluru? | Nandi Hills, about 60 km north, is the usual choice for sunrise. Mysuru makes a longer day by train or expressway for its palace, and Channapatna, famous for wooden toys, is on the way. Leave early to beat traffic out of the city.
+
+@hyderabad
+region: Telangana
+code: TS
+area: 650 km²
+intro: The city of the Nizams is famous for Charminar, pearls and biryani, with a newer tech district at HITEC City. Winters are dry and comfortable.
+months: BBFHHRRRRBBB
+best: October to February
+why: The rain has cleared and daytime heat is moderate, which matters at open sites such as Golconda.
+hot: May
+cold: December and January
+wet: June to September
+air: Rajiv Gandhi International Airport (HYD) at Shamshabad
+move: The elevated metro links the old city's edge with HITEC City. App cabs and autos are easy to find, and the outer ring road speeds up airport trips.
+stay: Banjara Hills, Jubilee Hills, Begumpet, HITEC City and Abids
+eat: Hyderabadi dum biryani, haleem during Ramadan, Irani chai with Osmania biscuits and double ka meetha
+p Charminar | Old City | Monument | | Four minarets frame this 1591 monument at the heart of the old city. Laad Bazaar's bangle shops start at its foot, and the streets are at their liveliest during Ramadan evenings.
+p Golconda Fort | Ibrahim Bagh | Fort | Golconda | A hilltop fort that once guarded the region's diamond trade. Clap at the entrance dome and the sound carries to the summit, a clever early warning system. Bring water for the climb.
+p Chowmahalla Palace | Khilwat, Old City | Palace | | The official seat of the Asaf Jahi Nizams, with courtyards, a chandelier-hung durbar hall and a collection of vintage cars. It is a calm break from the bazaars near Charminar.
+p Qutb Shahi Tombs | Ibrahim Bagh | Royal necropolis | Qutb Shahi tombs | Domed granite tombs of the dynasty that founded Hyderabad, set in restored gardens near Golconda Fort. The two sites pair well in one morning.
+p Salar Jung Museum | Darulshifa | Museum | | One of India's largest art collections, gathered mostly by a single family. Look for the Veiled Rebecca marble and the musical clock that draws a crowd on the hour.
+p Hussain Sagar | Tank Bund | Lake | | A 16th-century lake between Hyderabad and Secunderabad, with a tall granite Buddha on an island in the middle. Boats run out to it, and Tank Bund road is popular at sunset.
+q What is Hyderabad most famous for? | Hyderabad is best known for Charminar, Golconda Fort and its dum biryani. It also has a long pearl and diamond trading history, and today it is one of India's main technology centres, with large campuses around HITEC City and Gachibowli.
+q Can you visit Charminar and Golconda Fort in one day? | Yes. Go to Golconda Fort first while it is cool, add the Qutb Shahi Tombs nearby, then cross town for lunch and an afternoon around Charminar, Chowmahalla Palace and Laad Bazaar. The two areas are roughly 11 km apart, so allow for traffic.
+q When is haleem available in Hyderabad? | Haleem, a slow-cooked meat and wheat stew, is mainly a Ramadan speciality, sold from late afternoon at stalls and restaurants across the old city. Ramadan moves about 11 days earlier each year, so check the current dates if food is the reason for your trip.
+
+@chennai
+region: Tamil Nadu
+code: TN
+area: 426 km²
+intro: Tamil Nadu's coastal capital is known for temples, classical music and one of the world's longest urban beaches. It gets most of its rain in autumn, not summer.
+months: BBFHHHFFFRRB
+best: December to February
+why: Temperatures ease and the north-east monsoon is fading. December and early January also bring the Margazhi music season.
+hot: May and June
+cold: January
+wet: October to December, from the north-east monsoon
+air: Chennai International Airport (MAA)
+move: Chennai Metro connects the airport, Central station and much of the city. Suburban trains, buses and autos cover the rest.
+stay: Mylapore, T. Nagar, Nungambakkam, Egmore and Besant Nagar
+eat: Idli, dosa, pongal, filter coffee, Chettinad curries and sundal on the beach
+p Marina Beach | Triplicane | Beach | | A wide sweep of sand running about 13 km along the Bay of Bengal. Come at sunrise or after dark for the breeze and food stalls, but do not swim, as currents are dangerous.
+p Kapaleeshwarar Temple | Mylapore | Hindu temple | Kapaleeshwarar Temple, Mylapore | A Dravidian-style Shiva temple with a brightly painted gopuram about 37 metres high. The streets around it are full of flower sellers, silk shops and old Mylapore eateries.
+p Fort St. George | George Town | Fort | Fort St. George, India | The East India Company's first major fort in India, founded in 1644. It now holds the state legislature, a museum and St Mary's, one of the oldest Anglican churches east of Suez.
+p San Thome Basilica | Santhome | Church | San Thome Church | A white neo-Gothic basilica built over the traditional tomb of St Thomas the Apostle. It stands close to the sea at the southern end of Marina Beach.
+p Government Museum | Egmore | Museum | Government Museum, Chennai | Founded in 1851, this is one of India's oldest museums. Its Chola bronzes, including celebrated Nataraja figures, are among the best anywhere.
+p Guindy National Park | Guindy | National park | | A rare patch of dry evergreen forest inside a city, home to blackbuck and spotted deer. The children's park and snake park next door make it an easy family stop.
+q Why does Chennai get rain in November? | Chennai is on the south-east coast, so the summer monsoon largely misses it. Most of its rain comes from the north-east monsoon between October and December, when winds blow in from the Bay of Bengal. November is usually wettest, and storms can cause flooding.
+q Is Marina Beach safe for swimming? | No. Strong undercurrents make swimming at Marina Beach dangerous and it is not allowed. Enjoy it for a walk, the food stalls and the sunrise instead. For calmer water and surfing lessons, people head down the coast to Covelong (Kovalam).
+q What is the Chennai Margazhi music season? | It is a festival of Carnatic music and classical dance held across dozens of halls, mostly from mid-December to early January. Many concerts take place in Mylapore and T. Nagar, and the sabha canteens are almost as popular as the performances.
+
+@kolkata
+region: West Bengal
+code: WB
+area: 206 km²
+intro: India's former colonial capital is a city of trams, bookshops and grand old buildings on the Hooghly. Durga Puja in autumn is its biggest moment.
+months: BBFHHRRRRBBB
+best: October to February
+why: Autumn brings Durga Puja and winter days are dry and gentle.
+hot: April and May
+cold: January
+wet: June to September, with pre-monsoon storms in April and May
+air: Netaji Subhas Chandra Bose International Airport (CCU)
+move: India's oldest metro, opened in 1984, is the quickest option, and one line now runs beneath the Hooghly. Yellow taxis, app cabs and river ferries are also useful.
+stay: Park Street, New Market, Ballygunge, Salt Lake and New Town
+eat: Kathi rolls, kosha mangsho, macher jhol, puchka, mishti doi and rosogolla
+p Victoria Memorial | Maidan | Museum | Victoria Memorial, Kolkata | A white Makrana marble monument opened in 1921, set in broad gardens. Its galleries cover the city's history, and the grounds are a favourite for early walks.
+p Howrah Bridge | Hooghly River | Bridge | | This huge cantilever bridge from 1943 carries one of the heaviest pedestrian and traffic flows anywhere. See it from Mullick Ghat, beside the flower market, at sunrise.
+p Dakshineswar Kali Temple | Dakshineswar | Hindu temple | | A nine-spired riverside temple finished in 1855 and linked with the mystic Ramakrishna. Combine it with Belur Math, across the water, by taking a boat.
+p Indian Museum | Jawaharlal Nehru Road | Museum | Indian Museum, Kolkata | Founded in 1814, it is the oldest and largest museum in India. Exhibits range from Bharhut stone railings to fossils and an Egyptian mummy.
+p Belur Math | Belur, Howrah | Monastery | | Headquarters of the Ramakrishna Mission, founded by Swami Vivekananda. The main temple blends Hindu, Christian and Islamic design, and evening prayers draw a quiet crowd.
+p Kalighat Kali Temple | Kalighat | Hindu temple | | One of the most important Shakti shrines in India, rebuilt in the early 19th century. It gets very crowded, especially on Tuesdays, Saturdays and festival days.
+q When is the best time to see Durga Puja in Kolkata? | The main days run from Shashthi to Dashami, usually in late September or October. Thousands of themed pandals open across the city and streets stay busy until dawn. UNESCO listed the festival as intangible heritage in 2021. Dates follow the lunar calendar, so check each year.
+q Why does the sun set so early in Kolkata? | All of India shares one time zone, set by a meridian that passes near Mirzapur, well west of Kolkata. Because the city lies further east, its sun rises and sets earlier by the clock than in Delhi or Mumbai. In early December sunset comes before 5 PM.
+q Does Kolkata still have trams? | Kolkata is the last Indian city with trams, a network dating from 1873. The service has shrunk sharply and the state has moved to limit it to a short heritage stretch, so check which route is running before you plan a ride.

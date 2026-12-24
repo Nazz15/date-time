@@ -1,205 +1,281 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>(function(){var s=localStorage.getItem('wc_theme');var d=s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');})();</script>
+<script>(function(){try{var s=localStorage.getItem('wc_theme');}catch(e){}var d=s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');})();</script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>Current Time in Tokyo, Japan | TimezoneBudy</title>
-<meta name="description" content="Current local time, weather, sun &amp; moon for Tokyo, Japan. UTC+09:00 · Asia/Tokyo">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Current Time in Tokyo, Japan: JST, Weather &amp; Sunrise | TimezoneBudy</title>
+<meta name="description" content="Live time in Tokyo (JST, UTC+9) with hourly and 14-day weather, sunrise and moon times, holidays, events and places to visit, from Sensō-ji to Shibuya Crossing.">
 <link rel="canonical" href="https://timezonebudy.com/location/japan/tokyo/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Current Time in Tokyo, Japan: JST, Weather &amp; Sunrise">
+<meta property="og:description" content="Live time in Tokyo (JST, UTC+9) with hourly and 14-day weather, sunrise and moon times, holidays, events and places to visit, from Sensō-ji to Shibuya Crossing.">
+<meta property="og:url" content="https://timezonebudy.com/location/japan/tokyo/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200&amp;h=630&amp;q=70&amp;auto=format&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" as="image" imagesrcset="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=480&amp;q=65&amp;auto=format&amp;fit=crop 480w, https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=860&amp;q=70&amp;auto=format&amp;fit=crop 860w, https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1400&amp;q=65&amp;auto=format&amp;fit=crop 1400w" imagesizes="(max-width:640px) 62vw, 60vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="/main.css?v=2">
-<link rel="stylesheet" href="/location.css?v=2">
-<link rel="stylesheet" href="/locationnew.css?v=1">
-<link rel="stylesheet" href="/footer.css?v=2">
+<link rel="stylesheet" href="/main.css?v=3">
+<link rel="stylesheet" href="/footer.css?v=3">
+<link rel="stylesheet" href="/pwa.css?v=2">
+<link rel="stylesheet" href="/location/country.css?v=2">
+<link rel="stylesheet" href="/location/city.css?v=1">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0d2240">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="TimezoneBudy">
-<link rel="stylesheet" href="/pwa.css?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://timezonebudy.com/"}, {"@type": "ListItem", "position": 2, "name": "Locations", "item": "https://timezonebudy.com/location/"}, {"@type": "ListItem", "position": 3, "name": "Japan", "item": "https://timezonebudy.com/location/japan/"}, {"@type": "ListItem", "position": 4, "name": "Tokyo", "item": "https://timezonebudy.com/location/japan/tokyo/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "City", "name": "Tokyo", "url": "https://timezonebudy.com/location/japan/tokyo/", "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200&h=630&q=70&auto=format&fit=crop", "description": "The world's largest metropolitan area runs on immaculate trains and tiny restaurants. Shrines, neon and quiet back lanes often share the same block.", "geo": {"@type": "GeoCoordinates", "latitude": 35.6895, "longitude": 139.6917}, "containedInPlace": {"@type": "Country", "name": "Japan"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Popular places to visit in Tokyo", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Sensō-ji", "description": "Tokyo's oldest temple traces its story to the year 645. Pass the great red lantern of Kaminarimon and the snack stalls of Nakamise, or come after dark for quiet.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/960px-Sensoji_2023.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "Shibuya Crossing", "description": "Traffic stops in every direction and up to a few thousand people cross at once. See it from street level first, then from one of the decks above.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/960px-Shibuya_Crossing,_Aerial.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Meiji Shrine", "description": "A forest of about 100,000 donated trees surrounds this shrine to Emperor Meiji. Weddings pass through at weekends, and Harajuku's shops wait just outside the gate.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/960px-Meiji_Jingu_2023-3.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "TouristAttraction", "name": "Tokyo Skytree", "description": "At 634 metres it is the tallest tower in the world. Two decks look out over the plain, with Mount Fuji visible on clear winter mornings.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/960px-Tokyo_Skytree_2014_%E2%85%A2.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "TouristAttraction", "name": "Tokyo Tower", "description": "The orange and white tower opened in 1958 and still defines the skyline at night. Nearby Zojo-ji temple gives a fine photo of old and new together.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "TouristAttraction", "name": "Shinjuku Gyoen", "description": "A former imperial garden mixing Japanese, English and French styles. Around a thousand cherry trees bloom at different times, which makes the season here longer than elsewhere.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG/960px-Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "Tokyo Marathon", "startDate": "2027-03-07", "endDate": "2027-03-07", "url": "https://www.marathon.tokyo/en/", "location": {"@type": "Place", "name": "Shinjuku to Marunouchi, Tokyo", "address": {"@type": "PostalAddress", "addressLocality": "Tokyo", "addressCountry": "JP"}}}</script>
 </head>
 <body>
+<div id="tzb-nav-mount" style="height:65px"></div>
+<main class="cp-page ct-page" data-slug="tokyo" data-tz="Asia/Tokyo" data-evtz="Asia/Tokyo" data-abbr='{"America/Los_Angeles":{"-480":"PST","-420":"PDT"},"America/New_York":{"-300":"EST","-240":"EDT"},"Asia/Singapore":{"x":"SGT"},"Asia/Tokyo":{"x":"JST"},"Australia/Sydney":{"600":"AEST","660":"AEDT"},"Europe/London":{"0":"GMT","60":"BST"}}' data-lat="35.6895" data-lon="139.6917" data-place="Tokyo" data-events="/location/japan/events.txt">
 
-<nav class="topnav" aria-label="Main navigation">
-  <div class="topnav-inner">
-    <a class="logo" href="/"><span>🌍</span><span class="logo-name">World<em>Clock</em></span></a>
-    <div class="nav-tabs" role="tablist">
-      <a class="nav-tab" href="/"><i class="ti ti-clock"></i> <span>World Clock</span></a>
-      <a class="nav-tab" href="/converter.html"><i class="ti ti-arrows-exchange"></i> <span>Converter</span></a>
-      <a class="nav-tab" href="/sunmoon.html"><i class="ti ti-sun"></i> <span>Sun &amp; Moon</span></a>
-      <a class="nav-tab" href="/weather"><i class="ti ti-cloud"></i> <span>Weather</span></a>
-      <a class="nav-tab" href="/time-difference-calculator"><i class="ti ti-chart-bar"></i> <span>Time Difference</span></a>
-      <a class="nav-tab" href="/tools.html"><i class="ti ti-tool"></i> <span>Tools</span></a>
-      <a class="nav-tab" href="/location/"><i class="ti ti-map-pin"></i> <span>Locations</span></a>
-    </div>
-    <div class="nav-utc"><span class="utc-l">UTC</span><span class="utc-v" id="utc-val">--:--:--</span></div>
-    <div class="nav-btns">
-      <button class="nav-btn" id="fmt-btn" onclick="toggle24h()">AM/PM</button>
-      <button class="nav-btn" id="theme-btn" onclick="toggleTheme()">🌙</button>
-    </div>
+<section class="cp-hero ct-hero">
+ <div class="cp-hero-img"><img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=860&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=480&amp;q=65&amp;auto=format&amp;fit=crop 480w, https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=860&amp;q=70&amp;auto=format&amp;fit=crop 860w, https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1400&amp;q=65&amp;auto=format&amp;fit=crop 1400w" sizes="(max-width:640px) 62vw, 60vw" alt="Akihabara, Tokyo" width="860" height="645" fetchpriority="high" style="object-position:50% 50%"></div>
+ <div class="cp-w"><div class="cp-hero-in">
+  <nav class="cp-crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/location/">Locations</a> › <a href="/location/japan/">Japan</a> › Tokyo</nav>
+  <h1><span class="fi fi-jp" aria-hidden="true"></span>Current Time in Tokyo, Japan</h1>
+  <p class="cp-lede">The world&#x27;s largest metropolitan area runs on immaculate trains and tiny restaurants. Shrines, neon and quiet back lanes often share the same block.</p>
+ </div></div>
+</section>
+
+<div class="cp-w cp-stack ct-stack">
+
+ <div class="ct-top">
+  <section class="cp-box ct-now" aria-labelledby="h-now">
+   <h2 id="h-now">Local time in Tokyo</h2>
+   <time class="cp-time cp-num" id="ctTime">--:--:--</time>
+   <div class="d" id="ctDate">&nbsp;</div>
+   <span class="cp-pill"><i class="ti ti-clock" aria-hidden="true"></i><span id="ctZone">JST – UTC+9</span></span>
+   <p id="ctYou"></p>
+   <p class="ct-sunin" id="ctSunIn"></p>
+   <p class="ct-dst" id="ctDst">&nbsp;</p>
+  </section>
+  <section class="cp-box ct-wx" aria-labelledby="h-wx">
+   <div class="cp-h"><i class="ti ti-temperature" aria-hidden="true"></i><h2 id="h-wx">Weather Now</h2><div class="cp-seg ct-unit" role="group" aria-label="Temperature unit"><button type="button" data-u="celsius" aria-pressed="true">°C</button><button type="button" data-u="fahrenheit" aria-pressed="false">°F</button></div></div>
+   <div id="ctWx" aria-live="polite"><p class="ct-na">Loading live weather…</p></div>
+   <p class="ct-upd" id="ctUpd"></p>
+  </section>
+  <section class="cp-box" aria-labelledby="h-glance">
+   <div class="cp-h"><i class="ti ti-info-circle" aria-hidden="true"></i><h2 id="h-glance">Tokyo at a Glance</h2></div>
+   <dl class="cp-facts">
+    <div><i class="ti ti-flag" aria-hidden="true"></i><dt>Country</dt><dd><a href="/location/japan/">Japan</a></dd></div>
+    <div><i class="ti ti-map-pin" aria-hidden="true"></i><dt>Region</dt><dd>Tokyo Metropolis</dd></div>
+    <div><i class="ti ti-users" aria-hidden="true"></i><dt>Population</dt><dd>About 37 million</dd></div>
+    <div><i class="ti ti-clock" aria-hidden="true"></i><dt>Time zone</dt><dd>JST (UTC+9)</dd></div>
+    <div><i class="ti ti-coin" aria-hidden="true"></i><dt>Currency</dt><dd>Japanese Yen (¥, JPY)</dd></div>
+    <div><i class="ti ti-language" aria-hidden="true"></i><dt>Languages</dt><dd>Japanese</dd></div>
+    <div><i class="ti ti-dimensions" aria-hidden="true"></i><dt>Area</dt><dd>2,194 km²</dd></div>
+    <div><i class="ti ti-world-latitude" aria-hidden="true"></i><dt>Coordinates</dt><dd>35.69° N, 139.69° E</dd></div>
+   </dl>
+  </section>
+ </div>
+
+ <div class="ct-fc">
+  <section class="cp-box" aria-labelledby="h-hr">
+   <div class="cp-h"><i class="ti ti-clock-hour-4" aria-hidden="true"></i><h2 id="h-hr">Next 24 Hours</h2><div class="ct-ar"><button type="button" aria-label="Earlier hours" disabled><i class="ti ti-chevron-left" aria-hidden="true"></i></button><button type="button" aria-label="Later hours"><i class="ti ti-chevron-right" aria-hidden="true"></i></button></div></div>
+   <div class="ct-scroll" id="ctHrs" role="list" tabindex="0" aria-label="Hourly forecast for Tokyo"><p class="ct-na" style="flex:1">Loading…</p></div>
+   <div class="ct-foot"><span>All hours are Tokyo time.</span></div>
+  </section>
+  <section class="cp-box" aria-labelledby="h-7d">
+   <div class="cp-h"><i class="ti ti-calendar-week" aria-hidden="true"></i><h2 id="h-7d"><span id="ctLenT">7-Day</span> Forecast</h2><div class="cp-seg" id="ctLen" role="group" aria-label="Forecast length"><button type="button" data-n="7" aria-pressed="true">7 days</button><button type="button" data-n="14" aria-pressed="false">14 days</button></div></div>
+   <ul class="ct-days" id="ctDays"><li style="grid-column:1/-1"><p class="ct-na">Loading…</p></li></ul>
+   <div class="ct-foot"><span id="ctFar"></span><a class="cp-all" href="/weather/all/#tokyo">View Tokyo on the weather page <i class="ti ti-arrow-right" aria-hidden="true"></i></a></div>
+  </section>
+ </div>
+
+ <div class="ct-sm">
+  <section class="cp-box ct-sun" aria-labelledby="h-sun">
+   <div class="cp-h"><i class="ti ti-sun" aria-hidden="true"></i><h2 id="h-sun">Sunrise and Sunset</h2></div>
+   <svg class="ct-arc" viewBox="0 0 200 84" role="img" aria-label="Where the sun is between sunrise and sunset"><path class="p" d="M12 74A88 60 0 0 1 188 74"/><path class="g" d="M2 74H198"/><circle id="ctDot" cx="12" cy="74" r="9"/></svg>
+   <div class="ct-pair"><div><b class="cp-num" id="ctSr">--:--</b><span>Sunrise</span></div><div><b class="cp-num" id="ctSs">--:--</b><span>Sunset</span></div></div>
+   <dl class="ct-kv"><div><dt>Daylight</dt><dd id="ctLen2">–</dd></div><div><dt>Solar noon</dt><dd id="ctNoon">–</dd></div><div><dt>Tomorrow</dt><dd id="ctTmr">–</dd></div></dl>
+  </section>
+  <section class="cp-box" aria-labelledby="h-moon">
+   <div class="cp-h"><i class="ti ti-moon" aria-hidden="true"></i><h2 id="h-moon">Moonrise and Moonset</h2></div>
+   <svg class="ct-moon" id="ctMoon" viewBox="0 0 100 100" aria-hidden="true"></svg>
+   <div class="ct-pair"><div><b class="cp-num" id="ctMr">--:--</b><span>Moonrise</span></div><div><b class="cp-num" id="ctMs">--:--</b><span>Moonset</span></div></div>
+   <dl class="ct-kv"><div><dt id="ctPh">Moon phase</dt><dd><span id="ctLit">–</span> lit</dd></div><div><dt>Next full moon</dt><dd id="ctFull">–</dd></div><div><dt>Next new moon</dt><dd id="ctNew">–</dd></div></dl>
+  </section>
+  <section class="cp-box" aria-labelledby="h-cal">
+   <div class="cp-h"><i class="ti ti-calendar" aria-hidden="true"></i><h2 id="h-cal">14-Day Sun and Moon Calendar</h2></div>
+   <div class="ct-cal" id="ctCal" role="group" aria-label="Choose a date"></div>
+   <div class="ct-pick" id="ctPick" aria-live="polite"></div>
+   <div class="cp-links"><a class="cp-btn" href="/sunmoon"><i class="ti ti-sun-moon" aria-hidden="true"></i>Open the Sun &amp; Moon tool</a></div>
+  </section>
+ </div>
+
+ <section class="cp-box" aria-labelledby="h-places">
+  <div class="cp-h"><i class="ti ti-photo" aria-hidden="true"></i><h2 id="h-places">Popular Places to Visit in Tokyo</h2></div>
+  <div class="cp-places ct-places" data-n="6">
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/500px-Sensoji_2023.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/500px-Sensoji_2023.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/960px-Sensoji_2023.jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Sensō-ji, Tokyo" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Buddhist temple</span><h3>Sensō-ji</h3><span class="rg">Asakusa</span><p>Tokyo&#x27;s oldest temple traces its story to the year 645. Pass the great red lantern of Kaminarimon and the snack stalls of Nakamise, or come after dark for quiet.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Sens%C5%8D-ji" target="_blank" rel="noopener" aria-label="Explore more: Sensō-ji on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/500px-Shibuya_Crossing,_Aerial.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/500px-Shibuya_Crossing,_Aerial.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/960px-Shibuya_Crossing,_Aerial.jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Shibuya Crossing, Tokyo" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Street scene</span><h3>Shibuya Crossing</h3><span class="rg">Shibuya</span><p>Traffic stops in every direction and up to a few thousand people cross at once. See it from street level first, then from one of the decks above.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Shibuya_Crossing" target="_blank" rel="noopener" aria-label="Explore more: Shibuya Crossing on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/500px-Meiji_Jingu_2023-3.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/500px-Meiji_Jingu_2023-3.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/960px-Meiji_Jingu_2023-3.jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Meiji Shrine, Tokyo" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Shinto shrine</span><h3>Meiji Shrine</h3><span class="rg">Harajuku</span><p>A forest of about 100,000 donated trees surrounds this shrine to Emperor Meiji. Weddings pass through at weekends, and Harajuku&#x27;s shops wait just outside the gate.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Meiji_Shrine" target="_blank" rel="noopener" aria-label="Explore more: Meiji Shrine on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/500px-Tokyo_Skytree_2014_%E2%85%A2.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/500px-Tokyo_Skytree_2014_%E2%85%A2.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/960px-Tokyo_Skytree_2014_%E2%85%A2.jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Tokyo Skytree, Tokyo" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Tower</span><h3>Tokyo Skytree</h3><span class="rg">Sumida</span><p>At 634 metres it is the tallest tower in the world. Two decks look out over the plain, with Mount Fuji visible on clear winter mornings.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Tokyo_Skytree" target="_blank" rel="noopener" aria-label="Explore more: Tokyo Skytree on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/500px-Tokyo_Tower_2023.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/500px-Tokyo_Tower_2023.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Tokyo Tower, Tokyo" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Tower</span><h3>Tokyo Tower</h3><span class="rg">Minato</span><p>The orange and white tower opened in 1958 and still defines the skyline at night. Nearby Zojo-ji temple gives a fine photo of old and new together.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Tokyo_Tower" target="_blank" rel="noopener" aria-label="Explore more: Tokyo Tower on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG/500px-Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG/500px-Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG/960px-Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG 960w" sizes="(max-width:640px) 80vw, 400px" alt="Shinjuku Gyoen, Tokyo" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Garden</span><h3>Shinjuku Gyoen</h3><span class="rg">Shinjuku</span><p>A former imperial garden mixing Japanese, English and French styles. Around a thousand cherry trees bloom at different times, which makes the season here longer than elsewhere.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Shinjuku_Gyo-en" target="_blank" rel="noopener" aria-label="Explore more: Shinjuku Gyoen on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
   </div>
-</nav>
+  <details class="ct-cred"><summary>Photo credits and licences</summary><p>Photos are from Wikimedia Commons. Open a link for the photographer and licence: <a href="https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg" target="_blank" rel="noopener">Sensō-ji</a>, <a href="https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg" target="_blank" rel="noopener">Shibuya Crossing</a>, <a href="https://commons.wikimedia.org/wiki/File:Meiji_Jingu_2023-3.jpg" target="_blank" rel="noopener">Meiji Shrine</a>, <a href="https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2014_%E2%85%A2.jpg" target="_blank" rel="noopener">Tokyo Skytree</a>, <a href="https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg" target="_blank" rel="noopener">Tokyo Tower</a>, <a href="https://commons.wikimedia.org/wiki/File:Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG" target="_blank" rel="noopener">Shinjuku Gyoen</a>.</p></details>
+ </section>
 
-<main class="wrap tzb-loc">
-
-  <section class="tzb-hero" data-wx-lat="35.6895" data-wx-lng="139.6917">
-    <img class="tzb-hero-bg" src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Tokyo, Japan skyline" loading="eager" referrerpolicy="no-referrer" onerror="this.style.display='none'">
-    <div class="tzb-hero-in">
-      <div class="tzb-hero-main">
-        <nav class="tzb-crumb"><a href="/location/">Locations</a> › <a href="/location/japan/">Japan</a> › <span>Tokyo</span></nav>
-        <span class="fi fi-jp" style="width:34px;height:24px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>
-        <div class="tzb-eyebrow">Current Local Time in</div>
-        <h1 class="tzb-city">Tokyo, Japan</h1>
-        <div class="tzb-clock"><span class="tzb-clock-t" data-tz="Asia/Tokyo">--:--:--</span></div>
-        <div class="tzb-date" data-tz-date="Asia/Tokyo">Loading…</div>
-        <div class="tzb-tzline">GMT +09:00 | Tokyo Time</div>
-        <div class="tzb-hero-actions">
-          <button class="tzb-btn tzb-btn-primary">➕ Add to World Clock</button>
-          <button class="tzb-btn tzb-btn-ghost" onclick="navigator.share&&navigator.share({title:document.title,url:location.href})">🔗 Share</button>
-        </div>
-      </div>
-      <div class="tzb-hero-weather" id="tzb-hero-wx">
-        <div class="hw-row"><span class="hw-ico" id="wx-ico">⛅</span><span class="hw-temp" id="wx-temp">--°</span></div>
-        <div id="wx-desc">Loading weather…</div>
-      </div>
-    </div>
+ <div class="ct-three">
+  <section class="cp-box y" aria-labelledby="h-hol">
+   <div class="cp-h"><i class="ti ti-calendar-event" aria-hidden="true"></i><h2 id="h-hol">Upcoming Public Holidays in Tokyo</h2></div>
+   <ul class="cp-rows" id="ctHol">
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>1</b><small>Jan</small></span><span><strong>New Year&#x27;s Day</strong><span class="mt">Friday · 2027</span></span><span class="cp-tag N">National</span></div></li>
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>11</b><small>Jan</small></span><span><strong>Coming of Age Day</strong><span class="mt">Monday · 2027</span></span><span class="cp-tag N">National</span></div></li>
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>11</b><small>Feb</small></span><span><strong>Foundation Day</strong><span class="mt">Thursday · 2027</span></span><span class="cp-tag N">National</span></div></li>
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>23</b><small>Feb</small></span><span><strong>Emperor&#x27;s Birthday</strong><span class="mt">Tuesday · 2027</span></span><span class="cp-tag N">National</span></div></li>
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>21</b><small>Mar</small></span><span><strong>Vernal Equinox Day</strong><span class="mt">Sunday · 2027</span></span><span class="cp-tag N">National</span></div></li>
+   </ul>
+   <div class="cp-links"><a class="cp-btn" href="/holiday/japan/"><i class="ti ti-calendar" aria-hidden="true"></i>All holidays in Japan</a></div>
   </section>
-
-  <section class="tzb-section"><div class="tzb-card tzb-info-grid"><div class="tzb-info-cell"><div class="k">COUNTRY</div><div class="v"><a href="/location/japan/" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:6px"><span class="fi fi-jp" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>Japan</a></div></div><div class="tzb-info-cell"><div class="k">UTC OFFSET</div><div class="v">UTC+09:00</div></div><div class="tzb-info-cell"><div class="k">CURRENCY</div><div class="v">¥ JPY</div></div><div class="tzb-info-cell"><div class="k">CURRENCY NAME</div><div class="v">Japanese Yen</div></div><div class="tzb-info-cell"><div class="k">LANGUAGE</div><div class="v">Japanese</div></div><div class="tzb-info-cell"><div class="k">DIAL CODE</div><div class="v">+81</div></div></div></section>
-
-  <section class="tzb-section tzb-quad">
-    <div class="tzb-card qcard"><span class="ic">🌅</span><div><div class="k">Sunrise</div><div class="v">5:26 AM</div></div></div>
-    <div class="tzb-card qcard"><span class="ic">🌇</span><div><div class="k">Sunset</div><div class="v">5:43 PM</div></div></div>
-    <div class="tzb-card qcard"><span class="ic">☀️</span><div><div class="k">Day Length</div><div class="v">12h 16m</div></div></div>
-    <div class="tzb-card qcard"><span class="moon-thumb"></span><div><div class="k">Moon Phase</div><div class="v">First Quarter</div><div class="s">54% illuminated</div></div></div>
+  <section class="cp-box v" id="ctEvBox" aria-labelledby="h-ev">
+   <div class="cp-h"><i class="ti ti-ticket" aria-hidden="true"></i><h2 id="h-ev">Upcoming Events in Tokyo</h2></div>
+   <ul class="cp-rows" id="ctEv">
+    <li data-end="2027-03-07"><a class="cp-row cp-ev" href="https://www.marathon.tokyo/en/" target="_blank" rel="noopener"><span class="cp-ph"><i class="ti ti-run" aria-hidden="true"></i></span><span><strong>Tokyo Marathon</strong><span class="mt"><b>7 Mar 2027</b></span><span class="mt">Sport · Shinjuku to Marunouchi, Tokyo</span></span><i class="ti ti-external-link" aria-hidden="true"></i></a></li>
+   </ul>
+   <div class="cp-links"><a class="cp-btn" href="/events/"><i class="ti ti-ticket" aria-hidden="true"></i>All events</a></div>
   </section>
-
-  <section class="tzb-section tzb-two">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌤️</span>Hourly Weather Forecast</h2>
-      <div class="tzb-hours" id="tzb-hourly"><div class="tzb-empty">Loading forecast…</div></div>
-    </div>
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🕐</span>7-Day Weather Forecast</h2>
-      <div class="tzb-days7" id="tzb-daily"><div class="tzb-empty">Loading forecast…</div></div>
-    </div>
+  <section class="cp-box g" aria-labelledby="h-diff">
+   <div class="cp-h"><i class="ti ti-world" aria-hidden="true"></i><h2 id="h-diff">Tokyo Time Difference</h2></div>
+   <ul class="cp-rows">
+    <li><a class="cp-row cp-tz" data-z="Europe/London" href="/time-difference-calculator?from=Tokyo&amp;to=London"><span class="fi fi-gb" aria-hidden="true"></span><span><strong>London</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="America/New_York" href="/time-difference-calculator?from=Tokyo&amp;to=New%20York"><span class="fi fi-us" aria-hidden="true"></span><span><strong>New York</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="America/Los_Angeles" href="/time-difference-calculator?from=Tokyo&amp;to=Los%20Angeles"><span class="fi fi-us" aria-hidden="true"></span><span><strong>Los Angeles</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="Asia/Singapore" href="/time-difference-calculator?from=Tokyo&amp;to=Singapore"><span class="fi fi-sg" aria-hidden="true"></span><span><strong>Singapore</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="Australia/Sydney" href="/time-difference-calculator?from=Tokyo&amp;to=Sydney"><span class="fi fi-au" aria-hidden="true"></span><span><strong>Sydney</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+   </ul>
+   <div class="cp-key"><span style="--k:#16996A">Office hours</span><span style="--k:#E8930C">Awake</span><span style="--k:#8A97AD">Night</span></div>
+   <div class="cp-links"><a class="cp-btn pri" href="/time-difference-calculator?from=Tokyo"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Compare another city</a></div>
   </section>
+ </div>
 
-  <section class="tzb-section tzb-trio">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">☀️</span>Sun in Tokyo</h2>
-      <div class="kv"><span class="k">Sunrise</span><span class="v">5:26 AM</span></div>
-      <div class="kv"><span class="k">Solar Noon</span><span class="v">11:35 AM</span></div>
-      <div class="kv"><span class="k">Sunset</span><span class="v">5:43 PM</span></div>
-      <div class="kv"><span class="k">Day Length</span><span class="v">12h 16m</span></div>
-    </div>
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌙</span>Moon in Tokyo</h2>
-      <div class="moon-big"></div>
-      <div style="text-align:center;font-weight:700;margin-bottom:8px">First Quarter · 54%</div>
-      <div class="kv"><span class="k">Moonrise</span><span class="v">1:18 PM</span></div>
-      <div class="kv"><span class="k">Moonset</span><span class="v">10:37 PM</span></div>
-      <div class="kv"><span class="k">Moon Age</span><span class="v">7.6 days</span></div>
-      <div class="kv"><span class="k">Next Full Moon</span><span class="v">Sep 27, 2026</span></div>
-      <div class="kv"><span class="k">Next New Moon</span><span class="v">Oct 11, 2026</span></div>
-    </div>
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🕐</span>Time Zone Information</h2>
-      <div class="kv"><span class="k">Time Zone</span><span class="v">Tokyo Time</span></div>
-      <div class="kv"><span class="k">IANA Zone</span><span class="v">Asia/Tokyo</span></div>
-      <div class="kv"><span class="k">UTC Offset</span><span class="v">UTC+09:00</span></div>
-      <p class="muted" style="font-size:13px;margin:12px 0 0">Live local time for Tokyo is shown above and updates every second.</p>
-    </div>
+ <section class="cp-box" aria-labelledby="h-info">
+  <div class="cp-h"><i class="ti ti-compass" aria-hidden="true"></i><h2 id="h-info">Planning a Visit to Tokyo</h2></div>
+  <div class="ct-info">
+   <div class="wide"><h3><i class="ti ti-calendar-heart" aria-hidden="true"></i>Best time: Late March to May and October to November</h3><p>Cherry blossom, autumn colour and mild days fall in these months. Golden Week, from late April to early May, is very busy.</p><ol class="cp-months"><li class="f" aria-label="January: good">J</li><li class="f" aria-label="February: good">F</li><li class="b" aria-label="March: best">M</li><li class="b" aria-label="April: best">A</li><li class="b" aria-label="May: best">M</li><li class="r" aria-label="June: wettest">J</li><li class="h" aria-label="July: very hot">J</li><li class="h" aria-label="August: very hot">A</li><li class="f" aria-label="September: good">S</li><li class="b" aria-label="October: best">O</li><li class="b" aria-label="November: best">N</li><li class="f" aria-label="December: good">D</li></ol><div class="cp-key"><span style="--k:#A8E0C6">Best</span><span style="--k:#DCE9B8">Good</span><span style="--k:#FFD08A">Very hot</span><span style="--k:#A9CDF9">Wettest</span></div></div>
+   <div><h3><i class="ti ti-plane" aria-hidden="true"></i>Airport</h3><p>Haneda (HND), close to the centre, and Narita (NRT) in Chiba</p></div>
+   <div><h3><i class="ti ti-train" aria-hidden="true"></i>Getting around</h3><p>JR and subway lines go almost everywhere, and a Suica or PASMO card covers them all. Last trains leave around midnight.</p></div>
+   <div><h3><i class="ti ti-building-skyscraper" aria-hidden="true"></i>Areas to know</h3><p>Shinjuku, Shibuya, Asakusa, Ginza and Ueno</p></div>
+   <div><h3><i class="ti ti-tools-kitchen-2" aria-hidden="true"></i>What to eat</h3><p>Sushi, ramen, tempura, monjayaki, yakitori and department store food halls</p></div>
+  </div>
+ </section>
+
+ <div class="cp-two ct-end">
+  <section class="cp-box cp-faq" aria-labelledby="h-faq">
+   <div class="cp-h"><i class="ti ti-help-circle" aria-hidden="true"></i><h2 id="h-faq">Tokyo FAQs</h2></div>
+   <details open><summary>What time zone is Tokyo in?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Tokyo uses Japan Standard Time (JST), which is UTC+9. It does not use daylight saving time, so the offset is the same in every month of 2027. Gaps with places that do change their clocks, such as London and New York, still move by an hour during the year.</p></details>
+   <details><summary>What is the time difference between Tokyo and London?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Tokyo is 9 hours ahead of London in January and 8 hours ahead of London in July. The gap changes whenever either place moves its clocks. In January, for example, 9:00 AM in Tokyo is 12:00 AM in London. Use the <a href="/time-difference-calculator?from=Tokyo&amp;to=London">Time Difference Calculator</a> for other times and dates.</p></details>
+   <details><summary>When do cherry blossoms bloom in Tokyo?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Full bloom usually falls in the last week of March or the first days of April, and petals last about a week. Dates shift each year with the weather, so follow the official forecasts from early March. Ueno Park, Shinjuku Gyoen and the Meguro River are popular spots.</p></details>
+   <details><summary>What is the best time to visit Tokyo?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Late March to May and October to November is usually best. Cherry blossom, autumn colour and mild days fall in these months. Golden Week, from late April to early May, is very busy. Average conditions vary from year to year, so check the forecast closer to your trip.</p></details>
+   <details><summary>What are the hottest and coldest months in Tokyo?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>August is normally the hottest time in Tokyo, and January the coolest. The wetter period is June to mid-July, then September and early October with typhoon risk. See the hourly and 14-day forecast above before you pack.</p></details>
+   <details><summary>What are the best places to visit in Tokyo?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Put these first: Sensō-ji (Asakusa), Shibuya Crossing (Shibuya) and Meiji Shrine (Harajuku). With more time, add Tokyo Skytree, Tokyo Tower and Shinjuku Gyoen. Group sights by area to cut down on travel.</p></details>
+   <details><summary>Can you see Mount Fuji from Tokyo?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Yes, on clear days, mostly from late autumn to early spring when the air is dry. Try Tokyo Skytree, the free decks at the Tokyo Metropolitan Government Building or upper floors in Shinjuku. Early morning gives the best odds, because haze and cloud build later.</p></details>
+   <details><summary>Is Haneda or Narita better for Tokyo?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Haneda is closer, roughly 15 to 30 minutes from central Tokyo by train or monorail. Narita takes about an hour by express train but often has more long-haul and budget flights. If prices are similar, Haneda saves time, particularly on late arrivals.</p></details>
+   <details><summary>Which airport serves Tokyo, and how do you get around?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Tokyo is served by Haneda (HND), close to the centre, and Narita (NRT) in Chiba. JR and subway lines go almost everywhere, and a Suica or PASMO card covers them all. Last trains leave around midnight.</p></details>
+   <details><summary>What time does the sun rise and set in Tokyo?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Over the year, sunrise in Tokyo moves between about 4:25 AM in June and 6:50 AM in January. Sunset ranges from around 4:30 PM in December to 7:00 PM in June. The longest day, near 22 June, has about 14 hours 30 minutes of daylight, and the shortest, near 22 December, about 9 hours 45 minutes. Today’s exact times are in the Sun and Moon section above.</p></details>
   </section>
-
-  <section class="tzb-section tzb-two">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌐</span>Tokyo Time vs Other Major Cities</h2>
-      <table class="tzb-tbl"><tr><td class="c1">London</td><td class="c2" data-tz="Europe/London">--:--</td><td class="diff">−8h</td></tr><tr><td class="c1">New York</td><td class="c2" data-tz="America/New_York">--:--</td><td class="diff">−13h</td></tr><tr><td class="c1">Mumbai</td><td class="c2" data-tz="Asia/Kolkata">--:--</td><td class="diff">−3h 30m</td></tr><tr><td class="c1">Singapore</td><td class="c2" data-tz="Asia/Singapore">--:--</td><td class="diff">−1h</td></tr><tr><td class="c1">Sydney</td><td class="c2" data-tz="Australia/Sydney">--:--</td><td class="diff">+1h</td></tr></table>
-    </div>
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">📍</span>Nearby Cities</h2>
-      <div class="tzb-nearby"><a class="tzb-ncard" href="/location/japan/yokohama/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Yokohama cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Yokohama</div><div class="tm" data-tz="Asia/Tokyo">--:--</div><div class="wx" data-wx-lat="35.4437" data-wx-lng="139.638">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/japan/nagoya/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Nagoya cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Nagoya</div><div class="tm" data-tz="Asia/Tokyo">--:--</div><div class="wx" data-wx-lat="35.1815" data-wx-lng="136.9066">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/japan/osaka/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Osaka cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Osaka</div><div class="tm" data-tz="Asia/Tokyo">--:--</div><div class="wx" data-wx-lat="34.6937" data-wx-lng="135.5023">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/south-korea/busan/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Busan cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Busan</div><div class="tm" data-tz="Asia/Seoul">--:--</div><div class="wx" data-wx-lat="35.1796" data-wx-lng="129.0756">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/south-korea/seoul/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Seoul cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Seoul</div><div class="tm" data-tz="Asia/Seoul">--:--</div><div class="wx" data-wx-lat="37.5665" data-wx-lng="126.978">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/south-korea/incheon/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Incheon cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Incheon</div><div class="tm" data-tz="Asia/Seoul">--:--</div><div class="wx" data-wx-lat="37.4563" data-wx-lng="126.7052">☀️ --°</div></div></a></div>
-    </div>
+  <section class="cp-box" aria-labelledby="h-more">
+   <div class="cp-h"><i class="ti ti-apps" aria-hidden="true"></i><h2 id="h-more">Explore More on TimezoneBudy</h2></div>
+   <nav class="cp-tools" aria-label="Tools">
+    <a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a>
+    <a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a>
+    <a href="/converter#meeting"><i class="ti ti-users" aria-hidden="true"></i>Meeting Planner</a>
+    <a href="/world-time-map?city=tokyo&amp;cc=jp"><i class="ti ti-map-2" aria-hidden="true"></i>World Time Map</a>
+    <a href="/sunmoon"><i class="ti ti-sun-moon" aria-hidden="true"></i>Sun &amp; Moon</a>
+    <a href="/weather/"><i class="ti ti-cloud" aria-hidden="true"></i>Weather</a>
+    <a href="/holiday/"><i class="ti ti-calendar-event" aria-hidden="true"></i>Holidays</a>
+    <a href="/events/"><i class="ti ti-ticket" aria-hidden="true"></i>Events</a>
+   </nav>
+   <h3 class="cp-sub" style="margin-bottom:10px">Other cities in Japan</h3>
+   <nav class="cp-chips" aria-label="Other cities in Japan"><a href="/location/japan/osaka/">Osaka</a><a href="/location/japan/yokohama/">Yokohama</a><a href="/location/japan/nagoya/">Nagoya</a><a href="/location/japan/">All about Japan</a></nav>
   </section>
-
-  <section class="tzb-section tzb-two">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌏</span>More Countries in Asia</h2>
-      <div class="tzb-chips"><a class="tzb-chip" href="/location/india/"><span class="fi fi-in" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>India</a><a class="tzb-chip" href="/location/china/"><span class="fi fi-cn" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>China</a><a class="tzb-chip" href="/location/united-arab-emirates/"><span class="fi fi-ae" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>United Arab Emirates</a><a class="tzb-chip" href="/location/singapore/"><span class="fi fi-sg" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>Singapore</a><a class="tzb-chip" href="/location/saudi-arabia/"><span class="fi fi-sa" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>Saudi Arabia</a><a class="tzb-chip" href="/location/south-korea/"><span class="fi fi-kr" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>South Korea</a></div>
-    </div>
-    <div class="tzb-card card-pad seo-sec">
-      <h2 class="tzb-stitle"><span class="i">ℹ️</span>About Time in Tokyo</h2>
-      <p>Tokyo is located in <a href="/location/japan/">Japan</a> and runs on Asia/Tokyo (UTC+09:00). Use our <a href="/converter.html">Timezone Converter</a> to compare Tokyo with any city worldwide, or check <a href="/sunmoon.html">sun &amp; moon times</a>.</p>
-    </div>
-  </section>
-
-  <section class="tzb-section">
-    <div class="tzb-cta">
-      <h3>🌐 Explore More Locations Worldwide</h3>
-      <p>Find current time, weather, and more for any city around the world.</p>
-      <form class="tzb-search" role="search" onsubmit="return false">
-        <input placeholder="Search for a city, country or time zone...">
-        <button type="submit" aria-label="Search">🔍</button>
-      </form>
-    </div>
-  </section>
-
+ </div>
+</div>
 </main>
-
+<nav class="v2-dock" aria-label="Quick tools">
+  <a href="/world-clock/"><i class="ti ti-clock"></i>Clock</a>
+  <a href="/converter"><i class="ti ti-arrows-exchange"></i>Convert</a>
+  <a href="/time-difference-calculator"><i class="ti ti-arrows-left-right"></i>Difference</a>
+  <a href="/holiday/"><i class="ti ti-calendar-event"></i>Holidays</a>
+  <a href="/location/" class="on"><i class="ti ti-map-pin"></i>Places</a>
+</nav>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-col footer-brand">
-        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">World<em>Clock</em></span></a>
+        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">Timezone<em>Buddy</em></span></a>
         <p class="footer-tagline">Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Tools</h4>
-        <a href="/">World Clock</a><a href="/converter.html">Timezone Converter</a>
-        <a href="/converter.html#meeting">Meeting Planner</a><a href="/sunmoon.html">Sun &amp; Moon</a>
-        <a href="/weather">Weather</a><a href="/tools.html">Time Tools</a>
+        <a href="/world-clock/">World Clock</a>
+        <a href="/converter">Timezone Converter</a>
+        <a href="/converter#meeting">Meeting Planner</a>
+        <a href="/sunmoon">Sun &amp; Moon</a>
+        <a href="/weather">Weather</a>
+        <a href="/tools">Time Tools</a>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Locations</h4>
-        <a href="/location/">Browse All Countries</a><a href="/location/india/">India</a>
-        <a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a>
-        <a href="/location/china/">China</a><a href="/location/japan/">Japan</a>
+        <a href="/location/">Browse All Countries</a>
+        <a href="/location/india/">India</a>
+        <a href="/location/united-states/">United States</a>
+        <a href="/location/united-kingdom/">United Kingdom</a>
+        <a href="/location/china/">China</a>
+        <a href="/location/japan/">Japan</a>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Company</h4>
-        <a href="/about.html">About Us</a><a href="/contact.html">Contact Us</a>
-        <a href="/blog/">Blog</a><a href="/privacy-policy.html">Privacy Policy</a>
-        <a href="/terms.html">Terms of Service</a>
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact Us</a>
+        <a href="/blog/">Blog</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
+      <span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
       <div class="footer-bottom-links">
-        <a href="/privacy-policy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a>
+        <a href="/privacy-policy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/contact">Contact</a>
       </div>
     </div>
   </div>
 </footer>
-
-<script src="/util.js?v=2"></script>
+<script src="/nav.js?v=4"></script>
+<script>window.CT_HOLIDAYS=[["2027-01-01","New Year's Day",0,0],["2027-01-11","Coming of Age Day",0,0],["2027-02-11","Foundation Day",0,0],["2027-02-23","Emperor's Birthday",0,0],["2027-03-21","Vernal Equinox Day",0,0],["2027-03-22","Substitute Holiday",0,0],["2027-04-29","Showa Day",0,0],["2027-05-03","Constitution Day",0,0],["2027-05-04","Greenery Day",0,0],["2027-05-05","Children's Day",0,0],["2027-07-19","Marine Day",0,0],["2027-08-11","Mountain Day",0,0],["2027-09-20","Respect for the Aged Day",0,0],["2027-09-23","Autumnal Equinox Day",0,0],["2027-10-11","Sports Day",0,0],["2027-11-03","Culture Day",0,0],["2027-11-23","Labor Thanksgiving Day",0,0],["2028-01-01","New Year's Day",0,0],["2028-01-10","Coming of Age Day",0,0],["2028-02-11","Foundation Day",0,0],["2028-02-23","Emperor's Birthday",0,0],["2028-03-20","Vernal Equinox Day",0,0],["2028-04-29","Showa Day",0,0],["2028-05-03","Constitution Day",0,0],["2028-05-04","Greenery Day",0,0],["2028-05-05","Children's Day",0,0],["2028-07-17","Marine Day",0,0],["2028-08-11","Mountain Day",0,0],["2028-09-18","Respect for the Aged Day",0,0],["2028-09-22","Autumnal Equinox Day",0,0],["2028-10-09","Sports Day",0,0],["2028-11-03","Culture Day",0,0],["2028-11-23","Labor Thanksgiving Day",0,0]];</script>
+<script src="/location/city.js?v=1"></script>
 <script src="/pwa-install.js" defer></script>
-<script>boot();</script>
-<script>
-function tickAllClocks(){var now=new Date();var is24h=(window.WC&&window.WC.is24h)||false;
-document.querySelectorAll('[data-tz]').forEach(function(el){var tz=el.getAttribute('data-tz');try{el.textContent=now.toLocaleTimeString('en-US',{timeZone:tz,hour12:!is24h,hour:'2-digit',minute:'2-digit',second:el.classList.contains('loc-live-time')||el.classList.contains('tzb-clock')?'2-digit':undefined});}catch(e){el.textContent='--:--';}});
-document.querySelectorAll('[data-tz-date]').forEach(function(el){var tz=el.getAttribute('data-tz-date');try{el.textContent=now.toLocaleDateString('en-US',{timeZone:tz,weekday:'long',year:'numeric',month:'long',day:'numeric'});}catch(e){el.textContent='';}});}
-tickAllClocks();setInterval(tickAllClocks,1000);
-</script>
-<script src="/location.js?v=2"></script>
-<script src="/tzb-weather.js?v=1" defer></script>
-<!-- nav_inject_v2 -->
-<script src="/nav.js?v=3"></script>
 </body>
 </html>

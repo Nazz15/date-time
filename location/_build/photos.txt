@@ -1,0 +1,492 @@
+# Wikipedia title | file name on Wikimedia Commons
+Sydney Opera House|Sydney_opera_house_side_view.jpg
+Sydney Harbour Bridge|Sydney_Harbour_Bridge-16_October_2025.jpg
+Bondi Beach|Bondi_from_above.jpg
+Taronga Zoo|Taronga_Zoo,_New_South_Wales_Australia.jpg
+Royal Botanic Garden, Sydney|Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg
+Manly Beach|Summer_days_at_Manly_Beach.jpg
+Federation Square|Fed_Square,_Melbourne,_west_view_20230219_1.jpg
+Royal Botanic Gardens Victoria|Botanical_gardens_main_entrance.jpg
+Queen Victoria Market|Aerial_photograph_of_Queen_Victoria_Market.jpg
+Melbourne Cricket Ground|2017_AFL_Grand_Final_panorama_during_national_anthem.jpg
+Hosier Lane|Hosier_Lane_from_Flinders_Street_Melbourne.jpg
+National Gallery of Victoria|National_Gallery_of_Victoria_2024.jpg
+South Bank Parklands|Streets_Beach_at_South_Bank_Parklands,_Brisbane_03.jpg
+Story Bridge|BNE-StoryBridge-fromCityCat.jpg
+Lone Pine Koala Sanctuary|Koalas_at_Lone_Pine_Koala_Sanctuary,_January_2020,_01.jpg
+Mount Coot-tha, Queensland|Temperate_Garden_Lagoon_(5155643237).jpg
+Queensland Gallery of Modern Art|Gallery_of_Modern_Art_Main_Entrance.JPG
+Moreton Island|Tangalooma_Wrecks,_Moreton_Island.jpg
+Kings Park, Western Australia|Kings_Park_War_Memorial_Sunrise.jpg
+Rottnest Island|Rottnest_Island.jpg
+Cottesloe Beach|Cottesloe_Beach,_Perth,_Western_Australia_(4431664542).jpg
+Fremantle Prison|Freo_prison_WMAU_gnangarra-131.jpg
+Swan Bells|Perth_(AU),_The_Bell_Tower_--_2019_--_0320-4.jpg
+Western Australian Museum|Boola_bardip_151120_gnangarra-101.jpg
+São Paulo Museum of Art|Vista_aérea_de_la_Avenida_Paulista_de_São_Paulo_05.jpg
+Ibirapuera Park|Parque_do_ibirapuera_visto_do_céu.jpg
+Paulista Avenue|View_from_building_on_Paulista_Avenue,_São_Paulo,_Brazil.jpg
+Municipal Market of São Paulo|Webysther_20190304135214_-_Mercado_Municipal_de_São_Paulo.jpg
+São Paulo Cathedral|Catedral_da_Sé_em_São_Paulo.jpg
+Pinacoteca do Estado de São Paulo|Pinacoteca_de_São_Paulo,_Brazil.jpg
+Christ the Redeemer (statue)|Christ_the_Redeemer_-_Cristo_Redentor.jpg
+Sugarloaf Mountain|Pão_de_Açucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg
+Copacabana, Rio de Janeiro|Praia_de_Copacabana_-_Rio_de_Janeiro,_Brasil.jpg
+Ipanema|Ipanema_and_Leblon_as_seen_from_Morro_Dois_Irmãos,_with_Lagoa_and_Cantagalo_in_the_background,_Rio_de_Janeiro,_Brazil.jpg
+Escadaria Selarón|Selaron_Stairs,_Rio_de_Janeiro,_Brasil.jpg
+Maracanã Stadium|Maracana_2022.jpg
+Cathedral of Brasília|Catedral_Metropolitana_de_Brasilia.jpg
+National Congress Palace|National_Congress_of_Brazil.jpg
+Palácio da Alvorada|Homologação_do_tombamento_de_obras_do_Niemeyer_(34321040524).jpg
+Brasília TV Tower|Torre_de_TV_de_Brasília_-_DSC00092.JPG
+Juscelino Kubitschek Bridge|Ponte_JK_será_interditada_na_manhã_de_domingo_(19357314503).jpg
+Memorial JK|Memorial_J_Kubitschek_Brasilia_2009.jpg
+Historic Center of Salvador|Centro_Histórico_Salvador_Vista_Aérea_2021-0933.jpg
+São Francisco Church and Convent|Igreja_de_São_Francisco_Salvador_2019-6875.jpg
+Lacerda Elevator|Elevador_Lacerda_7610.jpg
+Church of Nosso Senhor do Bonfim, Salvador|Igreja_de_Nosso_Senhor_do_Bonfim_Salvador_2021-7341.jpg
+Farol da Barra|Forte_de_Santo_Antônio--Farol_da_Barra_Salvador_Bahia_Vista_Aérea_2021-0149.jpg
+Mercado Modelo|Mercado_Modelo_Salvador_Bahia_2021-6320.jpg
+CN Tower|Toronto_-_ON_-_Skyline10.jpg
+Royal Ontario Museum|Royal_Ontario_Museum_in_Fall_2021.jpg
+Toronto Islands|Toronto_Islands_2026-10-31.jpg
+Casa Loma|Casa_Loma_(23170005321).jpg
+Distillery District|Gooderham.jpg
+St. Lawrence Market|St_Lawerence_South_Market_Exterior_202112.jpg
+Stanley Park|Vancouver_(BC,_Canada),_Stanley_Park,_Stanley_Park_Seawall_Path_--_2022_--_2056.jpg
+Capilano Suspension Bridge|Capilano_Suspension_Bridge,_Vancouver,_Canada_(July_2016)_1.jpg
+Granville Island|Granville_Island_view_from_Granville_Bridge_in_2010.jpg
+Museum of Anthropology at UBC|Museum_of_Anthropology_UBC_01.jpg
+Grouse Mountain|Grouse_Mountain_Gondola.JPG
+Gastown|Vancouver_2018-20180422-2108_(42138196834).jpg
+Notre-Dame Basilica (Montreal)|Basílica_de_Notre-Dame,_Montreal,_Canadá,_2017-08-11,_DD_26-28_HDR.jpg
+Mount Royal|Le_Plateau-Mont-Royal_-_Mont-Royal.jpg
+Old Montreal|Old_Port_of_Montreal_(French-_Vieux-Port_de_Montréal).jpg
+Montreal Botanical Garden|Botanical_Gardens_H.JPG
+Saint Joseph's Oratory|Oratoire_Saint-Joseph_du_Mont-Royal_-_Montreal.jpg
+Montreal Museum of Fine Arts|Museum_of_Fine_Arts,_main_entrance,_Montreal.jpg
+Calgary Tower|Calgary_Tower_(8033515499)_straightened_2012.jpg
+Calgary Stampede|Calgary_Stampede_Rodeo_final_day_19_-_2011.jpg
+Heritage Park Historical Village|Heritage_Park_Railway.JPG
+Peace Bridge (Calgary)|The_Peace_Bridge_in_Calgary_an_HDR_photo.jpg
+Canada Olympic Park|Canada_olympic_park_summer_2005.jpeg
+Calgary Zoo|Bow_with_Zoo.JPG
+Parliament Hill|Ottawa_-_ON_-_Stadtansicht.jpg
+Rideau Canal|Rideau_Canal.jpg
+National Gallery of Canada|Ottawa_-_ON_-_National_Gallery_of_Canada.jpg
+Canadian Museum of History|Canadian_Museum_of_History_in_2026.jpg
+ByWard Market|ByWard_Market_Building_in_Ottawa,_Ontario.jpg
+Canadian War Museum|WarMuseum2022.jpg
+Forbidden City|The_Forbidden_City_-_View_from_Coal_Hill.jpg
+Mutianyu|Great_Wall_of_China_July_2006.JPG
+Temple of Heaven|Temple_of_Heaven_20160323_01.jpg
+Summer Palace|Longevity_Hill_of_the_Summer_Palace.jpg
+Tiananmen Square|Tiananmen_Square_(54137047250).jpg
+Yonghe Temple|65618-Beijing-Lama-Temple_(28098480603).jpg
+The Bund|The_Bund_2.jpg
+Yu Garden|Shanghai_-_Yu_Garden_-_0035.jpg
+Oriental Pearl Tower|Oriental_Pearl_Tower_20251126.jpg
+Shanghai Tower|20191114_Shanghai_Tower_(2).jpg
+Shanghai Museum|Shanghai_Museum_exterior_1.jpg
+Jade Buddha Temple|(2024)_Mahavira_Hall,_Jade_Buddha_Temple,_Shanghai_-_img_04.jpg
+Window of the World|WINDOWS_OF_THE_WORLD_SHENZHEN_(13).jpg
+Splendid China Folk Village|Splendid_China_002.jpg
+Ping An Finance Centre|Pingan_International_Finance_Center2020.jpg
+Lianhuashan Park|Lianhuashan_Garden.jpg
+Wutong Mountain|Shenzhen_TV_Tower_with_Wu_Tong_mountain_in_background.jpg
+Dapeng Fortress|大鹏所城南门东路.jpg
+Canton Tower|Canton_Tower_20241027_(cropped).jpg
+Chen Clan Ancestral Hall|Chen_Clan_Ancestral_Hall_2025.06_02.jpg
+Shamian Island|ShamianIsland.JPG
+Sacred Heart Cathedral (Guangzhou)|Sacred_Heart_Cathedral_of_Guangzhou_2025.06_02.jpg
+Temple of the Six Banyan Trees|六榕寺塔·六榕寺·廣州·（正南方）.jpg
+Baiyun Mountain|Guangzhou_Baiyun_Mountain_20230515.150422.jpg
+Hongya Cave|202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg
+Ciqikou|人头攒动的磁器口.jpg
+Dazu Rock Carvings|Dazu_2007_685_full_view.jpg
+Liziba station|李子坝站轻轨穿楼_0023.png
+Wulong Karst|Three_Natural_Bridges_CNS_2024_(5).png
+Great Hall of the People (Chongqing)|重庆市人民大礼堂正门.jpg
+Victoria Peak|High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg
+Victoria Harbour|Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG
+Tian Tan Buddha|Tian_Tan_Buddha_2023081302.jpg
+Wong Tai Sin Temple (Hong Kong)|HK_WongTaiSinTemple.JPG
+Temple Street, Hong Kong|GateOfTempleInHongKong.jpg
+Hong Kong Disneyland|Hong_Kong_Disneyland_Castle.jpg
+Eiffel Tower|Tour_Eiffel_Wikimedia_Commons_(cropped).jpg
+Louvre|Louvre_Museum_Wikimedia_Commons.jpg
+Notre-Dame de Paris|Notre-Dame_de_Paris,_4_October_2017.jpg
+Arc de Triomphe|Arc_de_Triomphe_-_Août_2026.jpg
+Sacré-Cœur, Paris|Le_sacre_coeur.jpg
+Musée d'Orsay|Musée_d'Orsay,_North-West_view,_Paris_7e_140402.jpg
+Notre-Dame de la Garde|Notre_Dame_de_la_Garde.jpg
+Old Port of Marseille|Marseille_Old_Port.jpg
+Museum of European and Mediterranean Civilisations|"Beeindruckende_Architektur"._5.jpg
+Château d'If|Chateau_d'If_view.jpg
+Calanques National Park|En-Vau_calanque_4.jpg
+Marseille Cathedral|Cathédrale_Sainte-Marie-Majeure_de_Marseille_le_11_février_2023-1_(cropped).jpg
+Basilica of Notre-Dame de Fourvière|Fourviere_Lyon.jpg
+Vieux Lyon|Vieuxlyon_saintjean_toits.jpg
+Ancient Theatre of Fourvière|Lyon_-_Lugdunum_-_Théatre_Romain.jpg
+Place Bellecour|Place_Bellecour_(Lyon,_2024,_version_recentrée_2).jpg
+Parc de la Tête d'Or|Parc_de_la_Tête_d'Or_Vue_sur_le_lac7.jpg
+Musée des Confluences|Lyon_-_Musée_des_Confluences_(49525806051).jpg
+Promenade des Anglais|CollineDuChateau_NiceFrance2022.png
+Castle of Nice|La_cascade_on_the_Colline_du_Chateau_in_Nice,_France_(54479364824).jpg
+Cours Saleya|Cours_Saleya_-_Chapelle_de_la_Miséricorde_-_Nice.jpeg
+Place Masséna|Place-Masséna_01.jpg
+Musée Matisse (Nice)|Musée_Matisse_Nice.JPG
+St Nicholas Orthodox Cathedral, Nice|Cathédrale_orthodoxe_russe_Saint-Nicolas_de_Nice.jpg
+Brandenburg Gate|Brandenburger_Tor_abends.jpg
+Reichstag building|Berlin_reichstag_west_panorama_2.jpg
+East Side Gallery|East_Side_Gallery_(13945160798).jpg
+Museum Island|Berlin_Museumsinsel_Fernsehturm.jpg
+Berlin Cathedral|141227_Berliner_Dom.jpg
+Memorial to the Murdered Jews of Europe|Memorial_to_the_Murdered_Jews_of_Europeabove.jpg
+Marienplatz|Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg
+Nymphenburg Palace|Image-Schloss_Nymphenburg_Munich_CC_edit3.jpg
+English Garden, Munich|Aerial_image_of_Englischer_Garten_in_Munich_(view_from_the_southwest).jpg
+Munich Frauenkirche|Frauenkirche_Munich_-_View_from_Peterskirche_Tower2.jpg
+Munich Residenz|Antiquarium,_Münchner_Residenz.jpg
+BMW Welt|BMW_Welt,_Múnich,_Alemania16.jpg
+Römerberg (Frankfurt)|Roemerberg-ffm-033.jpg
+Main Tower|Maintower_Frankfurt.jpg
+Städel|Städel_Museum,_Frankfurt_am_Main,_Außenansicht_(cropped).jpg
+Goethe House|Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg
+Palmengarten|Eingang_Palmengarten_Frankfurt.JPG
+Frankfurt Cathedral|Frankfurt_Am_Main-St_Bartholomaeus-Ansicht_vom_Nextower-20110812.jpg
+Elbphilharmonie|Elbphilharmonie_2025.jpg
+Speicherstadt|Speicherstadt_abends.jpg
+Miniatur Wunderland|Miniatur_wunderland.jpg
+St. Michael's Church, Hamburg|Hamburg-Michaeliskirche-Hafen.jpg
+Hamburg Rathaus|Hamburg_Rathausmarkt_und_Rathaus.jpg
+Reeperbahn|Spielbudenplatz_Hamburg_St._Pauli.jpg
+Cologne Cathedral|Kölner_Dom_-_Westfassade_2022_ohne_Gerüst-0968_b.jpg
+Hohenzollern Bridge|Hohenzollernbrücke_Köln_von_oben.jpg
+Museum Ludwig|Museum_Ludwig_002.jpg
+Romano-Germanic Museum|Römisch-Germanisches_Museum_Köln_(2514-16).jpg
+Great St. Martin Church, Cologne|Koeln_gross_st_martin.jpg
+Imhoff-Schokoladenmuseum|Schoko_Koeln_20061015.jpg
+Red Fort|Delhi_fort.jpg
+India Gate|India_Gate_(All_India_War_Memorial).jpg
+Qutb Minar|Qutb_Minar_2022.jpg
+Humayun's Tomb|Tomb_of_Humayun,_Delhi.jpg
+Lotus Temple|LotusDelhi.jpg
+Swaminarayan Akshardham (Delhi)|New_Delhi_Temple.jpg
+Gateway of India|Mumbai_03-2016_30_Gateway_of_India.jpg
+Chhatrapati Shivaji Terminus|Chhatrapati_shivaji_terminus,_esterno_01.jpg
+Marine Drive, Mumbai|Mumbai_03-2016_27_skyline_at_Marine_Drive.jpg
+Elephanta Caves|Elephanta_Caves_Trimurti.jpg
+Haji Ali Dargah|Mumbai_03-2016_12_Haji_Ali_Dargah.jpg
+Sanjay Gandhi National Park|Mumbai_03-2016_94_Kanheri_Caves.jpg
+Bangalore Palace|Bangalore_Mysore_Maharaja_Palace.jpg
+Lal Bagh|Glasshouse_and_fountain_at_lalbagh.jpg
+Cubbon Park|Cubbon_Park_W.jpg
+Vidhana Soudha|Lighting_of_Vidhana_Soudha.jpg
+Tipu Sultan's Summer Palace|Tippu_Sultan's_Summer_palace.jpg
+ISKCON Temple, Bangalore|ISKCON_Bangalore_Temple.jpg
+Charminar|Charminar_Hyderabad_1.jpg
+Golconda|Golconda_Fort_005.jpg
+Chowmahalla Palace|Chowmahalla_Palace_01.jpg
+Qutb Shahi tombs|Qutb_Shahi_Tomb_5.jpg
+Salar Jung Museum|Salar_Jung_Museum,_Hyderabad,_India.jpg
+Hussain Sagar|Aerial_view_of_Hussain_Sagar_from_Bansalipet.jpg
+Marina Beach|Chennai_-_bird's-eye_view.jpg
+Kapaleeshwarar Temple, Mylapore|CHK11-Kapaleeshwarar-temple-East-gopuram-1.jpg
+Fort St. George, India|Fort_St._George,_Chennai_2.jpg
+San Thome Church|San_Thome_Basilica,_Mylapore_in_Chennai_06.jpg
+Government Museum, Chennai|Madras_museum_theatre_in_October_2007.jpg
+Guindy National Park|Guindy_national_park.jpg
+Victoria Memorial, Kolkata|Victoria_Memorial_situated_in_Kolkata.jpg
+Howrah Bridge|Howrah_bridge_at_night.jpg
+Dakshineswar Kali Temple|Dakhineshwar_Temple_beside_the_Hoogly,_West_Bengal.JPG
+Indian Museum, Kolkata|Indian_Museum,_Courtyard,_Kolkata,_India.jpg
+Belur Math|Belur_Math,_Howrah.jpg
+Kalighat Kali Temple|Kalighat_Kali_Temple_after_renovation.jpg
+National Monument (Indonesia)|Monumen_Nasional,_Jakarta,_Indonesia.jpg
+Istiqlal Mosque, Jakarta|Jakarta_-_Istiqlal_Mosque,_interior.jpg
+Kota Tua Jakarta|Batavia_City_Hall_(Jakarta_History_Museum)_Fatahillah_Square_(2025)_-_img_01.jpg
+Taman Mini Indonesia Indah|Istana_Anak-anak_Indonesia_TMII_(2025)_-_img_01.jpg
+Jakarta Cathedral|Katedral_Jakarta.jpg
+National Museum of Indonesia|Front_facade_-_National_Museum_Indonesia,_Jakarta_(2025)_-_img_07.jpg
+Heroes Monument (Surabaya)|Tugu_Pahlawan_Surabaya_Jawa_Timur.jpg
+Suramadu Bridge|Suramadu_Bridge_5.JPG
+House of Sampoerna|House_of_Sampoerna_Mei_2015.jpg
+Al-Akbar Mosque|Masjid_Nasional_Al-Akbar_Surabaya-3.jpg
+Mount Bromo|Bromo-Semeru-Batok-Widodaren.jpg
+Gedung Sate|Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg
+Tangkuban Perahu|Tangkuban_Prahu.jpg
+Kawah Putih|Kawah_Putih_Lake_from_the_viewing_platform,_Bandung_Regency,_2014-08-21.jpg
+Gedung Merdeka|Bandung_-_Gedung_Merdeka_(2025)_-_img_03.jpg
+Braga Street|Jl_Braga_Street_Sign_in_Bandung.jpg
+Tanah Lot|TanahLot_2014.JPG
+Uluwatu Temple|Pura_Luhur_Uluwatu_2017-08-17_(34).jpg
+Tegallalang|Tegallalang_Rice_Terraces_Bali.jpg
+Besakih Temple|Besakih_Bali_Indonesia_Pura-Besakih-02.jpg
+Ubud Monkey Forest|Monkey_Forest.jpg
+Mount Batur|View_Of_Mt.Batur_on_April_8th_2026.jpg
+Colosseum|Colosseo_2020.jpg
+Roman Forum|Foro_Romano_Musei_Capitolini_Roma.jpg
+Trevi Fountain|Trevi_Fountain_-_Roma_cropped.jpg
+Pantheon, Rome|Pantheon_(Rome)_-_Right_side_and_front.jpg
+St. Peter's Basilica|Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg
+Castel Sant'Angelo|Roma_-_Castel_Sant'Angelo_-_202209222015.jpg
+Milan Cathedral|Milan_Cathedral_from_Piazza_del_Duomo.jpg
+Galleria Vittorio Emanuele II|Galleria_Milano_(179532365).jpeg
+Santa Maria delle Grazie, Milan|Santa_Maria_delle_Grazie_Milan_2013.jpg
+Sforza Castle|20110725_Castello_Sforzesco_Milan_5557.jpg
+La Scala|Exterior_Teatro_Alla_Scala_high_quality_01.jpg
+Navigli|Naviglio_Grande,_Milano.jpg
+Pompeii|Aerial_image_of_Pompeii_and_Mount_Vesuvius_(view_from_the_southeast).jpg
+National Archaeological Museum, Naples|Natmuseumnaples.jpg
+Mount Vesuvius|Il_cratere_del_Vulcano_-_panoramio.jpg
+Castel dell'Ovo|Castel_dell'_Ovo.jpg
+Spaccanapoli (street)|Naples_spaccanapoli.JPG
+Royal Palace of Naples|Napoli_2019_-Royal_Palace_-_San_Francesco_di_Paola-_by-RaBoe_074.jpg
+St Mark's Basilica|Venezia_Basilica_di_San_Marco_Fassade_2.jpg
+Doge's Palace|(Venice)_Doge's_Palace_and_campanile_of_St._Mark's_Basilica_facing_the_sea.jpg
+Rialto Bridge|Rialto_2025_4.jpg
+Grand Canal (Venice)|View_of_the_Grand_Canal_from_Rialto_to_Ca'Foscari.jpg
+Murano|Murano_sunset.JPG
+Gallerie dell'Accademia|Accademia_(Venice).jpg
+Sensō-ji|Sensoji_2023.jpg
+Shibuya Crossing|Shibuya_Crossing,_Aerial.jpg
+Meiji Shrine|Meiji_Jingu_2023-3.jpg
+Tokyo Skytree|Tokyo_Skytree_2014_Ⅲ.jpg
+Tokyo Tower|Tokyo_Tower_2023.jpg
+Shinjuku Gyo-en|Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG
+Osaka Castle|Osaka_Castle_03bs3200.jpg
+Dōtonbori|Osaka_Dotonbori_Ebisu_Bridge.jpg
+Universal Studios Japan|Universal_Studios_in_Japan.jpg
+Osaka Aquarium Kaiyukan|Kaiyūkan.jpg
+Shitennō-ji|Shitennoji_&_Abeno_Harukas.jpg
+Tsūtenkaku|New_Tsutenkaku,_Osaka.jpg
+Minato Mirai 21|Minato_Mirai_In_Blue.jpg
+Sankei-en|Sangkaien_Garden.jpg
+Yokohama Chinatown|Yokohama_Chinatown_signage_2015.jpg
+Yokohama Red Brick Warehouse|Akarenga_Yokohama_2012.jpg
+Yokohama Landmark Tower|Yokohama_Landmark_Tower_201507.JPG
+Yamashita Park|Parque_Yamashita_2.JPG
+Nagoya Castle|Burg_Nagoya_Mai_2026.jpg
+Atsuta Shrine|Atsuta_Shrine.jpg
+SCMaglev and Railway Park|SCMaglev_and_Railway_Park_in_Aichi_Prefecture.jpg
+Toyota Commemorative Museum of Industry and Technology|Toyota_tecno_museum.jpg
+Ōsu Kannon|Osu_Kannon_main_hall_2025-02_ac_(1).jpg
+Oasis 21|Oasis_21.JPG
+Zócalo|Zócalo,_Ciudad_de_México_(32846556446)_(cropped).jpg
+Templo Mayor|Ruinas_del_Templo_Mayor_-_Centro_Histórico_de_Ciudad_de_México.jpg
+National Museum of Anthropology (Mexico)|Musee_National_Anthropologie-Entree.jpg
+Palacio de Bellas Artes|Bellas_Artes_01.jpg
+Frida Kahlo Museum|Museo_Frida_Kahlo.JPG
+Teotihuacan|ZA77_Teotihuacán_edo_de_mex_Herberto_de_la_rosa.jpg
+Guadalajara Cathedral|Catedral_Guadalajra_IMG_20211017_194154.jpg
+Hospicio Cabañas|Hospicio_Cabañas,_Guadalajara,_Jalisco_-_14.jpg
+Tlaquepaque|Santuario_De_La_Soledad_02.jpg
+Teatro Degollado|Guadalajara,_Jalisco,_México_23.0.jpg
+Tequila, Jalisco|Streets_of_Tequila_664424236_(cropped).jpg
+Lake Chapala|Beach-blue-sky-chapala-545892.jpg
+Fundidora Park|Parque_Fundidora,_Monterrey1.jpg
+Macroplaza|Macroplaza_de_Monterrey_y_alrededores_-_6.jpg
+Cerro de la Silla|Cerro_de_La_Silla_on_a_warm_day_(Unsplash).jpg
+Museo de Arte Contemporáneo de Monterrey|Fachada_MARCO.jpg
+Grutas de García|Grutas_de_García.jpg
+Paseo Santa Lucía|Monterrey_HDR.jpg
+Cancún|Playa_Delfines,_Cancún_-_Panorama.jpg
+El Rey (archaeological site)|Mexico-7094_-_El-Rey_(4759474629).jpg
+Isla Mujeres|Birds_eye_view_of_Isla_Mujeres_(4257542920).jpg
+Cancún Underwater Museum|DSCN0626_(14108251890).jpg
+Chichen Itza|Chichen_Itza_3.jpg
+Tulum|Tulum_2.jpg
+Rijksmuseum|South_facade_of_the_Rijksmuseum_Amsterdam_(DSCF0528).jpg
+Anne Frank House|Amsterdam_(NL),_Anne-Frank-Huis_--_2015_--_7185.jpg
+Van Gogh Museum|Van_Gogh_Museum_Amsterdam.jpg
+Canals of Amsterdam|KeizersgrachtReguliersgrachtAmsterdam.jpg
+Vondelpark|Amsterdam,_Vondelpark,_at_the_pond-2.jpg
+Royal Palace of Amsterdam|Paleis_op_de_Dam_2026.jpg
+Erasmusbrug|Erasmusbrug,_September_2019.jpg
+Cube house|GraphyArchy_-_Wikipedia_00096.jpg
+Markthal (Rotterdam)|1503_Markthal,_Rotterdam_036.jpg
+Euromast|Rotterdam_euromast.jpg
+Depot Boijmans Van Beuningen|Exterior_of_the_Depot_Boijmans_Van_Beuningen,_Rotterdam.jpg
+Kinderdijk|KinderdijkMolens02.jpg
+Mauritshuis|Den_Haag,_het_Mauritshuis_RM17650_foto5_2015-08-05_19.06.jpg
+Binnenhof|Den_Haag_Binnenhof_02.jpg
+Peace Palace|Friedenspalast_Den_Haag_(100MP).jpg
+Scheveningen|Den_Haag_Scheveningen_Pier_32.jpg
+Madurodam|Madurodam_main_entrance.jpg
+Kunstmuseum Den Haag|Gemeente_museum.jpg
+At-Turaif District|At-Turaif_District_in_ad-Dir'iyah_(12).jpg
+Masmak Fort|Masmak_Fort_(12753717253).jpg
+Kingdom Centre|Kingdom_Centre_Riyadh_2024.jpeg
+National Museum of Saudi Arabia|National_Museum_Riyadh_(6781666263).jpg
+Al Faisaliah Centre|Al_Faisaliah_Tower,_Riyadh,_Saudi_Arabia.jpg
+Al-Balad, Jeddah|Old_Jeddah_(Al_Balad)_architecture_3_Feb_2022.jpg
+King Fahd's Fountain|King_Fahd’s_Fountain.jpg
+Jeddah Corniche|Jeddah_Corniche_36.jpg
+Nasseef House|Bayt_Nasif,_1872,_old_Jeddah,_Saudi_Arabia_(5)_(50703484406).jpg
+Masjid al-Haram|Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_(cropped).jpg
+Kaaba|The_Ka'ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg
+The Clock Towers|Abraj_Al_Bait_Tower_2017.jpg
+Jabal al-Nour|Jabbal_An-Nour_(2024).jpg
+Mount Arafat|Pilgrims_cover_Arafat's_roads,_plains_and_mountain_-_Flickr_-_Al_Jazeera_English.jpg
+Mina, Saudi Arabia|Mina_Overview.JPG
+Marina Bay Sands|Marina_Bay_Sands_(I).jpg
+Gardens by the Bay|Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg
+Merlion Park|Singapore_Merlion_BCT.jpg
+Singapore Botanic Gardens|Symphony_Lake,_Singapore_Botanic_Gardens_-_20041025.jpg
+Buddha Tooth Relic Temple and Museum|BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg
+Sentosa|1_sentosa_aerial_2016.jpg
+Apartheid Museum|South_Africa-Johannesburg-Apartheid_Museum001.jpg
+Constitution Hill, Johannesburg|Constitution_Square_at_Constitution_Hill.jpg
+Soweto|Soweto-002.jpg
+Hector Pieterson Museum|Hector_Pieterson_Memorial.jpg
+Cradle of Humankind|Maropeng_visitor_centre,_Cradle_of_Humankind,_South_Africa.jpg
+Gold Reef City|20080216_97_Johannesburg_Gold_Reef_City.jpg
+Table Mountain|Table_Mountain_DanieVDM.jpg
+Robben Island|Robben_Island_-_Cape_Town,_South_Africa_(3883849594).jpg
+Victoria & Alfred Waterfront|Signal_Hill_and_Ferris_wheel_from_Victoria_Wharf_balcony,_Cape_Town.jpg
+Boulders Beach|Boulders_Beach_Suedafrika.jpg
+Kirstenbosch National Botanical Garden|Kirstenbosch_National_Botanical_Garden_2024_7th_batch_09.jpg
+Bo-Kaap|Boe-Kaap.jpg
+Golden Mile, Durban|The_sun_set_of_GOLDEN_MILE.jpg
+uShaka Marine World|ZA-Durban-shaka-m-eing.jpg
+Moses Mabhida Stadium|2011-06-22_11-37-54_South_Africa_-_Durban_-_Moses_Mabhida_Stadium_Ausschnitt.jpg
+Durban Botanic Gardens|Durban_Botanic_Gardens_new_entrance_04_09_2010.JPG
+Umhlanga, KwaZulu-Natal|UmhlangaKZN-pier.jpg
+Valley of a Thousand Hills|Valley_of_a_Thousand_Hills.jpg
+Union Buildings|Uniegebou.jpg
+Voortrekker Monument|Voortrekker_Monument.jpg
+Freedom Park (South Africa)|Isivivani.jpg
+Pretoria National Botanical Garden|Broodboomtuin,_a,_Pretoria_Nasionale_Botaniese_Tuin.jpg
+National Zoological Gardens of South Africa|Pretoria_National_Zoological_Gardens_Okapi.jpg
+Church Square, Pretoria|Church_Square,_Pretoria.jpg
+Gyeongbokgung|광화문_월대.jpg
+Changdeokgung|창덕궁_전경_(2012).jpg
+Bukchon Hanok Village|Bukchon_Hanok_Village_01.jpg
+N Seoul Tower|Namsan_Tower_sunset,_Seoul.jpg
+Dongdaemun Design Plaza|Dongdaemun_Design_Plaza_at_night,_Seoul,_Korea.jpg
+Lotte World Tower|Lotte_World_Tower_near_Cheongdam_Bridge.jpg
+Haeundae Beach|Haeundae_Beach_May_2024.jpg
+Gamcheon Culture Village|Gamcheon_Houses,_2024.jpg
+Haedong Yonggungsa|해동용궁사_사찰_전경.jpg
+Jagalchi Market|Jagalchi_Market_20200523_019.jpg
+Gwangan Bridge|Gwangan_Bridge1.jpg
+Beomeosa|298-1_최수진_범어사의_가을.jpg
+Incheon Chinatown|Chinatown,_incheon_20230430_002.jpg
+Songdo International Business District|South_Korea,_Incheon,_Songdo,_the_Sharp_Central_Park_Towers.jpg
+Wolmido|Walmido_promenade.jpg
+Ganghwa Island|Ganghwa1.jpg
+Yeongjongdo|Eulwangri_Beach,_near_Incheon_Airport.jpg
+Museo del Prado|Museo_del_Prado_2016_(25185969599).jpg
+Royal Palace of Madrid|Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg
+El Retiro Park|Monumento_a_Alfonso_XII_de_España_en_los_Jardines_del_Retiro_-_04.jpg
+Plaza Mayor, Madrid|Madrid_Plaza_Mayor_(48733706273).jpg
+Santiago Bernabéu Stadium|Estadio_Santiago_Bernabéu_-_Real_Madrid-Real_Sociedad.jpg
+Museo Nacional Centro de Arte Reina Sofía|Museo_Reina_Sofía,_Jardín_Edificio_Sabatini._Madrid_(3033073199).jpg
+Sagrada Família|Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg
+Park Güell|Parc_guell_-_panoramio.jpg
+Casa Batlló|Casa_Batllo_Overview_Barcelona_Spain_cut.jpg
+La Rambla, Barcelona|15-10-27-Vista_des_de_l'estàtua_de_Colom_a_Barcelona-WMA_2791.jpg
+Gothic Quarter, Barcelona|Barcelona_-_Carrer_del_Bisbe.jpg
+Camp Nou|Camp_Nou_aerial.jpg
+City of Arts and Sciences|Hemisferic_y_Palacio_de_las_Artes_Reina_Sofia,_Valencia.jpg
+Llotja de la Seda|Llonja.jpg
+Valencia Cathedral|Valencia_cathedral_2022_-_north_façade_dawn.jpg
+Mercado Central, Valencia|Mercat_façana5.jpg
+Turia Garden|Jardí_del_Túria_de_València,_riuet.JPG
+L'Oceanogràfic|2002_wurde_das_Ozeaneum_in_Valencia_eröffnet._14.jpg
+Burj Khalifa|Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg
+Burj Al Arab|Burj_Al_Arab_on_the_Beach_(3250823544).jpg
+Palm Jumeirah|Artificial_Archipelagos,_Dubai,_United_Arab_Emirates_ISS022-E-024940_lrg_(cropped).jpg
+Museum of the Future|Museum_of_the_Future_inside-Dubai_UAE-Andres_Larin.jpg
+Dubai Creek|The_view_of_Dubai_Creek.jpg
+Sheikh Zayed Grand Mosque|Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(15856602738).jpg
+Louvre Abu Dhabi|Louvre_Abu_Dhabi_entrance.jpg
+Qasr Al Hosn|Qasr_al_Hosn_in_2019.jpg
+Qasr Al Watan|Qasr_Al_Watan_in_March_2022_10.jpg
+Yas Island|Yas_Marina_Circuit_+_Ferrari_World_-Abu_Dhabi.jpg
+Jubail Island|Jubail_Mangrove_Park_Abu_Dhabi.jpg
+Sharjah Museum of Islamic Civilization|Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_(22025908913).jpg
+Al Noor Mosque (Sharjah)|AL_NOOR_MOSQUE_AND_ISLAND.jpg
+Blue Souk|The_Souk_al-Markazi_(Central_Market).jpg
+Al Hisn Sharjah|Sharjah_Fort_(Al_Hisn).JPG
+Mleiha Archaeological Centre|The_Mleiha_Archaeological_Centre,_built_around_a_4,500_year_old_Umm_Al_Nar_Tomb.jpg
+Al Qasba|Al_Qasba.jpg
+Ajman Museum|Ajman_Museum,_2007_(03).jpg
+Ajman|Keeping_the_beach_clean_at_Ajman_Corniche.jpg
+Al Zorah|Al_Zorah,_Ajman.jpg
+Masfout|Masfut_and_Hatta_-_Panoramic_view_from_Al_Bomah_Tower.jpg
+Tower of London|Tower_of_London_from_the_Shard_(8515883950).jpg
+British Museum|British_Museum_from_NE_2.JPG
+Tower Bridge|Tower_Bridge_at_Dawn.jpg
+Big Ben|Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg
+Buckingham Palace|Buckingham_Palace_London_Morning_2020_01_(cropped).jpg
+St Paul's Cathedral|St_Pauls_aerial_(cropped).jpg
+Old Trafford|2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg
+John Rylands Library|2025-06-07_John_Rylands_Library_01.jpg
+Manchester Cathedral|Manchester_Cathedral_-_Aerial_-_2024-06-16_02.jpg
+Science and Industry Museum|Science_and_Industry_Museum.jpg
+Castlefield|Bridgewater_Canal,_Castlefield_Basin_(geograph_6966336).jpg
+Manchester Town Hall|Manchester_Town_Hall_from_Lloyd_St.jpg
+Library of Birmingham|Library_of_Birmingham_(32958941706).jpg
+Birmingham Museum and Art Gallery|Birmingham_Museum_and_Art_Gallery.jpg
+Bull Ring, Birmingham|Aerial_Bull_Ring_Birmingham.jpg
+Cadbury World|Cadbury_World_-_Bournville_-_geograph.org.uk_-_8216570.jpg
+Gas Street Basin|Gas_Street_Basin_towards_Brindleyplace.jpg
+Birmingham Botanical Gardens|Birmingham_Botanical_Gardens_-_glasshouse_-_geograph.org.uk_-_7188053.jpg
+Edinburgh Castle|Edinburgh_Castle_-_aerial_-_2025-04-19_01_(cropped).jpg
+Royal Mile|High_Street,_Edinburgh.JPG
+Arthur's Seat|Arthur's_Seat,_Edinburgh.JPG
+Holyrood Palace|Holyrood_Palace_-_aerial_-_2025-04-19_01_(cropped).jpg
+National Museum of Scotland|Museum_of_Scotland.jpg
+Calton Hill|Edinburgh_Calton_Hill.jpg
+Kelvingrove Art Gallery and Museum|Kelvingrove_Art_Gallery_and_Museum_-_aerial_-_2025-04-17.jpg
+Glasgow Cathedral|Glasgow-cathedral-may-2007.jpg
+University of Glasgow|University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008-2.jpg
+George Square|00_104_0403_Glasgow_-_Rathaus.jpg
+Riverside Museum|Riverside_Museum_Glasgow_EC2018.jpg
+Glasgow Botanic Gardens|Kibble_Palace_-_Glasgow_Botanic_Gardens.jpg
+Royal Albert Dock, Liverpool|Royal_Albert_Dock_2023.jpg
+Royal Liver Building|Royal_Liver_Building.jpg
+Liverpool Cathedral|LIVERPOOL_ANGLICAN_CATHEDRAL_SEP2012_(7916053494).jpg
+Anfield|Liverpool_anfield_road_stadium.jpg
+The Cavern Club|The_Cavern_of_the_Cavern_Club_(clip),_2009.jpg
+Museum of Liverpool|Museum_of_Liverpool_from_a_ferry_02.jpg
+Statue of Liberty|Front_view_of_Statue_of_Liberty_(cropped).jpg
+Central Park|Bow_Bridge_over_the_Lake,_Central_Park,_Manhattan,_New_York.jpg
+Empire State Building|Empire_State_Building_(aerial_view).jpg
+Times Square|New_york_times_square-terabass.jpg
+Brooklyn Bridge|Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg
+Metropolitan Museum of Art|Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg
+Griffith Observatory|Griffith_observatory_2006.jpg
+Hollywood Sign|Hollywood_sign_(8485145044).jpg
+Santa Monica Pier|Santa_monica_pier_entrance_evening.jpg
+Getty Center|The_Getty_succulent_garden_with_downtown_Los_Angeles_in_the_background.jpg
+Hollywood Walk of Fame|Walk_of_Fame,_Hollywood_(20986072759).jpg
+Venice, Los Angeles|Ocean_Front_Walk,_Venice_LA.jpg
+Millennium Park|Millennium_Square,_Chicago,_Illinois_(9181701264).jpg
+Willis Tower|Sears_Tower,_Wacker_Drive_and_Jackson_Boulevard,_Chicago,_IL_-_54189600901.jpg
+Art Institute of Chicago|Art_Institute_of_Chicago_Building,_Chicago,_Illinois_(11004251406).jpg
+Navy Pier|Navy_Pier_1190x1585_(cropped).jpg
+Field Museum|Field_fg01.jpg
+Lincoln Park Zoo|Lincoln_Park_Zoo,_Chicago.jpg
+Space Center Houston|Space_Center_Houston_2025.08.jpg
+Museum of Fine Arts, Houston|MFA_houston.jpg
+Buffalo Bayou|Houston_May_2022_13_(Buffalo_Bayou_Park_and_skyline).jpg
+Houston Museum of Natural Science|HMNS.jpg
+Menil Collection|MenilCollection.JPG
+San Jacinto Monument|San_Jacinto_Monument.jpg
+South Beach|Ocean_drive_day_2009j.JPG
+Wynwood Art District|Wynwood_street_art.jpg
+Vizcaya Museum and Gardens|Villa_Vizcaya_20110228.jpg
+Little Havana|Little_Havana_Dominos_Park.JPG
+Pérez Art Museum Miami|PAMM_MRD_27.jpg
+Everglades National Park|Sunset_over_the_River_of_Grass,_NPSphoto,_G.Gardner_(9255157507).jpg
+Golden Gate Bridge|Golden_Gate_Bridge_as_seen_from_Battery_East.jpg
+Alcatraz Island|Alcatraz_2021.jpg
+Fisherman's Wharf, San Francisco|Fishermans_Wharf_Sign,_SF,_CA,_jjron_25.03.2012.jpg
+Golden Gate Park|California-06241_-_In_front_of_museum_(20449897948).jpg
+Lombard Street (San Francisco)|Lombard_Street_2020.jpg
+Palace of Fine Arts|Palace_of_Fine_Arts_(16794p).jpg
+Al Fahidi Historical Neighbourhood|Al_Fahidi_Historical_Neighborhood_(1).jpg
+Sharjah waterfront|Canal_near_Noor_Mosque.jpg

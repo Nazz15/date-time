@@ -1,0 +1,73 @@
+@madrid
+region: Community of Madrid
+area: 604 km²
+intro: Spain's high-altitude capital has three great art museums, a royal palace and dinner that starts at nine. Skies are blue for most of the year.
+months: CFFBBBHHBBFC
+best: April to June and September to October
+why: Days are sunny and warm, and terraces stay busy until late without summer's intense heat.
+hot: July
+cold: January
+wet: October to December and April, although totals are low
+air: Adolfo Suárez Madrid-Barajas (MAD)
+move: The metro is large and simple, with a line to the airport. The centre between the palace and Retiro is an easy walk.
+stay: Sol, Malasaña, Chueca, La Latina and Salamanca
+eat: Cocido madrileño, bocadillo de calamares, tortilla, churros with chocolate and tapas
+p Museo del Prado | Paseo del Prado | Museum | Museo del Prado | Velázquez, Goya and Bosch at their greatest, in one of the world's finest painting collections. Free entry in the last hours of the day brings long queues.
+p Royal Palace of Madrid | Palacio | Palace | | Western Europe's largest royal palace has over 3,000 rooms. The royal family uses it only for ceremonies. The Royal Collections Gallery next door opened in 2023.
+p Retiro Park | Retiro | UNESCO area | El Retiro Park | Former royal gardens with a boating lake and glass pavilion. Together with the Paseo del Prado, the park joined the UNESCO list in 2021.
+p Plaza Mayor | Centro | Historic square | Plaza Mayor, Madrid | Arcades and red façades enclose a square finished in 1619. Slip down the steps to La Latina for better tapas at friendlier prices.
+p Santiago Bernabéu Stadium | Chamartín | Football stadium | Santiago Bernabéu Stadium | Real Madrid's home has a new steel skin and a retractable pitch and roof. Tours visit the trophy room and give a full view of the bowl.
+p Museo Reina Sofía | Atocha | Museum | Museo Nacional Centro de Arte Reina Sofía | Picasso's Guernica is the reason most people come. Stay for Dalí, Miró and the glass lifts that run up the outside of the building.
+q Why do people eat so late in Madrid? | Spain keeps Central European Time even though Madrid lies as far west as Britain, so the sun rises and sets later by the clock. In June sunset is close to 10 PM. Lunch is usually around 2 to 3 PM, and dinner rarely starts before 9 PM.
+q How many days do you need in Madrid? | Two to three days works for the city. Spend one on the Prado and Retiro, one on the Royal Palace, Plaza Mayor and La Latina, and one for the Reina Sofía and shopping. Add a day for Toledo or Segovia, each about 30 minutes away by fast train.
+q Is Madrid very hot in summer? | Yes. July and August afternoons regularly pass 35°C, and heatwaves go above 40°C. The dry air and altitude of roughly 650 metres make evenings easier. Do as locals do: sightsee in the morning, rest after lunch and head out again after sunset.
+
+@barcelona
+region: Catalonia
+area: 101 km²
+lang: Catalan and Spanish
+intro: Gaudí's architecture, a Gothic old town and city beaches make Barcelona Spain's most visited city. The Sagrada Família is nearly complete after 140 years.
+months: CFFBBBHHBBFC
+best: May to June and September to early October
+why: The sea is pleasant and the heat manageable. September also brings the La Mercè festival.
+hot: August
+cold: January
+wet: September to November
+air: Josep Tarradellas Barcelona-El Prat (BCN)
+move: The metro covers nearly everything, with line 9 to the airport. The old town and Eixample are flat and good for walking.
+stay: Eixample, Gothic Quarter, El Born, Gràcia and Poblenou
+eat: Pa amb tomàquet, fideuà, bombas, calçots in season and vermouth
+p Sagrada Família | Eixample | UNESCO site | Sagrada Família | Gaudí's basilica was begun in 1882, and its central tower now makes it the world's tallest church. Morning and late afternoon sun set the stained glass alight.
+p Park Güell | Gràcia | UNESCO site | | Gaudí's mosaic benches, gingerbread gatehouses and city views. The central zone needs a timed ticket, while the surrounding woodland is quieter.
+p Casa Batlló | Eixample | UNESCO site | Casa Batlló | A house with bone-like balconies and a dragon-scale roof, remodelled by Gaudí in 1904 to 1906. It glows beautifully in the early evening.
+p La Rambla | Ciutat Vella | Street | La Rambla, Barcelona | The famous tree-lined walk from Plaça de Catalunya to the sea is being renovated in stages. La Boqueria market is halfway along. Watch for pickpockets.
+p Gothic Quarter | Ciutat Vella | Historic quarter | Gothic Quarter, Barcelona | Medieval lanes hide Roman walls, small squares and the cathedral, with its cloister of thirteen geese. Get lost here early, before the tour groups.
+p Camp Nou | Les Corts | Football stadium | | FC Barcelona's giant stadium reopened in stages from late 2025 while rebuilding continues. Check which tours and stands are available before you go.
+q Is the Sagrada Família finished? | Not entirely. The central Tower of Jesus Christ reached its full height of 172.5 metres in 2026, the centenary of Gaudí's death, which makes it the tallest church in the world. Decoration and the main Glory façade will take several more years.
+q When should I book Barcelona's Gaudí sites? | Book online as soon as you know your dates. The Sagrada Família and Park Güell use timed entry and often sell out days ahead, or longer in summer. Casa Batlló and La Pedrera usually have more space, but early morning slots are still the calmest.
+q What language is spoken in Barcelona? | Both Catalan and Spanish are official. You will see Catalan first on street signs, menus and the metro, and most residents speak both languages. English is common in tourist areas. Learning bon dia for good morning and gràcies for thank you is appreciated.
+
+@valencia
+region: Valencian Community
+area: 135 km²
+lang: Spanish and Valencian
+intro: The home of paella pairs a medieval centre with futuristic white architecture. A former riverbed is now a nine-kilometre park through the city.
+months: FFBBBBHHBBFF
+best: March to June and September to October
+why: Sunshine is reliable and temperatures are gentle. Mid-March brings the explosive Fallas festival.
+hot: August
+cold: January
+wet: September to November, when intense storms sometimes hit the region
+air: Valencia Airport (VLC)
+move: Metro lines run to the airport, and trams go to the beach. Flat streets and the Turia park make cycling ideal.
+stay: Ciutat Vella, Ruzafa, El Carmen, Cabanyal and Eixample
+eat: Paella valenciana, horchata with fartons, fideuà, all i pebre and Agua de Valencia
+p City of Arts and Sciences | Quatre Carreres | Modern architecture | City of Arts and Sciences | Santiago Calatrava's white shells hold an opera house, science museum and Europe's largest aquarium. The shallow pools double everything at dusk.
+p Lonja de la Seda | El Mercat | UNESCO site | Llotja de la Seda | The silk exchange from the late 1400s shows how rich Valencia once was. Twisted stone columns rise like palm trees in the trading hall.
+p Valencia Cathedral | Ciutat Vella | Cathedral | Valencia Cathedral | Romanesque, Gothic and Baroque doors all lead into one building, which displays a cup venerated as the Holy Grail. Climb the Miguelete tower next to it.
+p Central Market | El Mercat | Food market | Mercado Central, Valencia | A 1928 iron, glass and tile hall with hundreds of stalls. Go before lunch for oranges, saffron and seafood, and note it closes on Sundays.
+p Turia Gardens | City-wide | Park | Turia Garden | After a deadly flood in 1957 the river was diverted, and its bed became a green ribbon under old bridges. Rent a bike to see it all.
+p Oceanogràfic | City of Arts and Sciences | Aquarium | L'Oceanogràfic | Europe's largest aquarium has belugas, sharks and penguins in linked underwater worlds. Arrive at opening time to stay ahead of the school groups.
+q What are Las Fallas in Valencia? | Las Fallas is a festival held from 15 to 19 March, listed by UNESCO as intangible heritage. Giant satirical sculptures fill the streets and are burned on the final night, 19 March. Daily daytime firecracker shows, called mascletàs, start on 1 March. Hotels fill up early.
+q What goes in a real paella valenciana? | The traditional recipe uses rice, chicken, rabbit, flat green beans, large white garrofó beans, tomato, saffron and olive oil. Seafood paella is a separate dish. Locals eat it at lunchtime, not dinner, and the villages by the Albufera lagoon are known for it.
+q How far is Valencia from Madrid and Barcelona? | High-speed trains link Madrid and Valencia in under two hours. Barcelona is roughly three hours by direct train along the coast. That makes Valencia an easy stop between the two, and one or two nights is enough for the main sights and a beach afternoon.

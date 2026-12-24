@@ -1,0 +1,148 @@
+@beijing
+region: Beijing Municipality
+area: 16,411 km²
+intro: China's capital is built around the Forbidden City, with palaces, hutong lanes and Great Wall day trips. Spring and autumn are short but lovely.
+months: CCFBBFRRBBFC
+best: April to May and September to October
+why: Temperatures are mild and autumn skies are often the clearest of the year. Avoid the 1–7 October holiday crowds if you can.
+hot: July
+cold: January
+wet: July and August
+air: Beijing Capital (PEK) and Beijing Daxing (PKX)
+move: The subway is huge, cheap to use and signed in English. Set up a mobile payment app before you arrive, as cash is rarely used.
+stay: Dongcheng, Qianmen, Sanlitun, Wangfujing and Gulou
+eat: Peking duck, zhajiang noodles, lamb hotpot, jianbing and sugar-coated hawthorn
+p Forbidden City | Dongcheng | UNESCO site | | Home to 24 emperors over nearly five centuries, with hundreds of halls behind a wide moat. Tickets are tied to a named date and sell out, so book as early as you can.
+p Great Wall at Mutianyu | Huairou | UNESCO site | Mutianyu | A restored, forested stretch of the Great Wall around 70 km from the centre. Cable cars help with the climb, and it is usually less crowded than Badaling.
+p Temple of Heaven | Dongcheng | UNESCO site | | Ming and Qing emperors prayed here for good harvests. The triple-roofed Hall of Prayer was built without nails, and locals dance and play cards in the park each morning.
+p Summer Palace | Haidian | UNESCO site | | An imperial garden wrapped around Kunming Lake, with a painted corridor more than 700 metres long. Allow half a day and take a boat across in warmer months.
+p Tiananmen Square | Dongcheng | Public square | | One of the world's largest public squares, bordered by the National Museum and the Great Hall of the People. Advance registration and ID checks are required to enter.
+p Lama Temple | Dongcheng | Buddhist temple | Yonghe Temple | A working Tibetan Buddhist monastery in a former prince's palace. Its 18-metre Maitreya statue is said to be carved from a single sandalwood trunk.
+q Which part of the Great Wall is best from Beijing? | Mutianyu suits most visitors, because it is well restored, scenic and has cable cars. Badaling is easiest by high-speed train but gets the biggest crowds. Jinshanling is wilder and better for hiking, though it needs a full day from the city.
+q Does all of China use Beijing time? | Yes. The whole country officially uses China Standard Time, UTC+8, also called Beijing Time. In the far west, such as Xinjiang, the sun can rise well after 9 AM in winter, so many people there informally follow a local clock two hours behind.
+q Do I need to book the Forbidden City in advance? | Yes. Tickets are released online for named visitors, daily numbers are capped and popular dates go quickly, especially in summer and national holidays. Bring the passport you booked with. The palace normally closes on Mondays, so check the official site first.
+
+@shanghai
+region: Shanghai Municipality
+area: 6,341 km²
+intro: Colonial façades on the Bund face Pudong's supertall towers across the Huangpu. Shanghai is China's most international mainland city.
+months: CFBBBRHHFBBF
+best: March to May and October to November
+why: Days are mild and it is dry enough to walk the Bund and former French Concession.
+hot: July and August
+cold: January
+wet: June and early July, the plum rain season, with typhoon risk into September
+air: Pudong International (PVG) and Hongqiao (SHA)
+move: Shanghai Metro is among the largest in the world and reaches both airports. A maglev train also runs from Pudong airport at up to 300 km/h.
+stay: The Bund, Jing'an, Xintiandi, the former French Concession and Lujiazui
+eat: Xiaolongbao, shengjian bao, hongshao pork, scallion noodles and autumn hairy crab
+p The Bund | Huangpu | Waterfront | | A mile of 1920s banks and trading houses facing the Pudong skyline. Lights usually come on after dusk, while early morning belongs to tai chi groups and photographers.
+p Yu Garden | Old City | Classical garden | | A Ming-era garden of rockeries, ponds and dragon-topped walls. The surrounding bazaar is busy and touristy, but it glows with lanterns around Lunar New Year.
+p Oriental Pearl Tower | Lujiazui | TV tower | | The 468-metre tower with pink spheres is Shanghai's most recognisable shape. It has viewing decks, a glass floor and a museum of city history at the base.
+p Shanghai Tower | Lujiazui | Skyscraper | | China's tallest building twists 632 metres into the air. The observation deck sits above the neighbouring towers, though low cloud can hide the view, so check the sky first.
+p Shanghai Museum | People's Square and Pudong | Museum | | Outstanding bronzes, ceramics and calligraphy, now shared between the original building and a much larger eastern branch in Pudong. Check which site holds what you want to see.
+p Jade Buddha Temple | Putuo | Buddhist temple | | A working temple founded in 1882 to house jade statues brought from Burma. Incense, chanting and a vegetarian noodle hall make it more than a photo stop.
+q What time do the Bund lights turn on? | The lights on both sides of the Huangpu normally come on in the early evening and go off around 10 PM, with the start time moving with the seasons. Check today's sunset on this page and arrive about half an hour later for the best view.
+q Is Shanghai rainy in June? | Yes. The plum rain season, or meiyu, usually settles over the city from mid-June to early July, with grey skies, high humidity and frequent rain. Once it passes, strong summer heat follows. October and November are much drier for sightseeing.
+q What is a good day trip from Shanghai? | Suzhou, about 30 minutes away by high-speed train, has UNESCO-listed classical gardens and canals. Hangzhou and its West Lake take around an hour. For a water town without a train ride, Zhujiajiao can be reached on the metro.
+
+@shenzhen
+region: Guangdong
+area: 1,997 km²
+intro: A fishing county in 1980 and a tech giant today, Shenzhen borders Hong Kong. Beyond the towers are beaches, hills and design districts.
+months: BBBFRRRRRBBB
+best: October to March
+why: Humidity is lower and the hiking trails are comfortable.
+hot: July
+cold: January
+wet: May to September, including typhoon season
+air: Shenzhen Bao'an International (SZX)
+move: A large metro network reaches the airport and the Hong Kong border crossings. High-speed trains reach Hong Kong West Kowloon in under 20 minutes from Futian.
+stay: Futian, Nanshan, Shekou, Luohu and OCT
+eat: Cantonese dim sum, Chaoshan beef hotpot, coconut chicken and seafood in Yantian
+p Window of the World | Nanshan | Theme park | | A theme park of miniature landmarks, including a 108-metre Eiffel Tower. It is kitschy fun, best in the evening when the lights and shows start.
+p Splendid China | Nanshan | Theme park | Splendid China Folk Village | Scale models of China's great sights sit beside village houses and dance shows from many ethnic groups. It gives a quick tour of the whole country.
+p Ping An Finance Centre | Futian | Skyscraper | | At 599 metres this is one of the tallest buildings in the world. On a clear day the observation deck looks right across the border into Hong Kong.
+p Lianhuashan Park | Futian | Park | Lianhuashan Park | A hill park topped by a statue of Deng Xiaoping, who launched the city's economic zone. The short climb rewards you with a view over the civic centre.
+p Wutong Mountain | Luohu and Yantian | Mountain | Wutong Mountain | Shenzhen's highest peak, at about 944 metres. Several trails lead up through forest, with sea views from the top when the haze clears. Start early in warm months.
+p Dapeng Fortress | Dapeng | Historic town | Dapeng Fortress | A walled garrison founded in 1394 to defend the coast from pirates. Its lanes and old gates feel far from the skyscrapers, and beaches lie nearby.
+q How do I get from Shenzhen to Hong Kong? | High-speed trains link Futian and Shenzhen North with Hong Kong West Kowloon in roughly 15 to 25 minutes. The metro also reaches the Luohu and Futian crossings, where you walk over to Hong Kong's MTR. Both cities use UTC+8, but you must clear immigration.
+q Is Shenzhen worth visiting for tourists? | Yes, if you like modern cities, design and electronics. Huaqiangbei is one of the world's biggest electronics markets, OCT Loft is good for art and coffee, and the Dapeng coast has beaches and an old fortress. Two days is enough for most people.
+q When is typhoon season in Shenzhen? | Typhoons are most likely between June and October, with a peak from July to September. When a high-level warning is issued, schools, attractions and some transport close. Check local alerts before crossing the border or heading to the Dapeng beaches.
+
+@guangzhou
+region: Guangdong
+area: 7,434 km²
+intro: The home of Cantonese food and the Canton Fair has traded with the world for two thousand years. It is lush, humid and proud of its dim sum.
+months: BBFRRRRRFBBB
+best: October to February
+why: Autumn and winter are dry and mild. Hotels fill up during the Canton Fair in April and October.
+hot: July and August
+cold: January
+wet: April to September
+air: Guangzhou Baiyun International (CAN)
+move: The metro is extensive and links the airport and high-speed rail stations. Pearl River ferries are a pleasant way to cross the centre.
+stay: Tianhe, Yuexiu, Liwan, Haizhu and Shamian Island
+eat: Dim sum, white-cut chicken, roast goose, wonton noodles and double-skin milk
+p Canton Tower | Haizhu | TV tower | | This twisted 604-metre tower narrows at the waist and lights up nightly. View it from across the river at Huacheng Square, or ride up for the decks.
+p Chen Clan Ancestral Hall | Liwan | Historic hall | Chen Clan Ancestral Hall | Finished in 1894, this family academy is covered in carved wood, brick, ivory and ceramic figures. It now houses the Guangdong Folk Art Museum.
+p Shamian Island | Liwan | Historic district | Shamian Island | Tree-lined lanes and pastel European buildings mark the old foreign concession on the Pearl River. It is quiet, walkable and popular for wedding photos.
+p Sacred Heart Cathedral | Yuexiu | Church | Sacred Heart Cathedral (Guangzhou) | A twin-spired granite cathedral completed in 1888 and modelled on French Gothic churches. It is among the largest of its kind in East Asia.
+p Temple of the Six Banyan Trees | Yuexiu | Buddhist temple | Temple of the Six Banyan Trees | A temple founded in 537, known for its flower-like pagoda. The poet Su Dongpo named it after the banyans he saw here, and the name stuck.
+p Baiyun Mountain | Baiyun | Mountain | Baiyun Mountain | The White Cloud hills rise on the edge of the centre, with cable cars, gardens and city views. Many residents climb them before breakfast.
+q When is the Canton Fair in Guangzhou? | The Canton Fair is held twice a year, in spring from mid-April to early May and in autumn from mid-October to early November. Each session has three phases with different products. Hotel prices rise sharply, so book early or avoid those weeks.
+q Is Guangzhou the same as Canton? | Yes. Canton is the older Western name for Guangzhou, and it survives in terms such as Cantonese and the Canton Fair. The local language is Cantonese, although Mandarin is understood everywhere, and the airport still uses the code CAN.
+q What food is Guangzhou famous for? | Guangzhou is the birthplace of Cantonese cooking, and morning tea with dim sum is the classic experience. Try har gow, siu mai, rice noodle rolls, roast goose and white-cut chicken. Liwan district, around Xiguan, is the best area for old restaurants and desserts.
+
+@chongqing
+region: Chongqing Municipality
+area: 82,400 km²
+intro: A mountain city where trains pass through apartment blocks and the street level is a matter of opinion. Expect hotpot, fog and fierce summers.
+months: CFBBFRHHFBFC
+best: March to April and October
+why: These months avoid both the summer heat and the thickest winter fog.
+hot: August
+cold: January
+wet: May to July, with much of the rain falling at night
+air: Chongqing Jiangbei International (CKG)
+move: The metro and monorail climb where buses struggle. Map apps can mislead because streets stack on several levels, so allow extra time on foot.
+stay: Jiefangbei, Guanyinqiao, Nanping and Ciqikou
+eat: Chongqing hotpot, xiaomian noodles, grilled fish and spicy Geleshan chicken
+p Hongyadong | Yuzhong | Riverside complex | Hongya Cave | Eleven storeys of stilt-style buildings cling to the cliff above the Jialing River. Lit gold after dark, it draws huge crowds, so cross Qiansimen Bridge for the view.
+p Ciqikou | Shapingba | Historic town | Ciqikou | A river port that traded porcelain under the Ming and Qing. Flagstone lanes lead past teahouses, snack stalls and workshops. Weekday mornings are far calmer.
+p Dazu Rock Carvings | Dazu | UNESCO site | | Tens of thousands of Buddhist, Taoist and Confucian figures carved between the 7th and 13th centuries. The Baodingshan group is the most impressive, about 90 minutes from the city.
+p Liziba Station | Yuzhong | Monorail station | Liziba station | Line 2 trains glide straight through the middle of a residential tower here. A viewing platform on the street below was built for the photographers.
+p Wulong Karst | Wulong | UNESCO site | Wulong Karst | Three giant natural limestone bridges and deep sinkholes, part of the South China Karst listing. It needs a long day trip or, better, an overnight stay.
+p Great Hall of the People | Yuzhong | Civic building | Great Hall of the People (Chongqing) | A 1950s assembly hall with a round, triple-tiered roof inspired by Beijing's Temple of Heaven. The square in front fills with dancers most evenings.
+q Why does a train go through a building in Chongqing? | The tower at Liziba and monorail Line 2 were designed together because steep, crowded land left little space. The station occupies the sixth to eighth floors, and rubber tyres and air suspension keep noise low for residents above and below.
+q How hot does Chongqing get in summer? | Chongqing is one of China's so-called furnace cities. July and August afternoons often pass 35°C and can exceed 40°C, with high humidity trapped by the surrounding hills. Plan outdoor sights for early morning, and choose spring or late October if you have flexibility.
+q Where can I take a Yangtze River cruise from Chongqing? | Chongqing is the usual starting point for Three Gorges cruises downstream to Yichang, near the Three Gorges Dam. Most trips take three nights, four days. Boats often board in the evening, so arrive a day early to see the city first.
+
+@hong-kong
+region: Hong Kong SAR
+area: 1,114 km²
+label: Hong Kong SAR, China
+curr: Hong Kong dollar (HK$, HKD)
+lang: Cantonese, English and Mandarin
+dial: +852
+flag: hk
+intro: A harbour city of neon, trams and steep green hills. About three quarters of Hong Kong is countryside, so a hike is never far from dinner.
+months: FFFFRRRRRBBB
+best: October to December
+why: Skies are clear and humidity is low, which is ideal for hiking and harbour views.
+hot: July
+cold: January
+wet: May to September, with typhoon season from June to October
+air: Hong Kong International Airport (HKG)
+move: The MTR is fast and simple, and an Octopus card pays for trains, buses, ferries and snacks. The Star Ferry and trams are sights in themselves.
+stay: Tsim Sha Tsui, Central, Causeway Bay, Mong Kok and Sheung Wan
+eat: Dim sum, roast goose, wonton noodles, egg tarts, pineapple buns and milk tea
+p Victoria Peak | Hong Kong Island | Viewpoint | | The highest point on Hong Kong Island, reached by a steep funicular that has run since 1888. Walk the level Lugard Road loop for harbour views without a ticket.
+p Victoria Harbour | Tsim Sha Tsui | Harbour | | Ferries have crossed this channel since the 1880s. The Tsim Sha Tsui promenade gives the famous skyline view, and the Star Ferry is still the best way over.
+p Tian Tan Buddha | Ngong Ping, Lantau | Religious site | | A 34-metre bronze Buddha seated above Po Lin Monastery, with 268 steps to its base. The Ngong Ping cable car takes about 25 minutes over the hills.
+p Wong Tai Sin Temple | Wong Tai Sin | Temple | Wong Tai Sin Temple (Hong Kong) | A colourful temple shared by Taoist, Buddhist and Confucian worshippers. Visitors shake numbered sticks for their fortune, then have them read in the arcade next door.
+p Temple Street Night Market | Yau Ma Tei | Night market | Temple Street, Hong Kong | Stalls, fortune tellers and open-air cooking set up each evening in Kowloon. Come hungry, and look for clay pot rice in the cooler months.
+p Hong Kong Disneyland | Lantau Island | Theme park | | The smallest castle park in the Disney family, with mountains behind it and Frozen, Marvel and Toy Story areas. It has its own themed MTR line.
+q Is Hong Kong in the same time zone as mainland China? | Yes. Hong Kong Time is UTC+8, the same as Beijing and Shanghai all year, with no daylight saving. The two are separate for immigration, though, so you still pass border control and use Hong Kong dollars rather than yuan.
+q What happens in Hong Kong during a typhoon? | The Observatory issues numbered signals. At Signal 8 or above, schools, ferries, most buses and many offices and shops close, and the MTR runs a reduced service. Typhoons are most likely from June to October. Check the signal before going out.
+q What time is the Hong Kong light show? | A Symphony of Lights has traditionally run at 8 PM nightly, using buildings on both sides of Victoria Harbour, and lasts around ten minutes. It is cancelled in severe weather. The Tsim Sha Tsui promenade is the best free viewpoint, but confirm it is running.

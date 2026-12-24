@@ -1,0 +1,94 @@
+@jakarta
+region: Special Region of Jakarta
+area: 661 km²
+intro: Indonesia's largest city spreads from an old Dutch port to a forest of towers. It is hot all year, traffic-heavy and full of good food.
+months: RRFFFBBBBFFR
+best: June to September
+why: This is the drier season, with less risk of flooding and more reliable sunshine.
+hot: September and October
+cold: January and February
+wet: November to March, with January and February the wettest
+air: Soekarno-Hatta International (CGK) and Halim Perdanakusuma (HLP)
+move: The MRT, LRT and TransJakarta buses avoid the worst jams. Motorbike taxis booked by app are the quickest way over short distances.
+stay: Menteng, Thamrin, Kuningan, Senopati and Kemang
+eat: Soto Betawi, nasi goreng, gado-gado, kerak telor and sate
+p National Monument | Merdeka Square | Monument | National Monument (Indonesia) | Known as Monas, this 132-metre obelisk carries a gold-covered flame. A lift goes to a viewing platform, and dioramas below cover Indonesia's history.
+p Istiqlal Mosque | Central Jakarta | Mosque | Istiqlal Mosque, Jakarta | Southeast Asia's largest mosque, able to hold well over 100,000 worshippers. It faces Jakarta Cathedral across the street, and an underpass now joins the two.
+p Kota Tua | West Jakarta | Historic district | Kota Tua Jakarta | The old Dutch town of Batavia centres on Fatahillah Square. Rent a bright bicycle, see the history and puppet museums, and stop at a colonial café.
+p Taman Mini Indonesia Indah | East Jakarta | Culture park | Taman Mini Indonesia Indah | Traditional houses from across the archipelago surround a lake shaped like the map of Indonesia. A cable car crosses above, and there are museums and bird parks.
+p Jakarta Cathedral | Central Jakarta | Church | Jakarta Cathedral | A neo-Gothic cathedral completed in 1901, with openwork iron spires. A small museum upstairs explains the history of the Catholic Church in Indonesia.
+p National Museum of Indonesia | Central Jakarta | Museum | National Museum of Indonesia | Nicknamed the Elephant Building, it holds the country's leading archaeology and ethnography collections. It reopened in 2024 after repairs following a fire.
+q Is Jakarta still the capital of Indonesia? | Jakarta continues to work as the seat of government while the new capital, Nusantara, is built in East Kalimantan. A 2024 law sets out the change, which takes effect by presidential decree. Nusantara is in a different time zone, one hour ahead of Jakarta.
+q When does Jakarta flood? | Flood risk is highest in January and February, when the wet season peaks, although heavy storms can come from November to March. Northern and low-lying districts are hit most often. Keep plans flexible, watch local alerts and prefer rail to road on very wet days.
+q How many time zones does Indonesia have? | Indonesia has three. Jakarta, Bandung and Surabaya use Western Indonesia Time, UTC+7. Bali and Sulawesi use Central time, UTC+8, and Papua uses Eastern time, UTC+9. Flying from Jakarta to Bali, you put your watch forward by one hour.
+
+@surabaya
+region: East Java
+area: 335 km²
+intro: Indonesia's second city is a hard-working port called the City of Heroes. It has a fine old quarter and is a common base for Mount Bromo.
+months: RRRFFBBBBFFR
+best: June to September
+why: Dry-season skies are clearer, which also helps if you are heading for Mount Bromo.
+hot: October
+cold: July and August
+wet: December to March
+air: Juanda International (SUB)
+move: App taxis and motorbikes are the usual choice, with Suroboyo Bus on main routes. Trains connect to Malang, Yogyakarta and Jakarta.
+stay: Gubeng, Tunjungan, Darmo and Pakuwon
+eat: Rawon beef soup, rujak cingur, lontong balap and sate klopo
+p Heroes Monument | Tugu Pahlawan | Monument | Heroes Monument (Surabaya) | A 41-metre column honouring those who died in the Battle of Surabaya in November 1945. The museum beneath it explains why Indonesia marks Heroes' Day on 10 November.
+p Suramadu Bridge | Kenjeran | Bridge | Suramadu Bridge | Indonesia's longest sea bridge until recently, stretching 5.4 km to Madura Island. It is lit at night and best viewed from the Kenjeran shoreline.
+p House of Sampoerna | Krembangan | Museum | House of Sampoerna | A Dutch colonial complex from 1862 that became a clove cigarette factory. Exhibits tell the story of the family business, beside a café and gallery.
+p Al-Akbar Mosque | Jambangan | Mosque | Al-Akbar Mosque | The second-largest mosque in Indonesia has a striking blue-green dome. A lift climbs its 99-metre minaret for a wide look over the flat city.
+p Mount Bromo | East Java highlands | Volcano | Mount Bromo | A smoking crater in a sea of volcanic sand, roughly three to four hours away. Most people travel overnight for sunrise from the Penanjakan ridge. It gets cold up there.
+q How do I get from Surabaya to Mount Bromo? | Drive or take a train or bus to Probolinggo, then continue uphill to Cemoro Lawang, for a total of about three to four hours. Many visitors join a midnight tour to catch sunrise. Check volcanic activity alerts first and carry warm clothes, because dawn temperatures can be near freezing.
+q Why is Surabaya called the City of Heroes? | The name honours the fierce Battle of Surabaya against British-led forces in November 1945, soon after Indonesia declared independence. The fighting became a symbol of national resistance, and 10 November is now marked as Heroes' Day, with the main ceremony at Tugu Pahlawan.
+q Is Surabaya in the same time zone as Bali? | No. Surabaya uses Western Indonesia Time, UTC+7, while Bali uses Central Indonesia Time, UTC+8. Bali is one hour ahead all year. If you take the ferry or drive east from Java, remember to move your watch forward when you arrive.
+
+@bandung
+region: West Java
+area: 167 km²
+intro: A cool highland city ringed by volcanoes, Bandung is known for art deco streets, factory outlets and cafés. Jakarta's residents pour in at weekends.
+months: RRRFFBBBBFRR
+best: June to September
+why: Drier days suit volcano trips, and evenings are refreshingly cool.
+hot: September and October
+cold: July and August
+wet: November to April
+air: Husein Sastranegara (BDO) in the city and Kertajati (KJT) further out. Many visitors arrive through Jakarta.
+move: Whoosh, Southeast Asia's first high-speed train, links Jakarta with the Bandung area in about 45 minutes. In town, use app taxis and avoid weekend jams.
+stay: Dago, Braga, Riau Street, Setiabudi and Lembang
+eat: Batagor, siomay, mie kocok, nasi timbel and surabi pancakes
+p Gedung Sate | Bandung Wetan | Government building | Gedung Sate | A 1920s landmark mixing Dutch design with Indonesian roof forms. The spike on top, with its six round ornaments, looks like a satay skewer, hence the name.
+p Tangkuban Perahu | Lembang | Volcano | Tangkuban Perahu | A volcano about 30 km north with a crater you can view from the rim. Its outline resembles an upturned boat, which inspired a well-known Sundanese legend.
+p Kawah Putih | Ciwidey | Crater lake | Kawah Putih | A pale turquoise, acidic crater lake with ghostly dead trees at its edge. Sulphur fumes can be strong, so keep the visit short and wear a mask.
+p Asia-Afrika Museum | Asia-Afrika Street | Museum | Gedung Merdeka | The hall that hosted the 1955 Bandung Conference, where 29 Asian and African nations met. It is now a museum on one of the city's best heritage streets.
+p Braga Street | Sumur Bandung | Historic street | Braga Street | Art deco shopfronts, galleries and old bakeries line this short street, fashionable in colonial days. Evenings are lively, with street music and cafés.
+q How do I get from Jakarta to Bandung? | The Whoosh high-speed train takes around 30 to 45 minutes from Halim station to Padalarang or Tegalluar, with a feeder train to the centre. Ordinary trains take about three hours through lovely scenery. Driving can be two to three hours, or much longer at weekends.
+q Is Bandung cooler than Jakarta? | Yes. Bandung lies about 768 metres above sea level, so daytime highs are usually in the high 20s Celsius and nights can drop below 20°C. Up at Lembang or Ciwidey it is cooler still, so bring a light jacket for volcano and crater lake visits.
+q What was the Bandung Conference? | It was a meeting of 29 newly independent Asian and African states in April 1955, held at Gedung Merdeka. Leaders discussed cooperation and opposition to colonialism, and it helped lead to the Non-Aligned Movement. The building is now a museum you can visit.
+
+@bali-denpasar
+name: Bali (Denpasar)
+short: Bali
+region: Bali
+intro: Temples, rice terraces, surf beaches and yoga cafés, all on one volcanic island. Denpasar is the capital, though most visitors stay by the coast or in Ubud.
+months: RRRFBBBBBFFR
+best: May to September
+why: It is the dry season, with sunny days and lower humidity. July and August are the busiest weeks.
+hot: October to December
+cold: July and August
+wet: December to March
+air: Ngurah Rai International (DPS), just south of Kuta
+move: There is no rail network. Hire a driver for the day, use app taxis in the south and expect slow roads around Canggu and Ubud.
+stay: Ubud, Seminyak, Canggu, Sanur, Uluwatu and Nusa Dua
+eat: Babi guling, bebek betutu, nasi campur, sate lilit and lawar
+p Tanah Lot | Tabanan | Sea temple | Tanah Lot | A temple perched on a rock that the tide turns into an island. Sunset is spectacular and crowded, so come in the morning for a calmer look.
+p Uluwatu Temple | Pecatu | Sea temple | Uluwatu Temple | A cliff-edge temple about 70 metres above the Indian Ocean. A Kecak fire dance is performed at sunset. Keep hold of glasses and phones, because the monkeys steal them.
+p Tegallalang Rice Terraces | Ubud | Rice terraces | Tegallalang | Emerald steps cut into a valley north of Ubud and watered by the traditional subak system. Early morning brings soft light and fewer swings and selfie queues.
+p Besakih Temple | Karangasem | Hindu temple | Besakih Temple | Bali's mother temple is a complex of more than 80 shrines on the slopes of Mount Agung. Wear a sarong and allow time for the long drive.
+p Ubud Monkey Forest | Ubud | Forest sanctuary | Ubud Monkey Forest | Over a thousand long-tailed macaques roam a shaded forest with three old temples. Leave food and loose items behind, and avoid staring straight at the animals.
+p Mount Batur | Kintamani | Volcano | Mount Batur | A 1,717-metre active volcano climbed before dawn for sunrise over the caldera lake. The hike takes about two hours with a guide, and hot springs wait below.
+q What time zone is Bali in? | Bali uses Central Indonesia Time, WITA, which is UTC+8 all year. That is one hour ahead of Jakarta and the same as Singapore, Hong Kong and Perth. Indonesia does not use daylight saving, so the gap to Europe and most of Australia changes only when their clocks move.
+q What happens in Bali on Nyepi? | Nyepi, the Day of Silence, is Balinese New Year and usually falls in March. For 24 hours everyone stays indoors, streets are empty, lights are kept low and even the airport closes. Tourists must stay inside their hotel, so plan flights around it.
+q Where should I stay in Bali for the first time? | Ubud is best for rice fields, temples and culture, while Seminyak and Canggu have beach clubs and restaurants. Sanur and Nusa Dua are calmer and good with children. With a week or more, split your stay between Ubud and one coastal area to cut driving.

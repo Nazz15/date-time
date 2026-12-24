@@ -2,11 +2,12 @@
 # Germany events — shown on /location/germany/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (Germany time, 24h) | photo | link
+#   start | end | name | category | place | start time (Germany time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. berlin. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,4 +16,8 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2027-05-26 | 2027-05-26 | UEFA Europa League Final | Sport | Frankfurt Stadium, Frankfurt |  | /events/img/thumbs/cup-finals.webp | /events/cup-finals/
+2027-02-04 | 2027-02-09 | Cologne Carnival | Culture | Across Cologne | | | https://www.cologne-tourism.com/ | cologne
+2027-02-10 | 2027-02-21 | Berlin International Film Festival | Culture | Cinemas across Berlin | | | https://www.berlinale.de/en/ | berlin
+2027-05-26 | 2027-05-26 | UEFA Europa League Final | Sport | Frankfurt Stadium, Frankfurt |  | /events/img/thumbs/cup-finals.webp | /events/cup-finals/ | frankfurt
+2027-09-18 | 2027-10-03 | Oktoberfest | Culture | Theresienwiese, Munich | | | https://www.oktoberfest.de/en | munich
+2027-09-26 | 2027-09-26 | Berlin Marathon | Sport | Brandenburg Gate, Berlin | | | https://www.bmw-berlin-marathon.com/en/ | berlin

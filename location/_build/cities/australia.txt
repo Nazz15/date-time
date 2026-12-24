@@ -1,0 +1,95 @@
+@sydney
+region: New South Wales
+code: NSW
+intro: A harbour city with an opera house, surf beaches and bush walks inside the city limits. Ferries double as sightseeing cruises.
+months: FFBBBFFFBBBF
+best: March to May and September to November
+why: It is warm enough for the beach without peak summer crowds. Midwinter is mild, with whales passing offshore.
+hot: January
+cold: July
+wet: February to June, though heavy showers can come at any time
+air: Sydney Kingsford Smith (SYD), with Western Sydney International (WSI) as the new second airport
+move: Trains, metro, ferries and light rail all accept contactless cards. The Manly ferry is the best-value view in town.
+stay: The Rocks, Darling Harbour, Surry Hills, Bondi and Manly
+eat: Sydney rock oysters, flat whites, barramundi, Thai food and meat pies
+p Sydney Opera House | Bennelong Point | UNESCO site | | Jørn Utzon's white shells opened in 1973. Take a guided tour, see a show, or simply sit on the steps at sunset with the harbour in front of you.
+p Sydney Harbour Bridge | The Rocks | Bridge | | The 1932 steel arch is nicknamed the Coathanger. Walk across for free, climb the arch with a guide, or see the view from the south-east pylon.
+p Bondi Beach | Eastern Suburbs | Beach | | Australia's best-known beach. Always swim between the red and yellow flags, then follow the clifftop path six kilometres south to Coogee.
+p Taronga Zoo | Mosman | Zoo | | Giraffes with a harbour view. Arrive by ferry from Circular Quay, and see koalas, kangaroos and platypus in one trip.
+p Royal Botanic Garden | Central Sydney | Garden | Royal Botanic Garden, Sydney | Lawns and palms wrap around Farm Cove. Walk to Mrs Macquarie's Chair for the bridge and Opera House lined up together.
+p Manly Beach | Northern Beaches | Beach | Manly Beach | A pine-lined surf beach, 30 minutes by ferry from the city. Walk to sheltered Shelly Beach for snorkelling, or up to North Head for wide views.
+q When does Sydney use daylight saving time? | Sydney moves to Australian Eastern Daylight Time, UTC+11, on the first Sunday in October and returns to standard time, UTC+10, on the first Sunday in April. Because seasons are reversed, the gap with London changes by up to two hours over the year.
+q How do I get to the Blue Mountains from Sydney? | Trains from Central reach Katoomba in about two hours, and it is a 20-minute walk to Echo Point and the Three Sisters. A car gives more freedom for lookouts and waterfalls. It is often cooler up there, so take an extra layer.
+q When can I see whales in Sydney? | Humpback whales pass the coast from about May to November, heading north first and then south with calves. June, July and September are especially good. Look from North Head, South Head or the Bondi to Coogee path, or join a boat trip from the harbour.
+
+@melbourne
+region: Victoria
+code: VIC
+intro: Laneway cafés, sport and street art define Australia's cultural capital. The weather changes its mind often, so dress in layers.
+months: FFBBBCCCFBBF
+best: March to May and October to November
+why: Autumn days are calm and mild. Late spring brings gardens in bloom and the racing carnival.
+hot: January
+cold: July
+wet: Rain is spread through the year, with October often a little wetter
+air: Melbourne Airport (MEL) and Avalon (AVV)
+move: The tram network is the world's largest, and rides within the central Free Tram Zone cost nothing. The new Metro Tunnel opened in late 2025.
+stay: CBD, Fitzroy, Southbank, St Kilda and South Yarra
+eat: Flat whites and brunch, Greek souvlaki, Vietnamese pho, dim sims and lamingtons
+p Federation Square | CBD | Public square | | Angular modern buildings house galleries and cafés around an open plaza. Flinders Street Station, the traditional meeting place, stands opposite.
+p Royal Botanic Gardens | South Yarra | Garden | Royal Botanic Gardens Victoria | Lawns and lakes on the edge of the city. Aboriginal heritage walks explain how the land was used long before the gardens opened in 1846.
+p Queen Victoria Market | CBD | Market | | An open-air market dating from 1878, with fresh food, clothes and hot jam doughnuts. Night markets run in summer and winter.
+p Melbourne Cricket Ground | East Melbourne | Stadium | | The 100,000-seat home of Australian sport. It hosts the Boxing Day Test and the AFL Grand Final, and guided tours run on most non-match days.
+p Hosier Lane | CBD | Street art | Hosier Lane | A bluestone lane where the graffiti changes almost daily. It is the best known of many painted lanes, and AC/DC Lane is a short walk away.
+p National Gallery of Victoria | Southbank | Museum | | Australia's oldest and most visited art museum, with a water-wall entrance. General admission is free, and Australian art has its own building at Federation Square.
+q Why does Melbourne have four seasons in one day? | Melbourne sits between hot inland deserts and the cold Southern Ocean. When a cold front passes, hot northerly winds can switch to a cool southerly within minutes, and temperatures may drop 10 to 15°C. Carry a light jacket, even on a summer morning.
+q How long does the Great Ocean Road take from Melbourne? | You can reach the Twelve Apostles and return in one long day of about 12 hours. Two or three days is far better, with stops at Torquay, Lorne and Cape Otway. Taking the coast road out and the inland highway back saves around an hour.
+q Is there a time difference between Sydney and Melbourne? | No. Both cities use Australian Eastern Time and change their clocks on the same dates, so they always match. Brisbane shares the same time only in winter, because Queensland does not use daylight saving. Adelaide is half an hour behind.
+
+@brisbane
+region: Queensland
+code: QLD
+intro: A subtropical river city with ferries, koalas and beaches within an hour in both directions. It will host the 2032 Olympics.
+months: RRFBBBBBBBFR
+best: April to October
+why: The dry season brings warm, sunny days and cool nights.
+hot: January
+cold: July
+wet: December to March, with frequent afternoon storms
+air: Brisbane Airport (BNE)
+move: CityCat ferries are the most enjoyable way to travel. Trains and buses reach both coasts and the airport.
+stay: South Bank, Fortitude Valley, New Farm and West End
+eat: Moreton Bay bugs, Queensland mangoes, barramundi and riverside brunch
+p South Bank Parklands | South Brisbane | Park | South Bank Parklands | Built on the World Expo 88 site, with a free man-made beach facing the city. Markets, restaurants and a Ferris wheel line the river.
+p Story Bridge | Kangaroo Point | Bridge | | Australia's longest cantilever bridge opened in 1940. You can climb it with a guide, or see it lit up from the Howard Smith Wharves bars.
+p Lone Pine Koala Sanctuary | Fig Tree Pocket | Wildlife park | | The world's first koala sanctuary, founded in 1927. Hand-feed kangaroos in an open field, and arrive by river cruise if you have time.
+p Mount Coot-tha | Mount Coot-tha | Viewpoint | Mount Coot-tha, Queensland | The highest point close to the city looks across to Moreton Bay. The botanic gardens and planetarium sit at its foot.
+p Gallery of Modern Art | South Bank | Museum | Queensland Gallery of Modern Art | Australia's largest gallery of modern and contemporary art, strong on Asia and the Pacific. Admission to the main collection is free.
+p Moreton Island | Moreton Bay | Island | Moreton Island | The third-largest sand island in the world, also called Mulgumpin. Snorkel the Tangalooma Wrecks and slide down huge dunes on a day trip by ferry.
+q Why is Brisbane an hour behind Sydney in summer? | Queensland does not use daylight saving time, so Brisbane stays on UTC+10 all year. When New South Wales and Victoria move their clocks forward from October to April, Brisbane is one hour behind. From April to October all three states show the same time.
+q Which is better, the Gold Coast or Sunshine Coast? | The Gold Coast, about an hour south, has theme parks, surf and nightlife. The Sunshine Coast, about 90 minutes north, is quieter, with Noosa's national park and family beaches. Trains reach the Gold Coast easily, while a car is more useful going north.
+q When does Brisbane host the Olympics? | Brisbane hosts the Summer Olympics from 23 July to 8 August 2032, followed by the Paralympics. It will be the third time in Australia, after Melbourne in 1956 and Sydney in 2000. Events are planned across south-east Queensland and beyond.
+
+@perth
+region: Western Australia
+code: WA
+intro: One of the world's most isolated big cities has white-sand beaches, wineries and more sunshine than any other Australian state capital.
+months: FFBBBCCCBBBF
+best: March to May and September to November
+why: Weather is warm and dry. Spring adds wildflowers, and autumn has the calmest seas.
+hot: February
+cold: July
+wet: May to August
+air: Perth Airport (PER)
+move: Free CAT buses circle the centre, and trains run to Fremantle, the airport and northern beaches.
+stay: Northbridge, Elizabeth Quay, Fremantle, Leederville and Cottesloe
+eat: Fremantle fish and chips, marron, Swan Valley wines and truffles in winter
+p Kings Park | West Perth | Park | Kings Park, Western Australia | One of the largest inner-city parks in the world, high above the Swan River. The wildflower festival each September displays thousands of native species.
+p Rottnest Island | Indian Ocean | Island | | A car-free island of turquoise bays, home to the smiling quokka. Ferries leave from Perth, Fremantle and Hillarys. Hire a bike and take a snorkel.
+p Cottesloe Beach | Cottesloe | Beach | | Clear water, pine trees and a white 1920s-style pavilion. Sculptures line the sand each March, and people gather most evenings to watch the sun set over the ocean.
+p Fremantle Prison | Fremantle | UNESCO site | | Built by convicts in the 1850s and used until 1991. Tours cover cells, escapes and tunnels under the site, with torchlight visits on some nights.
+p The Bell Tower | Elizabeth Quay | Landmark | Swan Bells | A copper and glass tower holding historic bells from London's St Martin-in-the-Fields. Climb it for views over the river and the quay.
+p Western Australian Museum Boola Bardip | Northbridge | Museum | Western Australian Museum | Old and new buildings are linked around a courtyard with a blue whale skeleton above. The name means many stories in Noongar.
+q What is the time difference between Perth and Sydney? | Perth uses UTC+8 all year. It is two hours behind Sydney and Melbourne from April to October, and three hours behind during their daylight saving period. Perth has the same time as Singapore, Hong Kong and Beijing, which helps with regional business.
+q How do I see quokkas near Perth? | Take a ferry to Rottnest Island, around 25 minutes from Fremantle or 90 minutes from Perth. Quokkas gather around the Thomson Bay settlement and are easy to spot. It is illegal to touch or feed them, but they often wander close enough for a photo.
+q What is the Fremantle Doctor? | It is the cool sea breeze that reaches Perth on most summer afternoons, bringing relief from the heat. It usually arrives around midday or later and can be strong. For calm water, go to the beach in the morning, and save hilltop views for later.

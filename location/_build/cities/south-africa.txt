@@ -1,0 +1,95 @@
+@johannesburg
+region: Gauteng
+area: 1,645 km²
+intro: South Africa's economic engine grew from an 1886 gold rush. Today it is the place to understand the country's past and its fast-moving present.
+months: RRFBBFFFBFRR
+best: April to May and September
+why: Days are dry, sunny and mild. Winter is clear with cold nights, and summer brings thunderstorms.
+hot: January
+cold: June and July
+wet: November to February, mostly as afternoon storms
+air: O. R. Tambo International (JNB) and Lanseria (HLA)
+move: The Gautrain links the airport, Sandton, Rosebank and Pretoria. Use app taxis elsewhere, and avoid walking after dark.
+stay: Rosebank, Sandton, Melville, Maboneng and Parkhurst
+eat: Braai, pap and chakalaka, bunny chow, boerewors rolls and kota
+p Apartheid Museum | Ormonde | Museum | | Visitors enter through gates marked by race, chosen at random. Film, photos and personal stories trace the rise and fall of apartheid. Allow at least two hours.
+p Constitution Hill | Braamfontein | Historic site | Constitution Hill, Johannesburg | A former prison that held both Gandhi and Mandela is now home to the Constitutional Court. Guided tours explain the change.
+p Soweto | Soweto | Township | Soweto | Vilakazi Street was home to both Nelson Mandela and Desmond Tutu. Go with a local guide, by bike if you like, and see the painted Orlando Towers.
+p Hector Pieterson Museum | Orlando West, Soweto | Museum | Hector Pieterson Museum | A memorial to the students shot during the 1976 Soweto uprising. It is near Vilakazi Street and places the photographs in context.
+p Cradle of Humankind | North-west of the city | UNESCO site | Cradle of Humankind | Caves about 50 km away have produced some of the world's most important human ancestor fossils. Start at the Maropeng visitor centre.
+p Gold Reef City | Ormonde | Theme park | Gold Reef City | A theme park on an old gold mine, with rides and underground tours. It is opposite the Apartheid Museum, so the two can share a day.
+q Is Johannesburg safe to visit? | Crime is a real concern, but sensible planning helps. Stay in areas such as Rosebank or Sandton, use app taxis or the Gautrain, keep phones out of sight and avoid walking at night. Guided tours are a good way to see the centre and Soweto. Check your government's advice.
+q Can I go on safari near Johannesburg? | Yes. Pilanesberg National Park is about two and a half hours by car, is malaria-free and has the Big Five. Dinokeng Game Reserve is closer, around 90 minutes. Kruger is four to five hours by road, or under an hour by air.
+q Why does Johannesburg have cold winters? | The city lies about 1,750 metres above sea level on the Highveld. Winter days from June to August are sunny and mild, near 17°C, but nights often approach freezing. Many homes have little heating, so bring warm layers for mornings and evenings.
+
+@cape-town
+region: Western Cape
+area: 2,446 km²
+intro: A flat-topped mountain rises straight behind a working harbour and white beaches. Penguins, vineyards and two coastlines are all within an hour.
+months: BBBBFRRRFBBB
+best: November to April
+why: Long, dry and sunny days suit beaches and hikes. February and March are less windy than December.
+hot: February
+cold: July
+wet: May to August
+air: Cape Town International (CPT)
+move: MyCiTi buses cover the centre and Atlantic coast. App taxis are common, and a car is best for the peninsula.
+stay: Gardens, Sea Point, V&A Waterfront, Camps Bay and Woodstock
+eat: Cape Malay curry, bobotie, Gatsby sandwiches, snoek and Constantia wines
+p Table Mountain | Table Mountain National Park | Natural landmark | | A revolving cable car climbs to 1,085 metres, or you can hike up Platteklip Gorge. Wind closes the cableway often, so go on the first clear day.
+p Robben Island | Table Bay | UNESCO site | | Nelson Mandela spent 18 of his 27 prison years here. Ferries leave from the V&A Waterfront, and former prisoners have long guided the tours.
+p V&A Waterfront | Waterfront | Harbour district | Victoria & Alfred Waterfront | A working harbour with shops, an aquarium and markets. Zeitz MOCAA, a museum of contemporary African art, is carved from old grain silos.
+p Boulders Beach | Simon's Town | Wildlife beach | Boulders Beach | African penguins nest among granite rocks on this sheltered beach. Boardwalks bring you close, and the species is critically endangered, so keep your distance.
+p Kirstenbosch National Botanical Garden | Newlands | UNESCO area | Kirstenbosch National Botanical Garden | Native fynbos and proteas on the eastern slope of Table Mountain. A curving treetop walkway and summer sunset concerts are the highlights.
+p Bo-Kaap | Signal Hill | Historic quarter | Bo-Kaap | Brightly painted houses line cobbled streets in the old Cape Malay quarter. Take a cooking class, and ask before photographing people.
+q When is Table Mountain cableway closed? | It closes in strong wind or thick cloud, sometimes at short notice, and for annual maintenance, usually for about a week in July or August. Check the official status on the day. Mornings are often calmer, and early in your trip is best in case you need another try.
+q Where can I see penguins near Cape Town? | Boulders Beach near Simon's Town, about 45 minutes by car, has the best-known colony. Stony Point in Betty's Bay, around 90 minutes away, is quieter. Penguins are present all year. Do not touch or feed them, and use the boardwalks.
+q Is Cape Town in the same time zone as Johannesburg? | Yes. All of South Africa uses South Africa Standard Time, UTC+2, with no daylight saving. Because Cape Town is so much further west, the sun rises and sets later. In late December it sets around 8 PM in Cape Town, about an hour later than in Johannesburg.
+
+@durban
+region: KwaZulu-Natal
+area: 2,556 km²
+intro: Africa's busiest port has a golden beachfront, warm Indian Ocean water and the largest Indian community in the country.
+months: FFFBBBBBBFFF
+best: April to September
+why: Winters are dry, sunny and warm enough to swim, unlike the rest of South Africa.
+hot: February
+cold: July
+wet: November to March
+air: King Shaka International (DUR)
+move: App taxis are the easiest option. The People Mover bus follows the beachfront, and a car helps for game reserves.
+stay: Umhlanga, Morningside, Florida Road and the Golden Mile
+eat: Bunny chow, Durban curry, samoosas and fresh line fish
+p Golden Mile | Beachfront | Beach | Golden Mile, Durban | Wide sands and a long paved promenade for walking, cycling and surfing. Lifeguards patrol the main beaches, which also have shark nets.
+p uShaka Marine World | Point | Aquarium and water park | uShaka Marine World | One of the largest aquariums in the world is built inside a replica cargo ship wreck. Slides and beaches fill out a family day.
+p Moses Mabhida Stadium | Stamford Hill | Stadium | Moses Mabhida Stadium | The 2010 World Cup stadium has a 106-metre-high arch over its roof. Check whether the SkyCar ride to the top is running.
+p Durban Botanic Gardens | Berea | Garden | Durban Botanic Gardens | Africa's oldest surviving botanical garden, set up in 1849. It is known for rare cycads, orchids and Sunday concerts by the lake.
+p Umhlanga | Umhlanga Rocks | Seaside resort | Umhlanga, KwaZulu-Natal | An upmarket resort just north of the city. A red and white lighthouse and a whalebone-shaped pier mark its beachfront promenade.
+p Valley of a Thousand Hills | Outer west | Scenic valley | Valley of a Thousand Hills | Folded green hills where the uMngeni and Msunduzi rivers meet. Drive the ridge for viewpoints, craft stops and Zulu cultural villages.
+q Can you swim in Durban in winter? | Yes. The Agulhas Current keeps the sea around 20 to 21°C even in July, and days are often above 22°C and sunny. That makes Durban a popular winter escape. Swim at beaches with lifeguards, and check for water quality notices first.
+q What is a bunny chow? | A bunny chow is a hollowed-out quarter or half loaf of white bread filled with curry. Durban's Indian community created it in the 1940s. Mutton and bean versions are classics. Eat it with your hands, starting with the bread lid dipped in the gravy.
+q Which game reserve is closest to Durban? | Hluhluwe-iMfolozi Park, about three hours north, is the best-known choice and has the Big Five and many rhinos. Smaller private reserves such as Tala are within about an hour. iSimangaliso Wetland Park adds hippos and beaches if you stay overnight.
+
+@pretoria
+region: Gauteng
+area: 688 km²
+intro: South Africa's administrative capital turns purple each October when its jacaranda trees bloom. It is quieter and leafier than nearby Johannesburg.
+months: RRFBBFFFBBFR
+best: April to May and September to October
+why: Autumn is dry and mild. In October, about 70,000 jacarandas flower across the city.
+hot: January
+cold: June and July
+wet: November to February, with afternoon thunderstorms
+air: O. R. Tambo International (JNB), about 45 minutes away, and Lanseria (HLA)
+move: The Gautrain connects Pretoria, Hatfield, Johannesburg and the airport. App taxis cover the rest.
+stay: Hatfield, Brooklyn, Menlyn and Waterkloof
+eat: Braai, bobotie, koeksisters, melktert and biltong
+p Union Buildings | Arcadia | Government building | Union Buildings | Herbert Baker's sandstone offices hold the presidency. A nine-metre statue of Nelson Mandela, arms open, stands on the terraced lawns below.
+p Voortrekker Monument | Groenkloof | Monument | | A granite monument completed in 1949 to mark the Great Trek of the 1830s. Freedom Park, on a hill nearby, tells a wider national story, and they are best seen together.
+p Freedom Park | Salvokop | Memorial | Freedom Park (South Africa) | A hilltop memorial with a wall of names honouring people who died in South Africa's conflicts. The Hapo museum begins with African creation stories.
+p Pretoria National Botanical Garden | Brummeria | Garden | Pretoria National Botanical Garden | A quiet garden divided by a rocky ridge, filled mainly with South African plants. Paved trails and birdlife make it an easy morning.
+p National Zoological Gardens | Central Pretoria | Zoo | National Zoological Gardens of South Africa | South Africa's largest zoo, opened in 1899, with a cable car over the grounds. Check which areas are open before you go.
+p Church Square | Central Pretoria | Historic square | Church Square, Pretoria | The original centre of the city, ringed by the Palace of Justice, where Mandela was tried in 1963 and 1964. Visit by day, ideally with a guide.
+q When do the jacarandas bloom in Pretoria? | Jacarandas usually bloom from early October to mid-November, with the peak around the second half of October. Good streets include Herbert Baker in Groenkloof and those around Arcadia and Brooklyn. Early rain brings petals down quickly, so ask locally before a special trip.
+q Is Pretoria or Cape Town the capital of South Africa? | South Africa has three capitals. Pretoria is the administrative capital, with the president's offices and foreign embassies. Cape Town is the legislative capital, where Parliament sits, and Bloemfontein is the judicial capital. The Constitutional Court is in Johannesburg.
+q How do I get from Pretoria to Johannesburg? | The Gautrain takes about 35 to 40 minutes from Pretoria or Hatfield to Sandton or Rosebank and avoids the crowded N1 motorway. It is roughly 55 km by road, which can take well over an hour at peak times. The train needs its own card or a contactless bank card.

@@ -1,0 +1,95 @@
+@tokyo
+region: Tokyo Metropolis
+area: 2,194 km²
+intro: The world's largest metropolitan area runs on immaculate trains and tiny restaurants. Shrines, neon and quiet back lanes often share the same block.
+months: FFBBBRHHFBBF
+best: Late March to May and October to November
+why: Cherry blossom, autumn colour and mild days fall in these months. Golden Week, from late April to early May, is very busy.
+hot: August
+cold: January
+wet: June to mid-July, then September and early October with typhoon risk
+air: Haneda (HND), close to the centre, and Narita (NRT) in Chiba
+move: JR and subway lines go almost everywhere, and a Suica or PASMO card covers them all. Last trains leave around midnight.
+stay: Shinjuku, Shibuya, Asakusa, Ginza and Ueno
+eat: Sushi, ramen, tempura, monjayaki, yakitori and department store food halls
+p Sensō-ji | Asakusa | Buddhist temple | | Tokyo's oldest temple traces its story to the year 645. Pass the great red lantern of Kaminarimon and the snack stalls of Nakamise, or come after dark for quiet.
+p Shibuya Crossing | Shibuya | Street scene | Shibuya Crossing | Traffic stops in every direction and up to a few thousand people cross at once. See it from street level first, then from one of the decks above.
+p Meiji Shrine | Harajuku | Shinto shrine | | A forest of about 100,000 donated trees surrounds this shrine to Emperor Meiji. Weddings pass through at weekends, and Harajuku's shops wait just outside the gate.
+p Tokyo Skytree | Sumida | Tower | | At 634 metres it is the tallest tower in the world. Two decks look out over the plain, with Mount Fuji visible on clear winter mornings.
+p Tokyo Tower | Minato | Tower | | The orange and white tower opened in 1958 and still defines the skyline at night. Nearby Zojo-ji temple gives a fine photo of old and new together.
+p Shinjuku Gyoen | Shinjuku | Garden | Shinjuku Gyo-en | A former imperial garden mixing Japanese, English and French styles. Around a thousand cherry trees bloom at different times, which makes the season here longer than elsewhere.
+q When do cherry blossoms bloom in Tokyo? | Full bloom usually falls in the last week of March or the first days of April, and petals last about a week. Dates shift each year with the weather, so follow the official forecasts from early March. Ueno Park, Shinjuku Gyoen and the Meguro River are popular spots.
+q Can you see Mount Fuji from Tokyo? | Yes, on clear days, mostly from late autumn to early spring when the air is dry. Try Tokyo Skytree, the free decks at the Tokyo Metropolitan Government Building or upper floors in Shinjuku. Early morning gives the best odds, because haze and cloud build later.
+q Is Haneda or Narita better for Tokyo? | Haneda is closer, roughly 15 to 30 minutes from central Tokyo by train or monorail. Narita takes about an hour by express train but often has more long-haul and budget flights. If prices are similar, Haneda saves time, particularly on late arrivals.
+
+@osaka
+region: Osaka Prefecture
+area: 225 km²
+intro: Japan's kitchen is louder and more relaxed than Tokyo, with street food, comedy and a mighty castle. Kyoto, Nara and Kobe are all a short train ride away.
+months: FFBBBRHHFBBF
+best: Late March to May and October to November
+why: Mild weather suits walking between food stalls, and the castle park has blossom in spring and colour in autumn.
+hot: August
+cold: January
+wet: June to mid-July, with typhoons possible in September
+air: Kansai International (KIX), plus Itami (ITM) for domestic flights
+move: The Midosuji subway line links Umeda, Namba and Tennoji. JR trains reach Kyoto in about 30 minutes.
+stay: Namba, Umeda, Shinsaibashi, Tennoji and Shin-Osaka
+eat: Takoyaki, okonomiyaki, kushikatsu, kitsune udon and fluffy cheesecake
+p Osaka Castle | Chuo-ku | Castle | | Toyotomi Hideyoshi's fortress was once the largest in Japan. The present tower dates from 1931 and holds a museum, while huge original stone walls and moats surround it.
+p Dōtonbori | Namba | Entertainment district | Dōtonbori | Neon signs, giant crabs and the Glico running man crowd both banks of a canal. Arrive hungry after dark for takoyaki and okonomiyaki.
+p Universal Studios Japan | Konohana-ku | Theme park | | Super Nintendo World and the Wizarding World of Harry Potter are the headline areas. Timed entry applies on busy days, so plan around the crowd calendar.
+p Osaka Aquarium Kaiyukan | Tempozan | Aquarium | Osaka Aquarium Kaiyukan | A huge central tank holds whale sharks and rays, and the route spirals down around it. The Tempozan Ferris wheel stands next door.
+p Shitennō-ji | Tennoji | Buddhist temple | Shitennō-ji | Founded in 593 by Prince Shotoku, it is among Japan's first Buddhist temples. The buildings are reconstructions, but they keep the original straight-line layout.
+p Tsūtenkaku | Shinsekai | Tower | Tsūtenkaku | A retro tower rising over Shinsekai, a district frozen somewhere in the 1950s. Rub the feet of the Billiken statue for luck, then try kushikatsu skewers below.
+q What food is Osaka famous for? | Osaka is known for takoyaki, which are octopus-filled batter balls, and okonomiyaki, a savoury cabbage pancake. Kushikatsu skewers come from Shinsekai, where double dipping in the sauce is forbidden. Dotonbori and Kuromon Market are the easiest places to try several dishes in one go.
+q Is it better to stay in Osaka or Kyoto? | Osaka usually has cheaper hotels, later nightlife and quick trains to Kyoto, Nara, Kobe and Himeji. Kyoto is better if you want temples at dawn before the crowds. The cities are about 30 minutes apart by JR, so either works as a base.
+q How far is Osaka from Tokyo by train? | The fastest Nozomi trains link Tokyo and Shin-Osaka in around two and a half hours, with several departures an hour. On the way to Osaka, sit on the right-hand side for the best chance of seeing Mount Fuji, roughly 45 minutes after leaving Tokyo.
+
+@yokohama
+region: Kanagawa Prefecture
+area: 438 km²
+intro: Japan's second-largest city opened to foreign trade in 1859 and still feels outward-looking. Its bayfront, Chinatown and gardens are half an hour from Tokyo.
+months: FFBBBRHHFBBF
+best: Late March to May and October to November
+why: Sea breezes are pleasant and Sankeien Garden is at its prettiest.
+hot: August
+cold: January
+wet: June to mid-July, and September to early October
+air: Haneda (HND) is the closest, with Narita (NRT) further away
+move: JR, Tokyu and subway lines connect the main areas, and the Minatomirai Line runs along the waterfront. Sea Bass boats link the piers.
+stay: Minato Mirai, Kannai, Yokohama Station and Motomachi
+eat: Chinatown steamed buns, Iekei ramen, sanmamen noodles and shumai
+p Minato Mirai 21 | Nishi-ku | Waterfront district | Minato Mirai 21 | A harbour district of towers, museums and a giant clock Ferris wheel. The evening view from Osanbashi Pier takes in the entire skyline at once.
+p Sankei-en | Naka-ku | Japanese garden | Sankei-en | A silk merchant's garden opened in 1906, dotted with historic buildings moved here from Kyoto and Kamakura. The three-storey pagoda above the pond is the signature view.
+p Yokohama Chinatown | Naka-ku | Food district | | Japan's largest Chinatown, with several hundred shops and restaurants behind painted gates. Snack your way along the lanes and visit the ornate Kanteibyo temple.
+p Yokohama Red Brick Warehouse | Shinko | Historic building | Yokohama Red Brick Warehouse | Customs warehouses from the 1910s, now filled with shops and cafés. The plaza hosts a Christmas market, beer festivals and an ice rink through the year.
+p Yokohama Landmark Tower | Minato Mirai | Skyscraper | | This 296-metre tower was Japan's tallest building until 2014. Its Sky Garden closed for renovation work at the end of 2025, so check whether the deck has reopened.
+p Yamashita Park | Naka-ku | Seafront park | Yamashita Park | A rose-planted waterfront park built on rubble from the 1923 earthquake. The 1930 liner Hikawa Maru is moored alongside as a museum ship.
+q How long does it take to get from Tokyo to Yokohama? | Trains take about 25 to 30 minutes from Tokyo Station or Shibuya to Yokohama Station. The Tokyu Toyoko Line runs straight through to Minato Mirai and Chinatown, which saves a change. Trains are frequent, so you can visit for just an evening.
+q Is one day enough for Yokohama? | One day covers the highlights. Start at Sankeien Garden, have lunch in Chinatown, walk through Yamashita Park to the Red Brick Warehouse, then watch the lights come on at Minato Mirai. Add the Cup Noodles Museum if you are travelling with children.
+q What is Yokohama known for? | Yokohama is known for its port, one of the first opened to foreign trade in 1859. That history gave the city Japan's largest Chinatown, Western-style houses in Yamate and many Japanese firsts, including early gas lamps and the country's first railway to Tokyo.
+
+@nagoya
+region: Aichi Prefecture
+area: 326 km²
+intro: Toyota country sits midway between Tokyo and Osaka. Nagoya mixes a samurai castle and a major shrine with superb transport museums.
+months: FFBBBRHHFBBF
+best: Late March to May and October to November
+why: Summer here is notably humid, so spring and autumn are far more comfortable.
+hot: August
+cold: January
+wet: June to mid-July, and September
+air: Chubu Centrair International (NGO), on an island about 30 minutes away by train
+move: The subway covers most sights. Nozomi trains reach Tokyo in around 100 minutes and Osaka in about 50.
+stay: Nagoya Station, Sakae, Fushimi and Osu
+eat: Miso katsu, hitsumabushi eel, tebasaki wings, kishimen noodles and ogura toast
+p Nagoya Castle | Naka-ku | Castle | | Golden dolphin-like shachihoko top this Tokugawa fortress. The concrete keep has been closed for years, but the rebuilt Hommaru Palace, with its gilded screens, is the real treat.
+p Atsuta Shrine | Atsuta-ku | Shinto shrine | | One of Shinto's most important shrines, said to hold the sacred sword Kusanagi. Giant camphor trees shade the paths, and the miso noodle stall is a local ritual.
+p SCMaglev and Railway Park | Minato-ku | Museum | | Real bullet trains, steam engines and a record-setting maglev stand nose to nose. Simulators and a huge model railway make it a hit with children.
+p Toyota Commemorative Museum | Nishi-ku | Museum | Toyota Commemorative Museum of Industry and Technology | Working looms show how a textile company became a car maker. Staff run live demonstrations inside the red-brick factory where the firm began.
+p Ōsu Kannon | Osu | Buddhist temple | Ōsu Kannon | A bright red temple with a flea market on the 18th and 28th of each month. The covered Osu arcades beside it sell vintage clothes, anime goods and snacks.
+p Oasis 21 | Sakae | Modern landmark | Oasis 21 | A glass oval roof covered with a film of water floats above a bus station and shops. Walk around it at night with the Mirai Tower lit up behind.
+q Can you go inside Nagoya Castle? | The main concrete keep has been closed to visitors since 2018 because of earthquake safety, and plans to rebuild it in wood are still pending. The castle grounds, gates and the beautifully reconstructed Hommaru Palace remain open, and they justify the visit on their own.
+q Is Ghibli Park in Nagoya? | Ghibli Park is in Nagakute, just east of Nagoya, inside the Expo 2005 park. Take the subway to Fujigaoka, then the Linimo train, for a trip of about 50 minutes. Tickets are date-specific and sold ahead, so arrange them before you travel.
+q What food should I try in Nagoya? | Start with hitsumabushi, grilled eel over rice eaten three ways, and miso katsu, a pork cutlet in dark red miso. Tebasaki are peppery fried chicken wings, good with beer. Many cafés also serve a free morning set with your first coffee.

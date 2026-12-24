@@ -1,205 +1,281 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>(function(){var s=localStorage.getItem('wc_theme');var d=s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');})();</script>
+<script>(function(){try{var s=localStorage.getItem('wc_theme');}catch(e){}var d=s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');})();</script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>Current Time in Hong Kong, China | TimezoneBudy</title>
-<meta name="description" content="Current local time, weather, sun &amp; moon for Hong Kong, China. UTC+08:00 · Asia/Hong_Kong">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Current Time in Hong Kong SAR, China: HKT, Weather &amp; Sunrise | TimezoneBudy</title>
+<meta name="description" content="Live time in Hong Kong (HKT, UTC+8) with hourly and 14-day weather, sunrise and moon times, holidays, events and places to visit, from Victoria Peak to Victoria Harbour.">
 <link rel="canonical" href="https://timezonebudy.com/location/china/hong-kong/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Current Time in Hong Kong SAR, China: HKT, Weather &amp; Sunrise">
+<meta property="og:description" content="Live time in Hong Kong (HKT, UTC+8) with hourly and 14-day weather, sunrise and moon times, holidays, events and places to visit, from Victoria Peak to Victoria Harbour.">
+<meta property="og:url" content="https://timezonebudy.com/location/china/hong-kong/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=1200&amp;h=630&amp;q=70&amp;auto=format&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" as="image" imagesrcset="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=480&amp;q=65&amp;auto=format&amp;fit=crop 480w, https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=860&amp;q=70&amp;auto=format&amp;fit=crop 860w, https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=1400&amp;q=65&amp;auto=format&amp;fit=crop 1400w" imagesizes="(max-width:640px) 62vw, 60vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="/main.css?v=2">
-<link rel="stylesheet" href="/location.css?v=2">
-<link rel="stylesheet" href="/locationnew.css?v=1">
-<link rel="stylesheet" href="/footer.css?v=2">
+<link rel="stylesheet" href="/main.css?v=3">
+<link rel="stylesheet" href="/footer.css?v=3">
+<link rel="stylesheet" href="/pwa.css?v=2">
+<link rel="stylesheet" href="/location/country.css?v=2">
+<link rel="stylesheet" href="/location/city.css?v=1">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0d2240">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="TimezoneBudy">
-<link rel="stylesheet" href="/pwa.css?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://timezonebudy.com/"}, {"@type": "ListItem", "position": 2, "name": "Locations", "item": "https://timezonebudy.com/location/"}, {"@type": "ListItem", "position": 3, "name": "China", "item": "https://timezonebudy.com/location/china/"}, {"@type": "ListItem", "position": 4, "name": "Hong Kong", "item": "https://timezonebudy.com/location/china/hong-kong/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "City", "name": "Hong Kong", "url": "https://timezonebudy.com/location/china/hong-kong/", "image": "https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=1200&h=630&q=70&auto=format&fit=crop", "description": "A harbour city of neon, trams and steep green hills. About three quarters of Hong Kong is countryside, so a hike is never far from dinner.", "geo": {"@type": "GeoCoordinates", "latitude": 22.3193, "longitude": 114.1694}, "containedInPlace": {"@type": "Country", "name": "China"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Popular places to visit in Hong Kong", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Victoria Peak", "description": "The highest point on Hong Kong Island, reached by a steep funicular that has run since 1888. Walk the level Lugard Road loop for harbour views without a ticket.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg/960px-High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "Victoria Harbour", "description": "Ferries have crossed this channel since the 1880s. The Tsim Sha Tsui promenade gives the famous skyline view, and the Star Ferry is still the best way over.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG/960px-Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Tian Tan Buddha", "description": "A 34-metre bronze Buddha seated above Po Lin Monastery, with 268 steps to its base. The Ngong Ping cable car takes about 25 minutes over the hills.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tian_Tan_Buddha_2023081302.jpg/960px-Tian_Tan_Buddha_2023081302.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "TouristAttraction", "name": "Wong Tai Sin Temple", "description": "A colourful temple shared by Taoist, Buddhist and Confucian worshippers. Visitors shake numbered sticks for their fortune, then have them read in the arcade next door.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_WongTaiSinTemple.JPG/960px-HK_WongTaiSinTemple.JPG"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "TouristAttraction", "name": "Temple Street Night Market", "description": "Stalls, fortune tellers and open-air cooking set up each evening in Kowloon. Come hungry, and look for clay pot rice in the cooler months.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/GateOfTempleInHongKong.jpg/960px-GateOfTempleInHongKong.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "TouristAttraction", "name": "Hong Kong Disneyland", "description": "The smallest castle park in the Disney family, with mountains behind it and Frozen, Marvel and Toy Story areas. It has its own themed MTR line.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hong_Kong_Disneyland_Castle.jpg/960px-Hong_Kong_Disneyland_Castle.jpg"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "Hong Kong Sevens", "startDate": "2027-04-09", "endDate": "2027-04-11", "url": "https://hksevens.com/", "location": {"@type": "Place", "name": "Kai Tak Stadium, Hong Kong", "address": {"@type": "PostalAddress", "addressLocality": "Hong Kong", "addressCountry": "CN"}}}</script>
 </head>
 <body>
+<div id="tzb-nav-mount" style="height:65px"></div>
+<main class="cp-page ct-page" data-slug="hong-kong" data-tz="Asia/Hong_Kong" data-evtz="Asia/Hong_Kong" data-abbr='{"America/New_York":{"-300":"EST","-240":"EDT"},"Asia/Dubai":{"x":"GST"},"Asia/Hong_Kong":{"x":"HKT"},"Asia/Tokyo":{"x":"JST"},"Australia/Sydney":{"600":"AEST","660":"AEDT"},"Europe/London":{"0":"GMT","60":"BST"}}' data-lat="22.3193" data-lon="114.1694" data-place="Hong Kong" data-events="/location/china/events.txt">
 
-<nav class="topnav" aria-label="Main navigation">
-  <div class="topnav-inner">
-    <a class="logo" href="/"><span>🌍</span><span class="logo-name">World<em>Clock</em></span></a>
-    <div class="nav-tabs" role="tablist">
-      <a class="nav-tab" href="/"><i class="ti ti-clock"></i> <span>World Clock</span></a>
-      <a class="nav-tab" href="/converter.html"><i class="ti ti-arrows-exchange"></i> <span>Converter</span></a>
-      <a class="nav-tab" href="/sunmoon.html"><i class="ti ti-sun"></i> <span>Sun &amp; Moon</span></a>
-      <a class="nav-tab" href="/weather"><i class="ti ti-cloud"></i> <span>Weather</span></a>
-      <a class="nav-tab" href="/time-difference-calculator"><i class="ti ti-chart-bar"></i> <span>Time Difference</span></a>
-      <a class="nav-tab" href="/tools.html"><i class="ti ti-tool"></i> <span>Tools</span></a>
-      <a class="nav-tab" href="/location/"><i class="ti ti-map-pin"></i> <span>Locations</span></a>
-    </div>
-    <div class="nav-utc"><span class="utc-l">UTC</span><span class="utc-v" id="utc-val">--:--:--</span></div>
-    <div class="nav-btns">
-      <button class="nav-btn" id="fmt-btn" onclick="toggle24h()">AM/PM</button>
-      <button class="nav-btn" id="theme-btn" onclick="toggleTheme()">🌙</button>
-    </div>
+<section class="cp-hero ct-hero">
+ <div class="cp-hero-img"><img src="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=860&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=480&amp;q=65&amp;auto=format&amp;fit=crop 480w, https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=860&amp;q=70&amp;auto=format&amp;fit=crop 860w, https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=1400&amp;q=65&amp;auto=format&amp;fit=crop 1400w" sizes="(max-width:640px) 62vw, 60vw" alt="Hong Kong from Victoria Peak" width="860" height="645" fetchpriority="high" style="object-position:50% 50%"></div>
+ <div class="cp-w"><div class="cp-hero-in">
+  <nav class="cp-crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/location/">Locations</a> › <a href="/location/china/">China</a> › Hong Kong</nav>
+  <h1><span class="fi fi-hk" aria-hidden="true"></span>Current Time in Hong Kong SAR, China</h1>
+  <p class="cp-lede">A harbour city of neon, trams and steep green hills. About three quarters of Hong Kong is countryside, so a hike is never far from dinner.</p>
+ </div></div>
+</section>
+
+<div class="cp-w cp-stack ct-stack">
+
+ <div class="ct-top">
+  <section class="cp-box ct-now" aria-labelledby="h-now">
+   <h2 id="h-now">Local time in Hong Kong</h2>
+   <time class="cp-time cp-num" id="ctTime">--:--:--</time>
+   <div class="d" id="ctDate">&nbsp;</div>
+   <span class="cp-pill"><i class="ti ti-clock" aria-hidden="true"></i><span id="ctZone">HKT – UTC+8</span></span>
+   <p id="ctYou"></p>
+   <p class="ct-sunin" id="ctSunIn"></p>
+   <p class="ct-dst" id="ctDst">&nbsp;</p>
+  </section>
+  <section class="cp-box ct-wx" aria-labelledby="h-wx">
+   <div class="cp-h"><i class="ti ti-temperature" aria-hidden="true"></i><h2 id="h-wx">Weather Now</h2><div class="cp-seg ct-unit" role="group" aria-label="Temperature unit"><button type="button" data-u="celsius" aria-pressed="true">°C</button><button type="button" data-u="fahrenheit" aria-pressed="false">°F</button></div></div>
+   <div id="ctWx" aria-live="polite"><p class="ct-na">Loading live weather…</p></div>
+   <p class="ct-upd" id="ctUpd"></p>
+  </section>
+  <section class="cp-box" aria-labelledby="h-glance">
+   <div class="cp-h"><i class="ti ti-info-circle" aria-hidden="true"></i><h2 id="h-glance">Hong Kong at a Glance</h2></div>
+   <dl class="cp-facts">
+    <div><i class="ti ti-flag" aria-hidden="true"></i><dt>Country</dt><dd><a href="/location/china/">China</a></dd></div>
+    <div><i class="ti ti-map-pin" aria-hidden="true"></i><dt>Region</dt><dd>Hong Kong SAR</dd></div>
+    <div><i class="ti ti-users" aria-hidden="true"></i><dt>Population</dt><dd>About 7.5 million</dd></div>
+    <div><i class="ti ti-clock" aria-hidden="true"></i><dt>Time zone</dt><dd>HKT (UTC+8)</dd></div>
+    <div><i class="ti ti-coin" aria-hidden="true"></i><dt>Currency</dt><dd>Hong Kong dollar (HK$, HKD)</dd></div>
+    <div><i class="ti ti-language" aria-hidden="true"></i><dt>Languages</dt><dd>Cantonese, English and Mandarin</dd></div>
+    <div><i class="ti ti-dimensions" aria-hidden="true"></i><dt>Area</dt><dd>1,114 km²</dd></div>
+    <div><i class="ti ti-world-latitude" aria-hidden="true"></i><dt>Coordinates</dt><dd>22.32° N, 114.17° E</dd></div>
+   </dl>
+  </section>
+ </div>
+
+ <div class="ct-fc">
+  <section class="cp-box" aria-labelledby="h-hr">
+   <div class="cp-h"><i class="ti ti-clock-hour-4" aria-hidden="true"></i><h2 id="h-hr">Next 24 Hours</h2><div class="ct-ar"><button type="button" aria-label="Earlier hours" disabled><i class="ti ti-chevron-left" aria-hidden="true"></i></button><button type="button" aria-label="Later hours"><i class="ti ti-chevron-right" aria-hidden="true"></i></button></div></div>
+   <div class="ct-scroll" id="ctHrs" role="list" tabindex="0" aria-label="Hourly forecast for Hong Kong"><p class="ct-na" style="flex:1">Loading…</p></div>
+   <div class="ct-foot"><span>All hours are Hong Kong time.</span></div>
+  </section>
+  <section class="cp-box" aria-labelledby="h-7d">
+   <div class="cp-h"><i class="ti ti-calendar-week" aria-hidden="true"></i><h2 id="h-7d"><span id="ctLenT">7-Day</span> Forecast</h2><div class="cp-seg" id="ctLen" role="group" aria-label="Forecast length"><button type="button" data-n="7" aria-pressed="true">7 days</button><button type="button" data-n="14" aria-pressed="false">14 days</button></div></div>
+   <ul class="ct-days" id="ctDays"><li style="grid-column:1/-1"><p class="ct-na">Loading…</p></li></ul>
+   <div class="ct-foot"><span id="ctFar"></span><a class="cp-all" href="/weather/">World weather <i class="ti ti-arrow-right" aria-hidden="true"></i></a></div>
+  </section>
+ </div>
+
+ <div class="ct-sm">
+  <section class="cp-box ct-sun" aria-labelledby="h-sun">
+   <div class="cp-h"><i class="ti ti-sun" aria-hidden="true"></i><h2 id="h-sun">Sunrise and Sunset</h2></div>
+   <svg class="ct-arc" viewBox="0 0 200 84" role="img" aria-label="Where the sun is between sunrise and sunset"><path class="p" d="M12 74A88 60 0 0 1 188 74"/><path class="g" d="M2 74H198"/><circle id="ctDot" cx="12" cy="74" r="9"/></svg>
+   <div class="ct-pair"><div><b class="cp-num" id="ctSr">--:--</b><span>Sunrise</span></div><div><b class="cp-num" id="ctSs">--:--</b><span>Sunset</span></div></div>
+   <dl class="ct-kv"><div><dt>Daylight</dt><dd id="ctLen2">–</dd></div><div><dt>Solar noon</dt><dd id="ctNoon">–</dd></div><div><dt>Tomorrow</dt><dd id="ctTmr">–</dd></div></dl>
+  </section>
+  <section class="cp-box" aria-labelledby="h-moon">
+   <div class="cp-h"><i class="ti ti-moon" aria-hidden="true"></i><h2 id="h-moon">Moonrise and Moonset</h2></div>
+   <svg class="ct-moon" id="ctMoon" viewBox="0 0 100 100" aria-hidden="true"></svg>
+   <div class="ct-pair"><div><b class="cp-num" id="ctMr">--:--</b><span>Moonrise</span></div><div><b class="cp-num" id="ctMs">--:--</b><span>Moonset</span></div></div>
+   <dl class="ct-kv"><div><dt id="ctPh">Moon phase</dt><dd><span id="ctLit">–</span> lit</dd></div><div><dt>Next full moon</dt><dd id="ctFull">–</dd></div><div><dt>Next new moon</dt><dd id="ctNew">–</dd></div></dl>
+  </section>
+  <section class="cp-box" aria-labelledby="h-cal">
+   <div class="cp-h"><i class="ti ti-calendar" aria-hidden="true"></i><h2 id="h-cal">14-Day Sun and Moon Calendar</h2></div>
+   <div class="ct-cal" id="ctCal" role="group" aria-label="Choose a date"></div>
+   <div class="ct-pick" id="ctPick" aria-live="polite"></div>
+   <div class="cp-links"><a class="cp-btn" href="/sunmoon"><i class="ti ti-sun-moon" aria-hidden="true"></i>Open the Sun &amp; Moon tool</a></div>
+  </section>
+ </div>
+
+ <section class="cp-box" aria-labelledby="h-places">
+  <div class="cp-h"><i class="ti ti-photo" aria-hidden="true"></i><h2 id="h-places">Popular Places to Visit in Hong Kong</h2></div>
+  <div class="cp-places ct-places" data-n="6">
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg/500px-High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg/500px-High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg/960px-High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Victoria Peak, Hong Kong" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Viewpoint</span><h3>Victoria Peak</h3><span class="rg">Hong Kong Island</span><p>The highest point on Hong Kong Island, reached by a steep funicular that has run since 1888. Walk the level Lugard Road loop for harbour views without a ticket.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Victoria_Peak" target="_blank" rel="noopener" aria-label="Explore more: Victoria Peak on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG/500px-Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG/500px-Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG/960px-Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG 960w" sizes="(max-width:640px) 80vw, 400px" alt="Victoria Harbour, Hong Kong" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Harbour</span><h3>Victoria Harbour</h3><span class="rg">Tsim Sha Tsui</span><p>Ferries have crossed this channel since the 1880s. The Tsim Sha Tsui promenade gives the famous skyline view, and the Star Ferry is still the best way over.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Victoria_Harbour" target="_blank" rel="noopener" aria-label="Explore more: Victoria Harbour on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tian_Tan_Buddha_2023081302.jpg/500px-Tian_Tan_Buddha_2023081302.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tian_Tan_Buddha_2023081302.jpg/500px-Tian_Tan_Buddha_2023081302.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tian_Tan_Buddha_2023081302.jpg/960px-Tian_Tan_Buddha_2023081302.jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Tian Tan Buddha, Hong Kong" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Religious site</span><h3>Tian Tan Buddha</h3><span class="rg">Ngong Ping, Lantau</span><p>A 34-metre bronze Buddha seated above Po Lin Monastery, with 268 steps to its base. The Ngong Ping cable car takes about 25 minutes over the hills.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Tian_Tan_Buddha" target="_blank" rel="noopener" aria-label="Explore more: Tian Tan Buddha on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_WongTaiSinTemple.JPG/500px-HK_WongTaiSinTemple.JPG" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_WongTaiSinTemple.JPG/500px-HK_WongTaiSinTemple.JPG 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_WongTaiSinTemple.JPG/960px-HK_WongTaiSinTemple.JPG 960w" sizes="(max-width:640px) 80vw, 400px" alt="Wong Tai Sin Temple, Hong Kong" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Temple</span><h3>Wong Tai Sin Temple</h3><span class="rg">Wong Tai Sin</span><p>A colourful temple shared by Taoist, Buddhist and Confucian worshippers. Visitors shake numbered sticks for their fortune, then have them read in the arcade next door.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Wong_Tai_Sin_Temple_(Hong_Kong)" target="_blank" rel="noopener" aria-label="Explore more: Wong Tai Sin Temple on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/GateOfTempleInHongKong.jpg/500px-GateOfTempleInHongKong.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/GateOfTempleInHongKong.jpg/500px-GateOfTempleInHongKong.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/GateOfTempleInHongKong.jpg/960px-GateOfTempleInHongKong.jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Temple Street Night Market, Hong Kong" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Night market</span><h3>Temple Street Night Market</h3><span class="rg">Yau Ma Tei</span><p>Stalls, fortune tellers and open-air cooking set up each evening in Kowloon. Come hungry, and look for clay pot rice in the cooler months.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Temple_Street,_Hong_Kong" target="_blank" rel="noopener" aria-label="Explore more: Temple Street Night Market on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
+   <article class="cp-place">
+    <div class="cp-ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hong_Kong_Disneyland_Castle.jpg/500px-Hong_Kong_Disneyland_Castle.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hong_Kong_Disneyland_Castle.jpg/500px-Hong_Kong_Disneyland_Castle.jpg 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hong_Kong_Disneyland_Castle.jpg/960px-Hong_Kong_Disneyland_Castle.jpg 960w" sizes="(max-width:640px) 80vw, 400px" alt="Hong Kong Disneyland, Hong Kong" width="500" height="250" loading="lazy" decoding="async"></div>
+    <div class="cp-place-b"><span class="ct-cat">Theme park</span><h3>Hong Kong Disneyland</h3><span class="rg">Lantau Island</span><p>The smallest castle park in the Disney family, with mountains behind it and Frozen, Marvel and Toy Story areas. It has its own themed MTR line.</p><a class="ct-more" href="https://en.wikipedia.org/wiki/Hong_Kong_Disneyland" target="_blank" rel="noopener" aria-label="Explore more: Hong Kong Disneyland on Wikipedia">Explore more <i class="ti ti-external-link" aria-hidden="true"></i></a></div>
+   </article>
   </div>
-</nav>
+  <details class="ct-cred"><summary>Photo credits and licences</summary><p>Photos are from Wikimedia Commons. Open a link for the photographer and licence: <a href="https://commons.wikimedia.org/wiki/File:High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg" target="_blank" rel="noopener">Victoria Peak</a>, <a href="https://commons.wikimedia.org/wiki/File:Victoria_Harbour_Hong_Kong_and_Star_Ferry.JPG" target="_blank" rel="noopener">Victoria Harbour</a>, <a href="https://commons.wikimedia.org/wiki/File:Tian_Tan_Buddha_2023081302.jpg" target="_blank" rel="noopener">Tian Tan Buddha</a>, <a href="https://commons.wikimedia.org/wiki/File:HK_WongTaiSinTemple.JPG" target="_blank" rel="noopener">Wong Tai Sin Temple</a>, <a href="https://commons.wikimedia.org/wiki/File:GateOfTempleInHongKong.jpg" target="_blank" rel="noopener">Temple Street Night Market</a>, <a href="https://commons.wikimedia.org/wiki/File:Hong_Kong_Disneyland_Castle.jpg" target="_blank" rel="noopener">Hong Kong Disneyland</a>.</p></details>
+ </section>
 
-<main class="wrap tzb-loc">
-
-  <section class="tzb-hero" data-wx-lat="22.3193" data-wx-lng="114.1694">
-    <img class="tzb-hero-bg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Hong Kong, China skyline" loading="eager" referrerpolicy="no-referrer" onerror="this.style.display='none'">
-    <div class="tzb-hero-in">
-      <div class="tzb-hero-main">
-        <nav class="tzb-crumb"><a href="/location/">Locations</a> › <a href="/location/china/">China</a> › <span>Hong Kong</span></nav>
-        <span class="fi fi-cn" style="width:34px;height:24px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>
-        <div class="tzb-eyebrow">Current Local Time in</div>
-        <h1 class="tzb-city">Hong Kong, China</h1>
-        <div class="tzb-clock"><span class="tzb-clock-t" data-tz="Asia/Hong_Kong">--:--:--</span></div>
-        <div class="tzb-date" data-tz-date="Asia/Hong_Kong">Loading…</div>
-        <div class="tzb-tzline">GMT +08:00 | Hong Kong Time</div>
-        <div class="tzb-hero-actions">
-          <button class="tzb-btn tzb-btn-primary">➕ Add to World Clock</button>
-          <button class="tzb-btn tzb-btn-ghost" onclick="navigator.share&&navigator.share({title:document.title,url:location.href})">🔗 Share</button>
-        </div>
-      </div>
-      <div class="tzb-hero-weather" id="tzb-hero-wx">
-        <div class="hw-row"><span class="hw-ico" id="wx-ico">⛅</span><span class="hw-temp" id="wx-temp">--°</span></div>
-        <div id="wx-desc">Loading weather…</div>
-      </div>
-    </div>
+ <div class="ct-three">
+  <section class="cp-box y" aria-labelledby="h-hol">
+   <div class="cp-h"><i class="ti ti-calendar-event" aria-hidden="true"></i><h2 id="h-hol">Upcoming Public Holidays in Hong Kong</h2></div>
+   <ul class="cp-rows" id="ctHol">
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>25</b><small>Dec</small></span><span><strong>Christmas Day</strong><span class="mt">Friday · 2026</span></span><span class="cp-tag N">National</span></div></li>
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>26</b><small>Dec</small></span><span><strong>The first weekday after Christmas Day</strong><span class="mt">Saturday · 2026</span></span><span class="cp-tag N">National</span></div></li>
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>1</b><small>Jan</small></span><span><strong>New Year&#x27;s Day</strong><span class="mt">Friday · 2027</span></span><span class="cp-tag N">National</span></div></li>
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>6</b><small>Feb</small></span><span><strong>Chinese New Year</strong><span class="mt">Saturday · 2027</span></span><span class="cp-tag N">National</span></div></li>
+    <li><div class="cp-row cp-hol"><span class="cp-d"><b>29</b><small>Mar</small></span><span><strong>Easter Monday</strong><span class="mt">Monday · 2027</span></span><span class="cp-tag N">National</span></div></li>
+   </ul>
+   <div class="cp-links"><a class="cp-btn" href="/holiday/"><i class="ti ti-calendar" aria-hidden="true"></i>World holiday calendar</a></div>
   </section>
-
-  <section class="tzb-section"><div class="tzb-card tzb-info-grid"><div class="tzb-info-cell"><div class="k">COUNTRY</div><div class="v"><a href="/location/china/" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:6px"><span class="fi fi-cn" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>China</a></div></div><div class="tzb-info-cell"><div class="k">UTC OFFSET</div><div class="v">UTC+08:00</div></div><div class="tzb-info-cell"><div class="k">CURRENCY</div><div class="v">¥ CNY</div></div><div class="tzb-info-cell"><div class="k">CURRENCY NAME</div><div class="v">Chinese Yuan</div></div><div class="tzb-info-cell"><div class="k">LANGUAGE</div><div class="v">Mandarin</div></div><div class="tzb-info-cell"><div class="k">DIAL CODE</div><div class="v">+86</div></div></div></section>
-
-  <section class="tzb-section tzb-quad">
-    <div class="tzb-card qcard"><span class="ic">🌅</span><div><div class="k">Sunrise</div><div class="v">6:11 AM</div></div></div>
-    <div class="tzb-card qcard"><span class="ic">🌇</span><div><div class="k">Sunset</div><div class="v">6:22 PM</div></div></div>
-    <div class="tzb-card qcard"><span class="ic">☀️</span><div><div class="k">Day Length</div><div class="v">12h 11m</div></div></div>
-    <div class="tzb-card qcard"><span class="moon-thumb"></span><div><div class="k">Moon Phase</div><div class="v">First Quarter</div><div class="s">54% illuminated</div></div></div>
+  <section class="cp-box v" id="ctEvBox" aria-labelledby="h-ev">
+   <div class="cp-h"><i class="ti ti-ticket" aria-hidden="true"></i><h2 id="h-ev">Upcoming Events in Hong Kong</h2></div>
+   <ul class="cp-rows" id="ctEv">
+    <li data-end="2027-04-11"><a class="cp-row cp-ev" href="https://hksevens.com/" target="_blank" rel="noopener"><span class="cp-ph"><i class="ti ti-run" aria-hidden="true"></i></span><span><strong>Hong Kong Sevens</strong><span class="mt"><b>9–11 Apr 2027</b></span><span class="mt">Sport · Kai Tak Stadium, Hong Kong</span></span><i class="ti ti-external-link" aria-hidden="true"></i></a></li>
+   </ul>
+   <div class="cp-links"><a class="cp-btn" href="/events/"><i class="ti ti-ticket" aria-hidden="true"></i>All events</a></div>
   </section>
-
-  <section class="tzb-section tzb-two">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌤️</span>Hourly Weather Forecast</h2>
-      <div class="tzb-hours" id="tzb-hourly"><div class="tzb-empty">Loading forecast…</div></div>
-    </div>
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🕐</span>7-Day Weather Forecast</h2>
-      <div class="tzb-days7" id="tzb-daily"><div class="tzb-empty">Loading forecast…</div></div>
-    </div>
+  <section class="cp-box g" aria-labelledby="h-diff">
+   <div class="cp-h"><i class="ti ti-world" aria-hidden="true"></i><h2 id="h-diff">Hong Kong Time Difference</h2></div>
+   <ul class="cp-rows">
+    <li><a class="cp-row cp-tz" data-z="Europe/London" href="/time-difference-calculator?from=Hong%20Kong&amp;to=London"><span class="fi fi-gb" aria-hidden="true"></span><span><strong>London</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="America/New_York" href="/time-difference-calculator?from=Hong%20Kong&amp;to=New%20York"><span class="fi fi-us" aria-hidden="true"></span><span><strong>New York</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="Australia/Sydney" href="/time-difference-calculator?from=Hong%20Kong&amp;to=Sydney"><span class="fi fi-au" aria-hidden="true"></span><span><strong>Sydney</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="Asia/Tokyo" href="/time-difference-calculator?from=Hong%20Kong&amp;to=Tokyo"><span class="fi fi-jp" aria-hidden="true"></span><span><strong>Tokyo</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="Asia/Dubai" href="/time-difference-calculator?from=Hong%20Kong&amp;to=Dubai"><span class="fi fi-ae" aria-hidden="true"></span><span><strong>Dubai</strong></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+   </ul>
+   <div class="cp-key"><span style="--k:#16996A">Office hours</span><span style="--k:#E8930C">Awake</span><span style="--k:#8A97AD">Night</span></div>
+   <div class="cp-links"><a class="cp-btn pri" href="/time-difference-calculator?from=Hong%20Kong"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Compare another city</a></div>
   </section>
+ </div>
 
-  <section class="tzb-section tzb-trio">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">☀️</span>Sun in Hong Kong</h2>
-      <div class="kv"><span class="k">Sunrise</span><span class="v">6:11 AM</span></div>
-      <div class="kv"><span class="k">Solar Noon</span><span class="v">12:17 PM</span></div>
-      <div class="kv"><span class="k">Sunset</span><span class="v">6:22 PM</span></div>
-      <div class="kv"><span class="k">Day Length</span><span class="v">12h 11m</span></div>
-    </div>
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌙</span>Moon in Hong Kong</h2>
-      <div class="moon-big"></div>
-      <div style="text-align:center;font-weight:700;margin-bottom:8px">First Quarter · 54%</div>
-      <div class="kv"><span class="k">Moonrise</span><span class="v">1:23 PM</span></div>
-      <div class="kv"><span class="k">Moonset</span><span class="v">—</span></div>
-      <div class="kv"><span class="k">Moon Age</span><span class="v">7.6 days</span></div>
-      <div class="kv"><span class="k">Next Full Moon</span><span class="v">Sep 27, 2026</span></div>
-      <div class="kv"><span class="k">Next New Moon</span><span class="v">Oct 11, 2026</span></div>
-    </div>
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🕐</span>Time Zone Information</h2>
-      <div class="kv"><span class="k">Time Zone</span><span class="v">Hong Kong Time</span></div>
-      <div class="kv"><span class="k">IANA Zone</span><span class="v">Asia/Hong_Kong</span></div>
-      <div class="kv"><span class="k">UTC Offset</span><span class="v">UTC+08:00</span></div>
-      <p class="muted" style="font-size:13px;margin:12px 0 0">Live local time for Hong Kong is shown above and updates every second.</p>
-    </div>
+ <section class="cp-box" aria-labelledby="h-info">
+  <div class="cp-h"><i class="ti ti-compass" aria-hidden="true"></i><h2 id="h-info">Planning a Visit to Hong Kong</h2></div>
+  <div class="ct-info">
+   <div class="wide"><h3><i class="ti ti-calendar-heart" aria-hidden="true"></i>Best time: October to December</h3><p>Skies are clear and humidity is low, which is ideal for hiking and harbour views.</p><ol class="cp-months"><li class="f" aria-label="January: good">J</li><li class="f" aria-label="February: good">F</li><li class="f" aria-label="March: good">M</li><li class="f" aria-label="April: good">A</li><li class="r" aria-label="May: wettest">M</li><li class="r" aria-label="June: wettest">J</li><li class="r" aria-label="July: wettest">J</li><li class="r" aria-label="August: wettest">A</li><li class="r" aria-label="September: wettest">S</li><li class="b" aria-label="October: best">O</li><li class="b" aria-label="November: best">N</li><li class="b" aria-label="December: best">D</li></ol><div class="cp-key"><span style="--k:#A8E0C6">Best</span><span style="--k:#DCE9B8">Good</span><span style="--k:#A9CDF9">Wettest</span></div></div>
+   <div><h3><i class="ti ti-plane" aria-hidden="true"></i>Airport</h3><p>Hong Kong International Airport (HKG)</p></div>
+   <div><h3><i class="ti ti-train" aria-hidden="true"></i>Getting around</h3><p>The MTR is fast and simple, and an Octopus card pays for trains, buses, ferries and snacks. The Star Ferry and trams are sights in themselves.</p></div>
+   <div><h3><i class="ti ti-building-skyscraper" aria-hidden="true"></i>Areas to know</h3><p>Tsim Sha Tsui, Central, Causeway Bay, Mong Kok and Sheung Wan</p></div>
+   <div><h3><i class="ti ti-tools-kitchen-2" aria-hidden="true"></i>What to eat</h3><p>Dim sum, roast goose, wonton noodles, egg tarts, pineapple buns and milk tea</p></div>
+  </div>
+ </section>
+
+ <div class="cp-two ct-end">
+  <section class="cp-box cp-faq" aria-labelledby="h-faq">
+   <div class="cp-h"><i class="ti ti-help-circle" aria-hidden="true"></i><h2 id="h-faq">Hong Kong FAQs</h2></div>
+   <details open><summary>What time zone is Hong Kong in?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Hong Kong uses Hong Kong Time (HKT), which is UTC+8. It does not use daylight saving time, so the offset is the same in every month of 2027. Gaps with places that do change their clocks, such as London and New York, still move by an hour during the year.</p></details>
+   <details><summary>What is the time difference between Hong Kong and London?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Hong Kong is 8 hours ahead of London in January and 7 hours ahead of London in July. The gap changes whenever either place moves its clocks. In January, for example, 9:00 AM in Hong Kong is 1:00 AM in London. Use the <a href="/time-difference-calculator?from=Hong%20Kong&amp;to=London">Time Difference Calculator</a> for other times and dates.</p></details>
+   <details><summary>Is Hong Kong in the same time zone as mainland China?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Yes. Hong Kong Time is UTC+8, the same as Beijing and Shanghai all year, with no daylight saving. The two are separate for immigration, though, so you still pass border control and use Hong Kong dollars rather than yuan.</p></details>
+   <details><summary>What is the best time to visit Hong Kong?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>October to December is usually best. Skies are clear and humidity is low, which is ideal for hiking and harbour views. Average conditions vary from year to year, so check the forecast closer to your trip.</p></details>
+   <details><summary>What are the hottest and coldest months in Hong Kong?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>July is normally the hottest time in Hong Kong, and January the coolest. The wetter period is May to September, with typhoon season from June to October. See the hourly and 14-day forecast above before you pack.</p></details>
+   <details><summary>What are the best places to visit in Hong Kong?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Start with Victoria Peak (Hong Kong Island), Victoria Harbour (Tsim Sha Tsui) and Tian Tan Buddha (Ngong Ping, Lantau). With more time, add Wong Tai Sin Temple, Temple Street Night Market and Hong Kong Disneyland. Popular sites can need timed tickets, so check official websites before you go.</p></details>
+   <details><summary>What happens in Hong Kong during a typhoon?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>The Observatory issues numbered signals. At Signal 8 or above, schools, ferries, most buses and many offices and shops close, and the MTR runs a reduced service. Typhoons are most likely from June to October. Check the signal before going out.</p></details>
+   <details><summary>What time is the Hong Kong light show?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>A Symphony of Lights has traditionally run at 8 PM nightly, using buildings on both sides of Victoria Harbour, and lasts around ten minutes. It is cancelled in severe weather. The Tsim Sha Tsui promenade is the best free viewpoint, but confirm it is running.</p></details>
+   <details><summary>Which airport serves Hong Kong, and how do you get around?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Hong Kong is served by Hong Kong International Airport (HKG). The MTR is fast and simple, and an Octopus card pays for trains, buses, ferries and snacks. The Star Ferry and trams are sights in themselves.</p></details>
+   <details><summary>What time does the sun rise and set in Hong Kong?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Over the year, sunrise in Hong Kong moves between about 5:40 AM in June and 7:05 AM in January. Sunset ranges from around 5:40 PM in November to 7:10 PM in July. The longest day, near 22 June, has about 13 hours 30 minutes of daylight, and the shortest, near 22 December, about 10 hours 45 minutes. Today’s exact times are in the Sun and Moon section above.</p></details>
   </section>
-
-  <section class="tzb-section tzb-two">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌐</span>Hong Kong Time vs Other Major Cities</h2>
-      <table class="tzb-tbl"><tr><td class="c1">London</td><td class="c2" data-tz="Europe/London">--:--</td><td class="diff">−7h</td></tr><tr><td class="c1">New York</td><td class="c2" data-tz="America/New_York">--:--</td><td class="diff">−12h</td></tr><tr><td class="c1">Mumbai</td><td class="c2" data-tz="Asia/Kolkata">--:--</td><td class="diff">−2h 30m</td></tr><tr><td class="c1">Singapore</td><td class="c2" data-tz="Asia/Singapore">--:--</td><td class="diff">+0h</td></tr><tr><td class="c1">Sydney</td><td class="c2" data-tz="Australia/Sydney">--:--</td><td class="diff">+2h</td></tr><tr><td class="c1">Tokyo</td><td class="c2" data-tz="Asia/Tokyo">--:--</td><td class="diff">+1h</td></tr></table>
-    </div>
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">📍</span>Nearby Cities</h2>
-      <div class="tzb-nearby"><a class="tzb-ncard" href="/location/china/shenzhen/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Shenzhen cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Shenzhen</div><div class="tm" data-tz="Asia/Shanghai">--:--</div><div class="wx" data-wx-lat="22.5431" data-wx-lng="114.0579">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/china/guangzhou/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Guangzhou cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Guangzhou</div><div class="tm" data-tz="Asia/Shanghai">--:--</div><div class="wx" data-wx-lat="23.1291" data-wx-lng="113.2644">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/china/chongqing/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Chongqing cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Chongqing</div><div class="tm" data-tz="Asia/Shanghai">--:--</div><div class="wx" data-wx-lat="29.4316" data-wx-lng="106.9123">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/china/shanghai/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Shanghai cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Shanghai</div><div class="tm" data-tz="Asia/Shanghai">--:--</div><div class="wx" data-wx-lat="31.2304" data-wx-lng="121.4737">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/china/beijing/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Beijing cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Beijing</div><div class="tm" data-tz="Asia/Shanghai">--:--</div><div class="wx" data-wx-lat="39.9042" data-wx-lng="116.4074">☀️ --°</div></div></a><a class="tzb-ncard" href="/location/south-korea/busan/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Busan cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Busan</div><div class="tm" data-tz="Asia/Seoul">--:--</div><div class="wx" data-wx-lat="35.1796" data-wx-lng="129.0756">☀️ --°</div></div></a></div>
-    </div>
+  <section class="cp-box" aria-labelledby="h-more">
+   <div class="cp-h"><i class="ti ti-apps" aria-hidden="true"></i><h2 id="h-more">Explore More on TimezoneBudy</h2></div>
+   <nav class="cp-tools" aria-label="Tools">
+    <a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a>
+    <a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a>
+    <a href="/converter#meeting"><i class="ti ti-users" aria-hidden="true"></i>Meeting Planner</a>
+    <a href="/world-time-map?city=hong-kong&amp;cc=hk"><i class="ti ti-map-2" aria-hidden="true"></i>World Time Map</a>
+    <a href="/sunmoon"><i class="ti ti-sun-moon" aria-hidden="true"></i>Sun &amp; Moon</a>
+    <a href="/weather/"><i class="ti ti-cloud" aria-hidden="true"></i>Weather</a>
+    <a href="/holiday/"><i class="ti ti-calendar-event" aria-hidden="true"></i>Holidays</a>
+    <a href="/events/"><i class="ti ti-ticket" aria-hidden="true"></i>Events</a>
+   </nav>
+   <h3 class="cp-sub" style="margin-bottom:10px">Other cities in China</h3>
+   <nav class="cp-chips" aria-label="Other cities in China"><a href="/location/china/beijing/">Beijing</a><a href="/location/china/shanghai/">Shanghai</a><a href="/location/china/shenzhen/">Shenzhen</a><a href="/location/china/guangzhou/">Guangzhou</a><a href="/location/china/chongqing/">Chongqing</a><a href="/location/china/">All about China</a></nav>
   </section>
-
-  <section class="tzb-section tzb-two">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌏</span>More Countries in Asia</h2>
-      <div class="tzb-chips"><a class="tzb-chip" href="/location/india/"><span class="fi fi-in" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>India</a><a class="tzb-chip" href="/location/united-arab-emirates/"><span class="fi fi-ae" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>United Arab Emirates</a><a class="tzb-chip" href="/location/japan/"><span class="fi fi-jp" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>Japan</a><a class="tzb-chip" href="/location/singapore/"><span class="fi fi-sg" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>Singapore</a><a class="tzb-chip" href="/location/saudi-arabia/"><span class="fi fi-sa" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>Saudi Arabia</a><a class="tzb-chip" href="/location/south-korea/"><span class="fi fi-kr" style="width:20px;height:14px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>South Korea</a></div>
-    </div>
-    <div class="tzb-card card-pad seo-sec">
-      <h2 class="tzb-stitle"><span class="i">ℹ️</span>About Time in Hong Kong</h2>
-      <p>Hong Kong is located in <a href="/location/china/">China</a> and runs on Asia/Hong_Kong (UTC+08:00). Use our <a href="/converter.html">Timezone Converter</a> to compare Hong Kong with any city worldwide, or check <a href="/sunmoon.html">sun &amp; moon times</a>.</p>
-    </div>
-  </section>
-
-  <section class="tzb-section">
-    <div class="tzb-cta">
-      <h3>🌐 Explore More Locations Worldwide</h3>
-      <p>Find current time, weather, and more for any city around the world.</p>
-      <form class="tzb-search" role="search" onsubmit="return false">
-        <input placeholder="Search for a city, country or time zone...">
-        <button type="submit" aria-label="Search">🔍</button>
-      </form>
-    </div>
-  </section>
-
+ </div>
+</div>
 </main>
-
+<nav class="v2-dock" aria-label="Quick tools">
+  <a href="/world-clock/"><i class="ti ti-clock"></i>Clock</a>
+  <a href="/converter"><i class="ti ti-arrows-exchange"></i>Convert</a>
+  <a href="/time-difference-calculator"><i class="ti ti-arrows-left-right"></i>Difference</a>
+  <a href="/holiday/"><i class="ti ti-calendar-event"></i>Holidays</a>
+  <a href="/location/" class="on"><i class="ti ti-map-pin"></i>Places</a>
+</nav>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-col footer-brand">
-        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">World<em>Clock</em></span></a>
+        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">Timezone<em>Buddy</em></span></a>
         <p class="footer-tagline">Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Tools</h4>
-        <a href="/">World Clock</a><a href="/converter.html">Timezone Converter</a>
-        <a href="/converter.html#meeting">Meeting Planner</a><a href="/sunmoon.html">Sun &amp; Moon</a>
-        <a href="/weather">Weather</a><a href="/tools.html">Time Tools</a>
+        <a href="/world-clock/">World Clock</a>
+        <a href="/converter">Timezone Converter</a>
+        <a href="/converter#meeting">Meeting Planner</a>
+        <a href="/sunmoon">Sun &amp; Moon</a>
+        <a href="/weather">Weather</a>
+        <a href="/tools">Time Tools</a>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Locations</h4>
-        <a href="/location/">Browse All Countries</a><a href="/location/india/">India</a>
-        <a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a>
-        <a href="/location/china/">China</a><a href="/location/japan/">Japan</a>
+        <a href="/location/">Browse All Countries</a>
+        <a href="/location/india/">India</a>
+        <a href="/location/united-states/">United States</a>
+        <a href="/location/united-kingdom/">United Kingdom</a>
+        <a href="/location/china/">China</a>
+        <a href="/location/japan/">Japan</a>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Company</h4>
-        <a href="/about.html">About Us</a><a href="/contact.html">Contact Us</a>
-        <a href="/blog/">Blog</a><a href="/privacy-policy.html">Privacy Policy</a>
-        <a href="/terms.html">Terms of Service</a>
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact Us</a>
+        <a href="/blog/">Blog</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
+      <span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
       <div class="footer-bottom-links">
-        <a href="/privacy-policy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a>
+        <a href="/privacy-policy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/contact">Contact</a>
       </div>
     </div>
   </div>
 </footer>
-
-<script src="/util.js?v=2"></script>
+<script src="/nav.js?v=4"></script>
+<script>window.CT_HOLIDAYS=[["2026-12-25","Christmas Day",0,0],["2026-12-26","The first weekday after Christmas Day",0,0],["2027-01-01","New Year's Day",0,0],["2027-02-06","Chinese New Year",0,0],["2027-03-29","Easter Monday",0,0],["2027-04-05","Tomb-Sweeping Day",0,0],["2027-05-01","Labour Day",0,0],["2027-05-13","The Buddha's Birthday",0,0],["2027-06-09","Dragon Boat Festival",0,0],["2027-07-01","Hong Kong S.A.R. Establishment Day",0,0],["2027-09-16","The Day following Mid-Autumn Festival",0,0],["2027-10-01","National Day",0,0],["2027-10-08","Double Ninth Festival",0,0],["2027-12-25","Christmas Day",0,0],["2027-12-27","The first weekday after Christmas Day",0,0],["2028-01-01","New Year's Day",0,0],["2028-01-26","Chinese New Year",0,0],["2028-04-04","Tomb-Sweeping Day",0,0],["2028-04-14","Good Friday",0,0],["2028-04-17","Easter Monday",0,0],["2028-05-01","Labour Day",0,0],["2028-05-02","The Buddha's Birthday",0,0],["2028-05-28","Dragon Boat Festival",0,0],["2028-07-01","Hong Kong S.A.R. Establishment Day",0,0],["2028-10-01","National Day",0,0],["2028-10-04","The Day following Mid-Autumn Festival",0,0],["2028-10-26","Double Ninth Festival",0,0],["2028-12-25","Christmas Day",0,0],["2028-12-26","The first weekday after Christmas Day",0,0]];</script>
+<script src="/location/city.js?v=1"></script>
 <script src="/pwa-install.js" defer></script>
-<script>boot();</script>
-<script>
-function tickAllClocks(){var now=new Date();var is24h=(window.WC&&window.WC.is24h)||false;
-document.querySelectorAll('[data-tz]').forEach(function(el){var tz=el.getAttribute('data-tz');try{el.textContent=now.toLocaleTimeString('en-US',{timeZone:tz,hour12:!is24h,hour:'2-digit',minute:'2-digit',second:el.classList.contains('loc-live-time')||el.classList.contains('tzb-clock')?'2-digit':undefined});}catch(e){el.textContent='--:--';}});
-document.querySelectorAll('[data-tz-date]').forEach(function(el){var tz=el.getAttribute('data-tz-date');try{el.textContent=now.toLocaleDateString('en-US',{timeZone:tz,weekday:'long',year:'numeric',month:'long',day:'numeric'});}catch(e){el.textContent='';}});}
-tickAllClocks();setInterval(tickAllClocks,1000);
-</script>
-<script src="/location.js?v=2"></script>
-<script src="/tzb-weather.js?v=1" defer></script>
-<!-- nav_inject_v2 -->
-<script src="/nav.js?v=3"></script>
 </body>
 </html>

@@ -1,0 +1,69 @@
+@seoul
+region: Seoul Special City
+area: 605 km²
+intro: Five royal palaces sit among glass towers, night markets and mountain trails. South Korea's capital rarely sleeps, and winters are properly cold.
+months: CCFBBFRRBBFC
+best: April to May and September to October
+why: Spring blossom and autumn foliage come with dry, comfortable days.
+hot: August
+cold: January
+wet: Late June to August
+air: Incheon (ICN) for most international flights and Gimpo (GMP) closer in
+move: The subway is excellent and signed in English. A T-money card works on trains, buses and many taxis.
+stay: Myeongdong, Hongdae, Insadong, Gangnam and Itaewon
+eat: Korean barbecue, bibimbap, tteokbokki, naengmyeon and gwangjang market pancakes
+p Gyeongbokgung | Jongno-gu | Royal palace | | The largest Joseon palace, first built in 1395, with mountains behind its throne hall. A guard-changing ceremony takes place at the main gate, and many visitors wear hanbok.
+p Changdeokgung | Jongno-gu | UNESCO site | | The best-preserved of the palaces, laid out to follow the hillside. Its Secret Garden, a wooded royal retreat with pavilions and ponds, is entered on a separate timed ticket.
+p Bukchon Hanok Village | Jongno-gu | Historic quarter | Bukchon Hanok Village | Hundreds of traditional tiled houses climb the slope between two palaces. People still live here, visiting hours apply on some streets, and keeping your voice down matters.
+p N Seoul Tower | Namsan | Tower | | A 236-metre tower on Namsan mountain with wide city views. Walk up or take the cable car, and see the fences covered in lovers' padlocks.
+p Dongdaemun Design Plaza | Jung-gu | Modern architecture | | Zaha Hadid's silver curves house design exhibitions and fashion events. The surrounding wholesale clothing malls keep trading deep into the night.
+p Lotte World Tower | Songpa-gu | Skyscraper | | South Korea's tallest building, at 555 metres, has a glass-floored observation deck. Seokchon Lake at its foot is one of the city's best cherry blossom walks.
+q Can I visit the DMZ from Seoul? | Yes. Half-day and full-day tours leave Seoul most mornings and visit sites such as Dora Observatory and an infiltration tunnel. Bring your passport. The Joint Security Area at Panmunjom has its own rules and is often suspended, so check what is included before booking.
+q When is cherry blossom season in Seoul? | Blossoms usually open in the first week of April and peak for about a week. Yeouido, Seokchon Lake and Namsan are the best-known spots. The exact dates move with the weather each spring, so watch the forecasts published from early March.
+q Does Seoul use the same time as Tokyo? | Yes. Korea Standard Time and Japan Standard Time are both UTC+9, and neither country uses daylight saving. You can fly between Seoul and Tokyo without changing your watch. The sun rises and sets later by the clock in Seoul because it lies further west.
+
+@busan
+region: Busan Metropolitan City
+area: 770 km²
+intro: South Korea's second city is all beaches, hillside villages and seafood markets. The sea keeps it milder than Seoul in both summer and winter.
+months: FFFBBFRRBBFF
+best: April to May and September to October
+why: Sea breezes are mild and skies clear, away from the packed August beach season.
+hot: August
+cold: January
+wet: June to August, with typhoons possible until September
+air: Gimhae International (PUS)
+move: The metro links the port, Seomyeon and Haeundae. KTX trains reach Seoul in about two and a half hours.
+stay: Haeundae, Gwangalli, Seomyeon and Nampo-dong
+eat: Dwaeji gukbap, milmyeon noodles, fresh raw fish, eomuk and ssiat hotteok
+p Haeundae Beach | Haeundae-gu | Beach | | South Korea's most famous beach, a 1.5 km curve backed by towers. July and August are crammed, while spring and autumn are ideal for a coastal walk.
+p Gamcheon Culture Village | Saha-gu | Hillside village | | Pastel houses stacked up a steep hill, first settled by refugees in the 1950s. Murals and small galleries fill the alleys. Residents still live here, so be considerate.
+p Haedong Yonggungsa | Gijang | Buddhist temple | Haedong Yonggungsa | A rare seaside temple set on rocks above the waves, founded in the 14th century. Sunrise is the finest time, and Lunar New Year brings big crowds.
+p Jagalchi Market | Jung-gu | Fish market | | Korea's largest seafood market, long run by women known as Jagalchi ajumma. Choose your fish on the ground floor and have it prepared upstairs.
+p Gwangan Bridge | Suyeong-gu | Bridge | | A two-deck suspension bridge that lights up nightly across Gwangalli Beach. Cafés along the sand have front-row views, and a drone show usually runs on Saturday evenings.
+p Beomeosa | Geumjeong-gu | Buddhist temple | Beomeosa | A mountain temple founded in 678 on the slopes of Geumjeongsan. Trails lead on to the old fortress walls, and wisteria blooms close by in May.
+q Is Busan better than Seoul? | They suit different trips. Seoul has the palaces, museums and nightlife, while Busan has beaches, seafood and a slower pace. With five days or more, do both, since the KTX links them in about two and a half hours. In high summer, Busan is usually cooler.
+q When can you swim at Haeundae Beach? | The official swimming season, with lifeguards on duty, generally runs from June or July until the end of August or into September. Exact dates are announced each year. Outside that window the beach stays open for walking, and surfers prefer nearby Songjeong.
+q How many days do you need in Busan? | Two full days cover the essentials. Spend one around Gamcheon, Jagalchi Market and Nampo-dong, and the other on the east coast at Haedong Yonggungsa, Haeundae and Gwangalli. A third day allows for Beomeosa temple and a hike, or a trip to historic Gyeongju.
+
+@incheon
+region: Incheon Metropolitan City
+intro: Best known for its airport, Incheon also has Korea's original Chinatown, a futuristic canal district and ferry links to quiet islands.
+months: CCFBBFRRBBFC
+best: April to May and September to October
+why: Island ferries run reliably and it is pleasant along the waterfront.
+hot: August
+cold: January
+wet: Late June to August
+air: Incheon International (ICN), on Yeongjongdo island
+move: The AREX train links the airport with Seoul, and Incheon Subway covers Songdo and the centre. Line 1 runs from Seoul to the old port.
+stay: Songdo, Yeongjongdo, Bupyeong and the old port area
+eat: Jajangmyeon, which was invented here, dakgangjeong at Sinpo Market and grilled clams
+p Incheon Chinatown | Jung-gu | Historic district | Incheon Chinatown | Korea's first official Chinatown grew up after the port opened in 1883. Black bean noodles were created here, and Songwol-dong's fairy tale murals are close by.
+p Songdo Central Park | Songdo | Park | Songdo International Business District | A seawater canal with boats, deer and hanok-style buildings runs between glass towers. The whole district was built on reclaimed land from the early 2000s.
+p Wolmido | Jung-gu | Seafront | Wolmido | A former island with a seafront promenade, amusement rides and seafood restaurants. A monorail loops around it from Incheon Station, and sunsets are excellent.
+p Ganghwa Island | Ganghwa-gun | Island | Ganghwa Island | A large island of Bronze Age dolmens, fortresses and temples, linked by bridge. The dolmens belong to a UNESCO listing. It makes a rewarding full day trip.
+p Eurwangni Beach | Yeongjongdo | Beach | Yeongjongdo | A sandy west-facing beach within a short taxi or bus ride of the airport. It is a good use of a long layover, particularly around sunset.
+q What can I do on a layover at Incheon Airport? | With five hours or more you can leave the airport, subject to entry rules. Eurwangni Beach is close, Chinatown and Wolmido take about an hour to reach, and central Seoul is roughly 45 to 60 minutes by AREX train. The airport also runs transit tours.
+q How do I get from Incheon Airport to Seoul? | The AREX express train runs non-stop to Seoul Station in about 45 minutes, and the all-stop train takes around an hour with more useful stations. Airport buses serve hotels directly. After midnight, choices shrink to a few night buses and taxis.
+q Is Incheon part of Seoul? | No. Incheon is a separate metropolitan city of about three million people on the coast west of Seoul. It is linked by subway and shares the same time zone, so many people commute between the two, and visitors often pass through without realising it.

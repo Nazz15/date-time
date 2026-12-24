@@ -2,11 +2,12 @@
 # Brazil events — shown on /location/brazil/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (Brasília time, 24h) | photo | link
+#   start | end | name | category | place | start time (Brasília time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. sao-paulo. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
@@ -15,5 +16,6 @@
 #
 # Dates come from your own /events/ pages. Last checked: 24 Dec 2026
 
-2027-06-24 | 2027-07-25 | FIFA Women’s World Cup | Sport | Cities across Brazil |  | /events/img/thumbs/womens-world-cup.webp | /events/womens-world-cup/
-2027-11-06 | 2027-11-07 | F1 São Paulo Grand Prix | Sport | Interlagos, São Paulo |  | /events/img/thumbs/formula-1.webp | /events/formula-1/
+2027-02-05 | 2027-02-09 | Rio Carnival | Culture | Sambadrome and across Rio | | | https://visit.rio/en/ | rio-de-janeiro
+2027-06-24 | 2027-07-25 | FIFA Women’s World Cup | Sport | Cities across Brazil |  | /events/img/thumbs/womens-world-cup.webp | /events/womens-world-cup/ | rio-de-janeiro,sao-paulo,brasilia,salvador
+2027-11-06 | 2027-11-07 | F1 São Paulo Grand Prix | Sport | Interlagos, São Paulo |  | /events/img/thumbs/formula-1.webp | /events/formula-1/ | sao-paulo

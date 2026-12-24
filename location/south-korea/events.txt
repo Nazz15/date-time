@@ -2,11 +2,12 @@
 # South Korea events — shown on /location/south-korea/
 # ============================================================
 # One event per line:
-#   start | end | name | category | place | start time (South Korea time, 24h) | photo | link
+#   start | end | name | category | place | start time (South Korea time, 24h) | photo | link | cities
 #
 # - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
 # - category: Cricket, Sport, Culture, Music, Exhibition
 # - Leave the time or photo blank if you don't have it.
+# - cities (optional): city page folders that should also show it, e.g. seoul. Use commas for several.
 # - Finished events disappear by themselves. The page shows the next four.
 # - With no upcoming events the whole section is hidden.
 # - Add an event only when its dates are officially confirmed.
