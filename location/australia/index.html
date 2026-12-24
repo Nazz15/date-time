@@ -1,144 +1,261 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>(function(){var s=localStorage.getItem('wc_theme');var d=s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');})();</script>
+<script>(function(){try{var s=localStorage.getItem('wc_theme');}catch(e){}var d=s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');})();</script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>Time in Australia | TimezoneBudy</title>
-<meta name="description" content="Local time, cities, currency and dial code for Australia. Oceania.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Current Time in Australia: Every Time Zone Live | TimezoneBudy</title>
+<meta name="description" content="Live local time in Australia across every time zone, weather in Sydney, Melbourne, Brisbane, holidays, places to visit, and time difference with other countries.">
 <link rel="canonical" href="https://timezonebudy.com/location/australia/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Current Time in Australia: Every Time Zone Live | TimezoneBudy">
+<meta property="og:description" content="Live local time in Australia across every time zone, weather in Sydney, Melbourne, Brisbane, holidays, places to visit, and time difference with other countries.">
+<meta property="og:url" content="https://timezonebudy.com/location/australia/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=1200&amp;h=630&amp;q=70&amp;auto=format&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" as="image" imagesrcset="https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=480&amp;q=65&amp;auto=format&amp;fit=crop 480w, https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=860&amp;q=70&amp;auto=format&amp;fit=crop 860w, https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=1400&amp;q=65&amp;auto=format&amp;fit=crop 1400w" imagesizes="(max-width:640px) 62vw, 60vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="/main.css?v=2">
-<link rel="stylesheet" href="/location.css?v=2">
-<link rel="stylesheet" href="/locationnew.css?v=1">
-<link rel="stylesheet" href="/footer.css?v=2">
+<link rel="stylesheet" href="/main.css?v=3">
+<link rel="stylesheet" href="/footer.css?v=3">
+<link rel="stylesheet" href="/pwa.css?v=2">
+<link rel="stylesheet" href="/location/country.css?v=2">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0d2240">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="TimezoneBudy">
-<link rel="stylesheet" href="/pwa.css?v=2">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://timezonebudy.com/"}, {"@type": "ListItem", "position": 2, "name": "Locations", "item": "https://timezonebudy.com/location/"}, {"@type": "ListItem", "position": 3, "name": "Australia", "item": "https://timezonebudy.com/location/australia/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What time zones does Australia use?", "acceptedAnswer": {"@type": "Answer", "text": "Australia has three standard zones: Eastern (UTC+10:00), Central (UTC+09:30) and Western (UTC+08:00). In summer there are five, because only some states change their clocks."}}, {"@type": "Question", "name": "Does Australia use daylight saving time?", "acceptedAnswer": {"@type": "Answer", "text": "Some states do. New South Wales, Victoria, Tasmania, South Australia and the ACT move clocks forward from October to April. Queensland, Western Australia and the Northern Territory do not."}}, {"@type": "Question", "name": "What is the best time to visit Australia?", "acceptedAnswer": {"@type": "Answer", "text": "March, April, and September to November. Spring and autumn are comfortable in the south. The tropical north is best from May to October, when it is dry. Seasons are the reverse of Europe’s."}}, {"@type": "Question", "name": "How many public holidays does Australia have?", "acceptedAnswer": {"@type": "Answer", "text": "The Australia holiday calendar lists 7 nationwide public holidays in 2026 and 9 in 2027. Some regions add their own days."}}, {"@type": "Question", "name": "What is the country code for Australia?", "acceptedAnswer": {"@type": "Answer", "text": "The dialling code for Australia is +61. From abroad, dial your exit code (or +), then 61, then the local number without the leading zero."}}]}</script>
 </head>
 <body>
+<div id="tzb-nav-mount" style="height:65px"></div>
+<main class="cp-page" data-tz="Australia/Sydney" data-abbr='{"Australia/Adelaide":{"570":"ACST","630":"ACDT"},"Australia/Brisbane":{"x":"AEST"},"Australia/Darwin":{"x":"ACST"},"Australia/Perth":{"x":"AWST"},"Australia/Sydney":{"600":"AEST","660":"AEDT"}}' data-place="Sydney" data-dir="/location/australia/" data-holiday="/holiday/australia/" data-events>
 
-<nav class="topnav" aria-label="Main navigation">
-  <div class="topnav-inner">
-    <a class="logo" href="/"><span>🌍</span><span class="logo-name">World<em>Clock</em></span></a>
-    <div class="nav-tabs" role="tablist">
-      <a class="nav-tab" href="/"><i class="ti ti-clock"></i> <span>World Clock</span></a>
-      <a class="nav-tab" href="/converter.html"><i class="ti ti-arrows-exchange"></i> <span>Converter</span></a>
-      <a class="nav-tab" href="/sunmoon.html"><i class="ti ti-sun"></i> <span>Sun &amp; Moon</span></a>
-      <a class="nav-tab" href="/weather"><i class="ti ti-cloud"></i> <span>Weather</span></a>
-      <a class="nav-tab" href="/time-difference-calculator"><i class="ti ti-chart-bar"></i> <span>Time Difference</span></a>
-      <a class="nav-tab" href="/tools.html"><i class="ti ti-tool"></i> <span>Tools</span></a>
-      <a class="nav-tab" href="/location/"><i class="ti ti-map-pin"></i> <span>Locations</span></a>
-    </div>
-    <div class="nav-utc"><span class="utc-l">UTC</span><span class="utc-v" id="utc-val">--:--:--</span></div>
-    <div class="nav-btns">
-      <button class="nav-btn" id="fmt-btn" onclick="toggle24h()">AM/PM</button>
-      <button class="nav-btn" id="theme-btn" onclick="toggleTheme()">🌙</button>
-    </div>
+<section class="cp-hero">
+ <div class="cp-hero-img"><img src="https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=860&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=480&amp;q=65&amp;auto=format&amp;fit=crop 480w, https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=860&amp;q=70&amp;auto=format&amp;fit=crop 860w, https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=1400&amp;q=65&amp;auto=format&amp;fit=crop 1400w" sizes="(max-width:640px) 62vw, 60vw" alt="Sydney Opera House at sunset" width="860" height="645" fetchpriority="high" style="object-position:50% 70%"></div>
+ <div class="cp-w"><div class="cp-hero-in">
+  <nav class="cp-crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/location/">Locations</a> › Australia</nav>
+  <h1><span class="fi fi-au" aria-hidden="true"></span>Current Time in Australia</h1>
+  <p class="cp-lede">Three standard zones, plus summer time in some states. Pick one to see its live time.</p>
+  <div class="cp-clock">
+   <time class="cp-time cp-num" id="cpTime">--:--:--</time>
+   <div class="cp-date"><span id="cpDate">&nbsp;</span><span class="cp-pill"><i class="ti ti-clock" aria-hidden="true"></i><span id="cpZone">AEDT – UTC+11:00</span></span></div>
+   <div class="cp-zones" role="group" aria-label="Time zones"><button type="button" data-z="Australia/Sydney" data-p="Sydney" aria-pressed="true">Eastern (NSW, VIC, TAS)<b class="cp-num" data-clock="Australia/Sydney">--:--</b></button><button type="button" data-z="Australia/Brisbane" data-p="Brisbane" aria-pressed="false">Queensland<b class="cp-num" data-clock="Australia/Brisbane">--:--</b></button><button type="button" data-z="Australia/Adelaide" data-p="Adelaide" aria-pressed="false">South Australia<b class="cp-num" data-clock="Australia/Adelaide">--:--</b></button><button type="button" data-z="Australia/Darwin" data-p="Darwin" aria-pressed="false">Northern Territory<b class="cp-num" data-clock="Australia/Darwin">--:--</b></button><button type="button" data-z="Australia/Perth" data-p="Perth" aria-pressed="false">Western Australia<b class="cp-num" data-clock="Australia/Perth">--:--</b></button></div>
   </div>
-</nav>
+  <div class="cp-cta"><a class="cp-btn pri" href="/time-difference-calculator?from=Sydney"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></div>
+  <p class="cp-you" id="cpYou"></p>
+ </div></div>
+</section>
 
-<main class="wrap tzb-loc">
-  <section class="tzb-hero tzb-hero-country">
-    <img class="tzb-hero-bg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Australia skyline" loading="eager" referrerpolicy="no-referrer" onerror="this.style.display='none'">
-    <div class="tzb-hero-in">
-      <div class="tzb-hero-main">
-        <nav class="tzb-crumb"><a href="/location/">Locations</a> › <span>Australia</span></nav>
-        <span class="fi fi-au" style="width:40px;height:28px;border-radius:2px;display:inline-block;background-size:cover;flex-shrink:0" aria-hidden="true"></span>
-        <div class="tzb-eyebrow">Time &amp; Location Info</div>
-        <h1 class="tzb-city">Australia</h1>
-        <div class="tzb-tzline">Oceania · Primary offset UTC+10:00</div>
-      </div>
-    </div>
+<div class="cp-w cp-stack">
+
+ <div class="cp-two cp-first">
+  <section class="cp-box" aria-labelledby="h-glance">
+   <div class="cp-h"><i class="ti ti-flag" aria-hidden="true"></i><h2 id="h-glance">Australia at a Glance</h2></div>
+   <dl class="cp-facts">
+    <div><i class="ti ti-building-monument" aria-hidden="true"></i><dt>Capital</dt><dd>Canberra</dd></div>
+    <div><i class="ti ti-clock" aria-hidden="true"></i><dt>Time zone</dt><dd>3 standard zones, 5 in summer</dd></div>
+    <div><i class="ti ti-cash" aria-hidden="true"></i><dt>Currency</dt><dd>Australian Dollar ($, AUD)</dd></div>
+    <div><i class="ti ti-users" aria-hidden="true"></i><dt>Population</dt><dd>About 27 million</dd></div>
+    <div><i class="ti ti-phone" aria-hidden="true"></i><dt>Dialling code</dt><dd>+61</dd></div>
+    <div><i class="ti ti-world" aria-hidden="true"></i><dt>Continent</dt><dd>Oceania</dd></div>
+    <div><i class="ti ti-dimensions" aria-hidden="true"></i><dt>Area</dt><dd>7.69 million km²</dd></div>
+    <div><i class="ti ti-language" aria-hidden="true"></i><dt>Languages</dt><dd>English (most spoken)</dd></div>
+   </dl>
   </section>
-
-  <section class="tzb-section"><div class="tzb-card tzb-info-grid"><div class="tzb-info-cell"><div class="k">CAPITAL</div><div class="v">Canberra</div></div><div class="tzb-info-cell"><div class="k">UTC OFFSET</div><div class="v">UTC+10:00</div></div><div class="tzb-info-cell"><div class="k">CURRENCY</div><div class="v">$ AUD</div></div><div class="tzb-info-cell"><div class="k">CURRENCY NAME</div><div class="v">Australian Dollar</div></div><div class="tzb-info-cell"><div class="k">LANGUAGE</div><div class="v">English</div></div><div class="tzb-info-cell"><div class="k">DIAL CODE</div><div class="v">+61</div></div></div></section>
-
-  <section class="tzb-section">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">📍</span>Cities in Australia</h2>
-      <div class="tzb-nearby tzb-nearby-country"><a class="tzb-ncard" href="/location/australia/sydney/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Sydney cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Sydney</div><div class="tm" data-tz="Australia/Sydney">--:--</div></div></a><a class="tzb-ncard" href="/location/australia/melbourne/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Melbourne cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Melbourne</div><div class="tm" data-tz="Australia/Melbourne">--:--</div></div></a><a class="tzb-ncard" href="/location/australia/brisbane/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Brisbane cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Brisbane</div><div class="tm" data-tz="Australia/Brisbane">--:--</div></div></a><a class="tzb-ncard" href="/location/australia/perth/"><div class="img"><img class="tzb-cimg" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Perth cityscape" loading="lazy" referrerpolicy="no-referrer"></div><div class="body"><div class="nm">Perth</div><div class="tm" data-tz="Australia/Perth">--:--</div></div></a></div>
-    </div>
+  <section class="cp-box cp-cbox" aria-labelledby="h-cities">
+   <div class="cp-h"><i class="ti ti-map-pin" aria-hidden="true"></i><h2 id="h-cities">Popular Cities</h2><a class="cp-all" href="/location/">View all cities <i class="ti ti-arrow-right" aria-hidden="true"></i></a></div>
+   <div class="cp-cities" data-n="4">
+    <a class="cp-city" href="/location/australia/sydney/" data-id="sydney" data-lat="-33.8688" data-lon="151.2093">
+     <div class="cp-ph"><img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800&amp;h=480&amp;q=60&amp;auto=format&amp;fit=crop 800w" sizes="400px" alt="Ferries on Sydney Harbour" width="400" height="240" loading="lazy"></div>
+     <div class="cp-city-b"><b>Sydney</b><span class="cp-num" data-clock="Australia/Sydney">--:--</span><span class="cp-wx cp-num" data-wx="sydney"></span></div>
+    </a>
+    <a class="cp-city" href="/location/australia/melbourne/" data-id="melbourne" data-lat="-37.8136" data-lon="144.9631">
+     <div class="cp-ph"><img src="https://images.unsplash.com/photo-1514395462725-fb4566210144?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1514395462725-fb4566210144?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1514395462725-fb4566210144?w=800&amp;h=480&amp;q=60&amp;auto=format&amp;fit=crop 800w" sizes="400px" alt="Flinders Street Station, Melbourne" width="400" height="240" loading="lazy"></div>
+     <div class="cp-city-b"><b>Melbourne</b><span class="cp-num" data-clock="Australia/Melbourne">--:--</span><span class="cp-wx cp-num" data-wx="melbourne"></span></div>
+    </a>
+    <a class="cp-city" href="/location/australia/brisbane/" data-id="brisbane" data-lat="-27.4698" data-lon="153.0251">
+     <div class="cp-ph"><img src="https://images.unsplash.com/photo-1566734904496-9309bb1798ae?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1566734904496-9309bb1798ae?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1566734904496-9309bb1798ae?w=800&amp;h=480&amp;q=60&amp;auto=format&amp;fit=crop 800w" sizes="400px" alt="Brisbane city skyline" width="400" height="240" loading="lazy"></div>
+     <div class="cp-city-b"><b>Brisbane</b><span class="cp-num" data-clock="Australia/Brisbane">--:--</span><span class="cp-wx cp-num" data-wx="brisbane"></span></div>
+    </a>
+    <a class="cp-city" href="/location/australia/perth/" data-id="perth" data-lat="-31.9505" data-lon="115.8605">
+     <div class="cp-ph"><img src="https://images.unsplash.com/photo-1524586410818-196d249560e4?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1524586410818-196d249560e4?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1524586410818-196d249560e4?w=800&amp;h=480&amp;q=60&amp;auto=format&amp;fit=crop 800w" sizes="400px" alt="Perth skyline over the Swan River" width="400" height="240" loading="lazy"></div>
+     <div class="cp-city-b"><b>Perth</b><span class="cp-num" data-clock="Australia/Perth">--:--</span><span class="cp-wx cp-num" data-wx="perth"></span></div>
+    </a>
+   </div>
   </section>
+ </div>
 
-  <section class="tzb-section tzb-two">
-    <div class="tzb-card card-pad">
-      <h2 class="tzb-stitle"><span class="i">🌏</span>More Countries in Oceania</h2>
-      <div class="tzb-chips"></div>
-    </div>
-    <div class="tzb-card card-pad seo-sec">
-      <h2 class="tzb-stitle"><span class="i">ℹ️</span>About Australia</h2>
-      <p>Australia is in Oceania and uses Australian Dollar (AUD) with English widely spoken. Browse any city above for live local time, weather, and sun &amp; moon details.</p>
-    </div>
-  </section>
+ <section class="cp-box" aria-labelledby="h-places">
+  <div class="cp-h"><i class="ti ti-photo" aria-hidden="true"></i><h2 id="h-places">Popular Places to Visit in Australia</h2></div>
+  <div class="cp-places" data-n="4">
+   <article class="cp-place" data-lat="-33.8568" data-lon="151.2153" data-best="September to November, March to May" data-about="Take a tour or see a show, then walk through the Royal Botanic Garden for the classic view." data-city="/location/australia/sydney/" data-cityname="Sydney" data-map="Sydney Opera House">
+    <div class="cp-ph"><img src="https://images.unsplash.com/photo-1549180030-48bf079fb38a?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1549180030-48bf079fb38a?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1549180030-48bf079fb38a?w=800&amp;h=480&amp;q=60&amp;auto=format&amp;fit=crop 800w" sizes="400px" alt="Sydney Opera House, New South Wales" width="400" height="240" loading="lazy"></div>
+    <div class="cp-place-b"><h3>Sydney Opera House</h3><span class="rg">New South Wales</span><p>Sails on the harbour</p><button type="button" aria-label="Explore Sydney Opera House">Explore <i class="ti ti-arrow-right" aria-hidden="true"></i></button></div>
+   </article>
+   <article class="cp-place" data-lat="-25.3444" data-lon="131.0369" data-best="May to September" data-about="A sacred site of the Anangu people. Climbing is not allowed, but the base walk and sunset views are superb." data-city="/location/australia/sydney/" data-cityname="Sydney" data-map="Uluru">
+    <div class="cp-ph"><img src="https://images.unsplash.com/photo-1529108190281-9a4f620bc2d8?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1529108190281-9a4f620bc2d8?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1529108190281-9a4f620bc2d8?w=800&amp;h=480&amp;q=60&amp;auto=format&amp;fit=crop 800w" sizes="400px" alt="Uluru, Northern Territory" width="400" height="240" loading="lazy"></div>
+    <div class="cp-place-b"><h3>Uluru</h3><span class="rg">Northern Territory</span><p>A sacred red rock in the desert</p><button type="button" aria-label="Explore Uluru">Explore <i class="ti ti-arrow-right" aria-hidden="true"></i></button></div>
+   </article>
+   <article class="cp-place" data-lat="-38.6621" data-lon="143.1051" data-best="December to March" data-about="Limestone stacks stand off the coast about four hours from Melbourne by road." data-city="/location/australia/melbourne/" data-cityname="Melbourne" data-map="Twelve Apostles Victoria">
+    <div class="cp-ph"><img src="https://images.unsplash.com/photo-1516941064643-74aacd84843c?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1516941064643-74aacd84843c?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1516941064643-74aacd84843c?w=800&amp;h=480&amp;q=60&amp;auto=format&amp;fit=crop 800w" sizes="400px" alt="Twelve Apostles, Victoria" width="400" height="240" loading="lazy"></div>
+    <div class="cp-place-b"><h3>Twelve Apostles</h3><span class="rg">Victoria</span><p>Sea stacks on the Great Ocean Road</p><button type="button" aria-label="Explore Twelve Apostles">Explore <i class="ti ti-arrow-right" aria-hidden="true"></i></button></div>
+   </article>
+   <article class="cp-place" data-lat="-31.9583" data-lon="115.8569" data-best="September to November, March to May" data-about="Ferries, cafés and a striking footbridge on the Swan River." data-city="/location/australia/perth/" data-cityname="Perth" data-map="Elizabeth Quay Perth">
+    <div class="cp-ph"><img src="https://images.unsplash.com/photo-1645628335775-ff8f6938158f?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1645628335775-ff8f6938158f?w=400&amp;h=240&amp;q=70&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1645628335775-ff8f6938158f?w=800&amp;h=480&amp;q=60&amp;auto=format&amp;fit=crop 800w" sizes="400px" alt="Elizabeth Quay, Perth" width="400" height="240" loading="lazy"></div>
+    <div class="cp-place-b"><h3>Elizabeth Quay</h3><span class="rg">Perth</span><p>Riverside dining and city views</p><button type="button" aria-label="Explore Elizabeth Quay">Explore <i class="ti ti-arrow-right" aria-hidden="true"></i></button></div>
+   </article>
+  </div>
+ </section>
 
-  <section class="tzb-section">
-    <div class="tzb-cta">
-      <h3>🌐 Explore More Locations Worldwide</h3>
-      <p>Find current time, weather, and more for any city around the world.</p>
-      <form class="tzb-search" role="search" onsubmit="return false">
-        <input placeholder="Search for a city, country or time zone...">
-        <button type="submit" aria-label="Search">🔍</button>
-      </form>
-    </div>
+ <div class="cp-two cp-pair">
+  <section class="cp-box y" aria-labelledby="h-hol">
+   <div class="cp-h"><i class="ti ti-calendar-event" aria-hidden="true"></i><h2 id="h-hol">Upcoming Holidays in Australia</h2><a class="cp-all" href="/holiday/australia/">View all holidays <i class="ti ti-arrow-right" aria-hidden="true"></i></a></div>
+   <div class="cp-seg cp-filter" id="cpHolF" role="group" aria-label="Holiday type"><button type="button" data-k="N" aria-pressed="true">National</button><button type="button" data-k="R" aria-pressed="false">Regional</button></div>
+   <ul class="cp-rows" id="cpHol">
+    <li><a class="cp-row cp-hol" href="/holiday/australia/#2026-12-25"><span class="cp-d"><b>25</b><small>Dec</small></span><span><strong>Christmas Day</strong><span class="mt">Friday · 2026</span></span><span class="cp-tag N">National</span></a></li>
+    <li><a class="cp-row cp-hol" href="/holiday/australia/#2026-12-26"><span class="cp-d"><b>26</b><small>Dec</small></span><span><strong>Boxing Day</strong><span class="mt">Saturday · 2026</span></span><span class="cp-tag N">National</span></a></li>
+    <li><a class="cp-row cp-hol" href="/holiday/australia/#2027-01-01"><span class="cp-d"><b>1</b><small>Jan</small></span><span><strong>New Year&#x27;s Day</strong><span class="mt">Friday · 2027</span></span><span class="cp-tag N">National</span></a></li>
+    <li><a class="cp-row cp-hol" href="/holiday/australia/#2027-01-26"><span class="cp-d"><b>26</b><small>Jan</small></span><span><strong>Australia Day</strong><span class="mt">Tuesday · 2027</span></span><span class="cp-tag N">National</span></a></li>
+   </ul>
   </section>
+  <section class="cp-box v" id="cpEvBox" aria-labelledby="h-ev">
+   <div class="cp-h"><i class="ti ti-ticket" aria-hidden="true"></i><h2 id="h-ev">Upcoming Events in Australia</h2><a class="cp-all" href="/events/">View all events <i class="ti ti-arrow-right" aria-hidden="true"></i></a></div>
+   <ul class="cp-rows" id="cpEv">
+    <li data-end="2027-01-31"><a class="cp-row cp-ev" href="/events/australian-open/"><span class="cp-ph"><img src="/events/img/thumbs/australian-open.webp" alt="" width="84" height="60" loading="lazy"></span><span><strong>Australian Open</strong><span class="mt"><b>11–31 Jan 2027</b></span><span class="mt">Sport · Melbourne Park</span></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+    <li data-end="2027-04-04"><a class="cp-row cp-ev" href="/events/formula-1/"><span class="cp-ph"><img src="/events/img/thumbs/formula-1.webp" alt="" width="84" height="60" loading="lazy"></span><span><strong>F1 Australian Grand Prix</strong><span class="mt"><b>3–4 Apr 2027</b></span><span class="mt">Sport · Melbourne</span></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+    <li data-end="2027-11-13"><a class="cp-row cp-ev" href="/events/rugby-world-cup/"><span class="cp-ph"><img src="/events/img/thumbs/rugby-world-cup.webp" alt="" width="84" height="60" loading="lazy"></span><span><strong>Rugby World Cup</strong><span class="mt"><b>1 Oct – 13 Nov 2027</b></span><span class="mt">Sport · Cities across Australia</span></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+   </ul>
+  </section>
+ </div>
+
+ <div class="cp-two">
+  <section class="cp-box s" aria-labelledby="h-wx">
+   <div class="cp-h"><i class="ti ti-cloud" aria-hidden="true"></i><h2 id="h-wx">Weather and Best Time to Visit</h2><div class="cp-seg" id="cpUnit" role="group" aria-label="Temperature unit"><button type="button" data-u="celsius" aria-pressed="true">°C</button><button type="button" data-u="fahrenheit" aria-pressed="false">°F</button></div></div>
+   <div class="cp-wxg" data-n="4">
+    <a class="cp-wxc" href="/location/australia/sydney/"><b>Sydney</b><span data-wxc="sydney" style="display:contents"><i class="ti ti-cloud wx-cloud" aria-hidden="true"></i><small>Loading…</small></span></a>
+    <a class="cp-wxc" href="/location/australia/melbourne/"><b>Melbourne</b><span data-wxc="melbourne" style="display:contents"><i class="ti ti-cloud wx-cloud" aria-hidden="true"></i><small>Loading…</small></span></a>
+    <a class="cp-wxc" href="/location/australia/brisbane/"><b>Brisbane</b><span data-wxc="brisbane" style="display:contents"><i class="ti ti-cloud wx-cloud" aria-hidden="true"></i><small>Loading…</small></span></a>
+    <a class="cp-wxc" href="/location/australia/perth/"><b>Perth</b><span data-wxc="perth" style="display:contents"><i class="ti ti-cloud wx-cloud" aria-hidden="true"></i><small>Loading…</small></span></a>
+   </div>
+   <h3 class="cp-sub">Best time: March, April, and September to November</h3>
+   <p>Spring and autumn are comfortable in the south. The tropical north is best from May to October, when it is dry. Seasons are the reverse of Europe’s.</p>
+   <ol class="cp-months"><li class="h" aria-label="January: hot">J</li><li class="f" aria-label="February: fair">F</li><li class="b" aria-label="March: best">M</li><li class="b" aria-label="April: best">A</li><li class="f" aria-label="May: fair">M</li><li class="f" aria-label="June: fair">J</li><li class="f" aria-label="July: fair">J</li><li class="f" aria-label="August: fair">A</li><li class="b" aria-label="September: best">S</li><li class="b" aria-label="October: best">O</li><li class="b" aria-label="November: best">N</li><li class="f" aria-label="December: fair">D</li></ol>
+   <div class="cp-key"><span style="--k:#A8E0C6">Best</span><span style="--k:#DCE9B8">Fair</span><span style="--k:#FFD08A">Hot</span></div>
+   <div class="cp-links"><a class="cp-btn" href="/weather/"><i class="ti ti-cloud" aria-hidden="true"></i>World Weather</a><a class="cp-btn" href="/sunmoon"><i class="ti ti-sun-moon" aria-hidden="true"></i>Sun &amp; Moon</a></div>
+  </section>
+  <section class="cp-box g" aria-labelledby="h-diff">
+   <div class="cp-h"><i class="ti ti-world" aria-hidden="true"></i><h2 id="h-diff">Australia Time Difference</h2></div>
+   <div class="cp-shift"><div><span><label for="cpSlide" id="cpAtL">Now in Sydney</label><br><output class="cp-num" id="cpAt" for="cpSlide">--:--</output></span><button type="button" id="cpNow" hidden>Back to now</button></div>
+    <input type="range" id="cpSlide" min="0" max="1410" step="30" value="720"></div>
+   <ul class="cp-rows">
+    <li><a class="cp-row cp-tz" data-z="Asia/Kolkata" href="/time-difference-calculator?from=Sydney&amp;to=Delhi"><span class="fi fi-in" aria-hidden="true"></span><span><strong>India</strong><span class="mt">Delhi</span></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="Europe/London" href="/time-difference-calculator?from=Sydney&amp;to=London"><span class="fi fi-gb" aria-hidden="true"></span><span><strong>United Kingdom</strong><span class="mt">London</span></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="America/New_York" href="/time-difference-calculator?from=Sydney&amp;to=New%20York"><span class="fi fi-us" aria-hidden="true"></span><span><strong>United States</strong><span class="mt">New York</span></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="Asia/Dubai" href="/time-difference-calculator?from=Sydney&amp;to=Dubai"><span class="fi fi-ae" aria-hidden="true"></span><span><strong>UAE</strong><span class="mt">Dubai</span></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+    <li><a class="cp-row cp-tz" data-z="Asia/Singapore" href="/time-difference-calculator?from=Sydney&amp;to=Singapore"><span class="fi fi-sg" aria-hidden="true"></span><span><strong>Singapore</strong><span class="mt">Singapore</span></span><span class="t cp-num">--:--</span><span class="df"></span></a></li>
+   </ul>
+   <div class="cp-key"><span style="--k:#16996A">Office hours</span><span style="--k:#E8930C">Awake</span><span style="--k:#8A97AD">Night</span></div>
+   <div class="cp-links"><a class="cp-btn pri" href="/time-difference-calculator?from=Sydney"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Use Time Difference Calculator</a></div>
+  </section>
+ </div>
+
+ <div class="cp-two">
+  <section class="cp-box cp-faq" aria-labelledby="h-faq">
+   <div class="cp-h"><i class="ti ti-help-circle" aria-hidden="true"></i><h2 id="h-faq">Australia Time FAQs</h2></div>
+   <details open><summary>What time zones does Australia use?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Australia has three standard zones: Eastern (UTC+10:00), Central (UTC+09:30) and Western (UTC+08:00). In summer there are five, because only some states change their clocks.</p></details>
+   <details><summary>Does Australia use daylight saving time?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>Some states do. New South Wales, Victoria, Tasmania, South Australia and the ACT move clocks forward from October to April. Queensland, Western Australia and the Northern Territory do not.</p></details>
+   <details><summary>What is the best time to visit Australia?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>March, April, and September to November. Spring and autumn are comfortable in the south. The tropical north is best from May to October, when it is dry. Seasons are the reverse of Europe’s.</p></details>
+   <details><summary>How many public holidays does Australia have?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>The <a href="/holiday/australia/">Australia holiday calendar</a> lists 7 nationwide public holidays in 2026 and 9 in 2027. Some regions add their own days.</p></details>
+   <details><summary>What is the country code for Australia?<i class="ti ti-chevron-down" aria-hidden="true"></i></summary><p>The dialling code for Australia is +61. From abroad, dial your exit code (or +), then 61, then the local number without the leading zero.</p></details>
+  </section>
+  <section class="cp-box" aria-labelledby="h-more">
+   <div class="cp-h"><i class="ti ti-compass" aria-hidden="true"></i><h2 id="h-more">Explore More on TimezoneBudy</h2></div>
+   <nav class="cp-tools" aria-label="Tools">
+    <a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a>
+    <a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a>
+    <a href="/sunmoon"><i class="ti ti-sun-moon" aria-hidden="true"></i>Sun &amp; Moon</a>
+    <a href="/weather/"><i class="ti ti-cloud" aria-hidden="true"></i>Weather</a>
+    <a href="/world-time-map?city=sydney&amp;cc=au"><i class="ti ti-map-2" aria-hidden="true"></i>World Time Map</a>
+    <a href="/holiday/"><i class="ti ti-calendar-event" aria-hidden="true"></i>Holidays</a>
+    <a href="/events/"><i class="ti ti-ticket" aria-hidden="true"></i>Events</a>
+    <a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All Locations</a>
+   </nav>
+   <h3 class="cp-sub" style="margin-bottom:10px">Other countries</h3>
+   <nav class="cp-chips" aria-label="Other countries"><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>United Kingdom</a><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>United States</a><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>India</a><a href="/location/united-arab-emirates/"><span class="fi fi-ae" aria-hidden="true"></span>United Arab Emirates</a><a href="/location/singapore/"><span class="fi fi-sg" aria-hidden="true"></span>Singapore</a><a href="/location/japan/"><span class="fi fi-jp" aria-hidden="true"></span>Japan</a></nav>
+  </section>
+ </div>
+</div>
+
+<dialog class="cp-dlg" id="cpDlg" aria-labelledby="cpDT">
+ <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+ <button type="button" class="cp-dlg-x" aria-label="Close"><i class="ti ti-x" aria-hidden="true"></i></button>
+ <div class="cp-dlg-b"><h2 id="cpDT"></h2><span class="cp-note" id="cpDR"></span><p id="cpDP"></p>
+  <dl><div><dt>Best months</dt><dd id="cpDB"></dd></div><div><dt>Weather now</dt><dd id="cpDW"></dd></div><div><dt>Sunrise – sunset</dt><dd id="cpDS"></dd></div></dl>
+  <div class="cp-links"><a class="cp-btn pri" id="cpDC" href="/location/"><i class="ti ti-clock" aria-hidden="true"></i><span></span></a><a class="cp-btn" id="cpDM" href="https://www.google.com/maps" target="_blank" rel="noopener"><i class="ti ti-map-search" aria-hidden="true"></i>Open in Maps</a></div>
+ </div>
+</dialog>
 </main>
-
+<nav class="v2-dock" aria-label="Quick tools">
+  <a href="/world-clock/"><i class="ti ti-clock"></i>Clock</a>
+  <a href="/converter"><i class="ti ti-arrows-exchange"></i>Convert</a>
+  <a href="/time-difference-calculator"><i class="ti ti-arrows-left-right"></i>Difference</a>
+  <a href="/holiday/"><i class="ti ti-calendar-event"></i>Holidays</a>
+  <a href="/location/" class="on"><i class="ti ti-map-pin"></i>Places</a>
+</nav>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-col footer-brand">
-        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">World<em>Clock</em></span></a>
+        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">Timezone<em>Buddy</em></span></a>
         <p class="footer-tagline">Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Tools</h4>
-        <a href="/">World Clock</a><a href="/converter.html">Timezone Converter</a>
-        <a href="/converter.html#meeting">Meeting Planner</a><a href="/sunmoon.html">Sun &amp; Moon</a>
-        <a href="/weather">Weather</a><a href="/tools.html">Time Tools</a>
+        <a href="/world-clock/">World Clock</a>
+        <a href="/converter">Timezone Converter</a>
+        <a href="/converter#meeting">Meeting Planner</a>
+        <a href="/sunmoon">Sun &amp; Moon</a>
+        <a href="/weather">Weather</a>
+        <a href="/tools">Time Tools</a>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Locations</h4>
-        <a href="/location/">Browse All Countries</a><a href="/location/india/">India</a>
-        <a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a>
-        <a href="/location/china/">China</a><a href="/location/japan/">Japan</a>
+        <a href="/location/">Browse All Countries</a>
+        <a href="/location/india/">India</a>
+        <a href="/location/united-states/">United States</a>
+        <a href="/location/united-kingdom/">United Kingdom</a>
+        <a href="/location/china/">China</a>
+        <a href="/location/japan/">Japan</a>
       </div>
       <div class="footer-col">
         <h4 class="footer-heading">Company</h4>
-        <a href="/about.html">About Us</a><a href="/contact.html">Contact Us</a>
-        <a href="/blog/">Blog</a><a href="/privacy-policy.html">Privacy Policy</a>
-        <a href="/terms.html">Terms of Service</a>
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact Us</a>
+        <a href="/blog/">Blog</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
+      <span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
       <div class="footer-bottom-links">
-        <a href="/privacy-policy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a>
+        <a href="/privacy-policy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/contact">Contact</a>
       </div>
     </div>
   </div>
 </footer>
-
-<script src="/util.js?v=2"></script>
+<script src="/nav.js?v=4"></script>
+<script src="/location/australia/holidays.js?v=1"></script>
+<script src="/location/country.js?v=2"></script>
 <script src="/pwa-install.js" defer></script>
-<script>boot();</script>
-<script>
-function tickAllClocks(){var now=new Date();var is24h=(window.WC&&window.WC.is24h)||false;
-document.querySelectorAll('[data-tz]').forEach(function(el){var tz=el.getAttribute('data-tz');try{el.textContent=now.toLocaleTimeString('en-US',{timeZone:tz,hour12:!is24h,hour:'2-digit',minute:'2-digit',second:el.classList.contains('loc-live-time')||el.classList.contains('tzb-clock')?'2-digit':undefined});}catch(e){el.textContent='--:--';}});
-document.querySelectorAll('[data-tz-date]').forEach(function(el){var tz=el.getAttribute('data-tz-date');try{el.textContent=now.toLocaleDateString('en-US',{timeZone:tz,weekday:'long',year:'numeric',month:'long',day:'numeric'});}catch(e){el.textContent='';}});}
-tickAllClocks();setInterval(tickAllClocks,1000);
-</script>
-<script src="/location.js?v=2"></script>
-<script src="/tzb-weather.js?v=1" defer></script>
-<!-- nav_inject_v2 -->
-<script src="/nav.js?v=3"></script>
 </body>
 </html>

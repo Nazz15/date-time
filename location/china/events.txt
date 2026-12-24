@@ -1,0 +1,18 @@
+# ============================================================
+# China events — shown on /location/china/
+# ============================================================
+# One event per line:
+#   start | end | name | category | place | start time (China time, 24h) | photo | link
+#
+# - Dates are YYYY-MM-DD. For a one-day event use the same date twice.
+# - category: Cricket, Sport, Culture, Music, Exhibition
+# - Leave the time or photo blank if you don't have it.
+# - Finished events disappear by themselves. The page shows the next four.
+# - With no upcoming events the whole section is hidden.
+# - Add an event only when its dates are officially confirmed.
+# Lines starting with # are notes and are ignored. Example:
+# 2027-05-01 | 2027-05-02 | Example festival | Music | Venue, City | 18:00 | | https://example.com/
+#
+# Dates come from your own /events/ pages. Last checked: 24 Dec 2026
+
+2027-04-17 | 2027-04-18 | F1 Chinese Grand Prix | Sport | Shanghai |  | /events/img/thumbs/formula-1.webp | /events/formula-1/

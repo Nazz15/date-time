@@ -1,0 +1,38 @@
+/* Japan holidays for the country page preview. Same dates as /holiday/japan/.
+   [date, name, N=National R=Regional O=Optional, 1=estimated, region]
+   When the holiday page data changes, update this file and raise ?v= in index.html. */
+window.CP_HOLIDAYS=[
+["2027-01-01","New Year's Day","N",0],
+["2027-01-11","Coming of Age Day","N",0],
+["2027-02-11","Foundation Day","N",0],
+["2027-02-23","Emperor's Birthday","N",0],
+["2027-03-21","Vernal Equinox Day","N",0],
+["2027-03-22","Substitute Holiday","N",0],
+["2027-04-29","Showa Day","N",0],
+["2027-05-03","Constitution Day","N",0],
+["2027-05-04","Greenery Day","N",0],
+["2027-05-05","Children's Day","N",0],
+["2027-07-19","Marine Day","N",0],
+["2027-08-11","Mountain Day","N",0],
+["2027-09-20","Respect for the Aged Day","N",0],
+["2027-09-23","Autumnal Equinox Day","N",0],
+["2027-10-11","Sports Day","N",0],
+["2027-11-03","Culture Day","N",0],
+["2027-11-23","Labor Thanksgiving Day","N",0],
+["2028-01-01","New Year's Day","N",0],
+["2028-01-10","Coming of Age Day","N",0],
+["2028-02-11","Foundation Day","N",0],
+["2028-02-23","Emperor's Birthday","N",0],
+["2028-03-20","Vernal Equinox Day","N",0],
+["2028-04-29","Showa Day","N",0],
+["2028-05-03","Constitution Day","N",0],
+["2028-05-04","Greenery Day","N",0],
+["2028-05-05","Children's Day","N",0],
+["2028-07-17","Marine Day","N",0],
+["2028-08-11","Mountain Day","N",0],
+["2028-09-18","Respect for the Aged Day","N",0],
+["2028-09-22","Autumnal Equinox Day","N",0],
+["2028-10-09","Sports Day","N",0],
+["2028-11-03","Culture Day","N",0],
+["2028-11-23","Labor Thanksgiving Day","N",0]
+];
