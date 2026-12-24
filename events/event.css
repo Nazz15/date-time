@@ -441,3 +441,12 @@
 .ev-h3{margin:18px 0 8px;font-size:15px;font-weight:800}
 .ev-m li.ps .dt{order:9;flex:none;background:none;border:0;padding:0;margin:0 0 0 8px;font-size:12px;color:var(--muted);width:auto;grid-column:auto}
 @media (max-width:520px){.ev-m li.ps{flex-wrap:wrap}.ev-m li.ps .dt{margin-left:40px;width:100%}}
+
+/* ---------- theme: golf (Augusta-style greens, gold) ---------- */
+.ev-page.ev-golf{--glow1:rgba(46,155,87,.42);--glow2:rgba(233,196,106,.26);--glow3:rgba(255,255,255,.10);--stripe:linear-gradient(90deg,#0D3B24 0 25%,#2E9B57 25% 50%,#E9C46A 50% 75%,#fff 75%);--stripe2:linear-gradient(90deg,#0D3B24 0 25%,#2E9B57 25% 50%,#E9C46A 50% 75%,#0D2240 75%);--icon:#E9C46A;--herobg:#0A2A1A}
+.ev-golf .ev-board{transform:rotate(-5deg)}
+.ev-golf .ev-day.rel-today .ev-dayhd{background:linear-gradient(90deg,#1F7A43,#0D3B24)}
+/* ---------- theme: clay (Roland-Garros orange) ---------- */
+.ev-page.ev-clay{--glow1:rgba(200,100,47,.45);--glow2:rgba(23,138,76,.26);--glow3:rgba(255,255,255,.10);--stripe:linear-gradient(90deg,#C8642F 0 25%,#fff 25% 50%,#178A4C 50% 75%,#5A2A14 75%);--stripe2:linear-gradient(90deg,#C8642F 0 25%,#178A4C 25% 50%,#E9C46A 50% 75%,#5A2A14 75%);--icon:#F2A36B;--herobg:#2A140A}
+.ev-clay .ev-board{transform:rotate(-8deg)}
+.ev-clay .ev-day.rel-today .ev-dayhd{background:linear-gradient(90deg,#C8642F,#5A2A14)}

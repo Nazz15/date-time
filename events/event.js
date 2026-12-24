@@ -73,14 +73,14 @@
   function nextSes(now){for(var i=0;i<S.length;i++){if(S[i].end>now)return S[i]}return null}
   function tick(){
     var now=Date.now(),n=nextSes(now),z=Z(),stEl=$('#ev-status');
-    var live=n&&n.t<=now,done=!n,before=now<S[0].t;
+    var live=n&&!n.tba&&n.t<=now,done=!n,before=now<S[0].t;
     if(stEl){stEl.className='ev-status'+(live?' live':done?' done':before?' soon':'');stEl.textContent=live?'Live now · '+E.season:done?'Finished · '+E.season:before?(E.statusBefore||'Upcoming · '+E.season):'Live tournament · '+E.season}
     var pill=$('#ev-nextpill');if(pill){pill.className='ev-pill '+(live?'live':'g');pill.textContent=live?'Live now':done?'Tournament finished':(n&&n.pill)||E.nextPill||'Next session'}
     var nowEl=$('#ev-now');if(nowEl)nowEl.innerHTML=esc(short(me))+': <b>'+hm(now,me.tz)+'</b> · '+esc(E.venue.city)+': <b>'+hm(now,E.venue.tz)+'</b>';
     $$('[data-next]').forEach(function(el){
       var k=el.dataset.next;
       if(!n){el.textContent=k==='title'?'See the results below':'';return}
-      if(k==='title')el.textContent=n.title?n.title+' · '+n.label:n.label;
+      if(k==='title')el.textContent=n.title?(n.title.indexOf(n.label)>-1?n.title:n.title+' · '+n.label):n.label;
       if(n.tba){if(k==='local')el.textContent=dlong(n.t);if(k==='day')el.textContent='Kick-off time to be confirmed';if(k==='venue')el.textContent=(n.where||E.venue.name+', '+E.venue.city);return}
       if(k==='local')el.textContent=hm(n.t,z)+' '+(mode==='venue'?abbr(n.t,E.venue.tz):abbr(n.t,z));
       if(k==='day')el.textContent=rel(n.t,z);

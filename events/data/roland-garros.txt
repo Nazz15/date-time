@@ -1,0 +1,101 @@
+# ============================================================
+# Roland-Garros 2027 — results
+# ============================================================
+# Edit this file, save, commit and push. The page updates on the next reload.
+#
+# SESSIONS: [date day], [date night] and [date final] — Paris dates. Don't change them.
+#
+# HOW TO WRITE A MATCH (under the session it was played in, winner first for results):
+#   Not played yet:   Sinner v Zverev
+#   Result:           Sinner 3-1 Zverev | 6-4 3-6 6-3 6-2
+#   (the score is sets won; put the full score after the |)
+#   Use the same player names here and under [players].
+#
+# PLAYERS: name | flag | photo | info | full name   (photo = file in /events/players/,
+#   only images you have the rights to; with no photo the flag fills the circle).
+#
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Zverev | de | | 2026 men's champion | Alexander Zverev
+Andreeva | | | 2026 women's champion | Mirra Andreeva
+
+# Sun 23 May · Day session · First round
+[2027-05-23 day]
+
+# Sun 23 May · Night session · First round
+[2027-05-23 night]
+
+# Mon 24 May · Day session · First round
+[2027-05-24 day]
+
+# Mon 24 May · Night session · First round
+[2027-05-24 night]
+
+# Tue 25 May · Day session · First round
+[2027-05-25 day]
+
+# Tue 25 May · Night session · First round
+[2027-05-25 night]
+
+# Wed 26 May · Day session · Second round
+[2027-05-26 day]
+
+# Wed 26 May · Night session · Second round
+[2027-05-26 night]
+
+# Thu 27 May · Day session · Second round
+[2027-05-27 day]
+
+# Thu 27 May · Night session · Second round
+[2027-05-27 night]
+
+# Fri 28 May · Day session · Third round
+[2027-05-28 day]
+
+# Fri 28 May · Night session · Third round
+[2027-05-28 night]
+
+# Sat 29 May · Day session · Third round
+[2027-05-29 day]
+
+# Sat 29 May · Night session · Third round
+[2027-05-29 night]
+
+# Sun 30 May · Day session · Fourth round
+[2027-05-30 day]
+
+# Sun 30 May · Night session · Fourth round
+[2027-05-30 night]
+
+# Mon 31 May · Day session · Fourth round
+[2027-05-31 day]
+
+# Mon 31 May · Night session · Fourth round
+[2027-05-31 night]
+
+# Tue 1 Jun · Day session · Quarter-finals
+[2027-06-01 day]
+
+# Tue 1 Jun · Night session · Quarter-finals
+[2027-06-01 night]
+
+# Wed 2 Jun · Day session · Quarter-finals
+[2027-06-02 day]
+
+# Wed 2 Jun · Night session · Quarter-finals
+[2027-06-02 night]
+
+# Thu 3 Jun · Day session · Women's semi-finals
+[2027-06-03 day]
+
+# Fri 4 Jun · Day session · Men's semi-finals
+[2027-06-04 day]
+
+# Sat 5 Jun · Women's singles final
+[2027-06-05 final]
+
+# Sun 6 Jun · Men's singles final
+[2027-06-06 final]

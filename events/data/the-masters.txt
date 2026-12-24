@@ -1,0 +1,41 @@
+# ============================================================
+# The Masters 2027 — leaderboard updates
+# ============================================================
+# Edit this file, save, commit and push. The page updates on the next reload.
+#
+# SESSIONS: one per day. The header is the date and approximate start time in
+# Augusta (US Eastern). Don't change the headers.
+#
+# HOW TO ADD THE LEADERBOARD after a round (top 5 or top 10 is plenty):
+#   P1 Rory McIlroy | -8
+#   P2 Scottie Scheffler | -7
+#   P3 Jon Rahm | -5
+#   (write ties as separate lines, e.g. P3 ... and P3 ... ; the note after | is the score to par)
+#   For the Par 3 Contest just add the winner: P1 Name | -5
+#
+# PLAYERS: name | flag | photo | info | full name   (photo = file in /events/players/,
+#   only images you have the rights to; with no photo the flag fills the circle).
+#   Add any player you list in a leaderboard so their flag shows.
+#
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Rory McIlroy | gb-nir
+Scottie Scheffler | us
+
+# Par 3 Contest — leaderboard after the round (P1, P2 ...)
+[2027-04-07 12:00]
+
+# Round 1 — leaderboard after the round (P1, P2 ...)
+[2027-04-08 08:00]
+
+# Round 2 — leaderboard after the round (P1, P2 ...)
+[2027-04-09 08:00]
+
+# Round 3 — leaderboard after the round (P1, P2 ...)
+[2027-04-10 09:30]
+
+# Final round — leaderboard after the round (P1, P2 ...)
+[2027-04-11 09:30]

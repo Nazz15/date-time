@@ -1,0 +1,37 @@
+# ============================================================
+# Cup finals 2027 — FA Cup, Europa League, Women's Champions League,
+# Conference League and Champions League
+# ============================================================
+# Edit this file, save, commit and push. The page updates on the next reload.
+#
+# SESSIONS: one per final. Don't change the headers. If a kick-off time is confirmed
+# for a final that says [date final], ask for the page to be rebuilt with the time.
+#
+# HOW TO WRITE A FINAL (under its header):
+#   Finalists known:  Paris v Arsenal
+#   Result:           Paris 1-1 Arsenal | Paris win 4-3 on penalties
+#   (for a shoot-out, put the winner first and explain after the |)
+#
+# TEAMS: name | flag | photo (club badge you have the rights to, in /events/players/) | info | full name
+#
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+
+
+# Emirates FA Cup Final — Wembley Stadium, London. Add the match when the finalists are known, e.g.  Arsenal v Liverpool  then the result  Arsenal 2-1 Liverpool | after extra time
+[2027-05-22 final]
+
+# UEFA Europa League Final — Frankfurt Stadium, Frankfurt. Add the match when the finalists are known, e.g.  Arsenal v Liverpool  then the result  Arsenal 2-1 Liverpool | after extra time
+[2027-05-26 20:00]
+
+# UEFA Women's Champions League Final — National Stadium, Warsaw. Add the match when the finalists are known, e.g.  Arsenal v Liverpool  then the result  Arsenal 2-1 Liverpool | after extra time
+[2027-05-29 final]
+
+# UEFA Conference League Final — Beşiktaş Park, Istanbul. Add the match when the finalists are known, e.g.  Arsenal v Liverpool  then the result  Arsenal 2-1 Liverpool | after extra time
+[2027-06-02 20:00]
+
+# UEFA Champions League Final — Estadio Metropolitano, Madrid. Add the match when the finalists are known, e.g.  Arsenal v Liverpool  then the result  Arsenal 2-1 Liverpool | after extra time
+[2027-06-05 20:00]
