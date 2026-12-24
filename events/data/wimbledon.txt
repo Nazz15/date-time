@@ -1,0 +1,61 @@
+# ============================================================
+# Wimbledon 2027 — results
+# ============================================================
+# Headers are [date day] and [date final] — London dates. Don't change them.
+#
+# HOW TO WRITE A MATCH (under the day it was played; winner first for results):
+#   Not played yet:   Sinner v Alcaraz
+#   Result:           Sinner 3-1 Alcaraz | 6-4 6-7(5) 6-3 6-2
+#   (the score is sets won; put the full score after the |)
+#
+# PLAYERS: name | flag | photo | info | full name   (photo = file in /events/players/,
+#   only images you have the rights to; with no photo the flag fills the circle)
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Sinner | it | | 2026 gentlemen's champion | Jannik Sinner
+Noskova | cz | | 2026 ladies' champion | Linda Nosková
+
+# Day 1 · First round
+[2027-06-28 day]
+
+# Day 2 · First round
+[2027-06-29 day]
+
+# Day 3 · Second round
+[2027-06-30 day]
+
+# Day 4 · Second round
+[2027-07-01 day]
+
+# Day 5 · Third round
+[2027-07-02 day]
+
+# Day 6 · Third round
+[2027-07-03 day]
+
+# Day 7 · Fourth round
+[2027-07-04 day]
+
+# Day 8 · Fourth round
+[2027-07-05 day]
+
+# Day 9 · Quarter-finals
+[2027-07-06 day]
+
+# Day 10 · Quarter-finals
+[2027-07-07 day]
+
+# Day 11 · Ladies' semi-finals
+[2027-07-08 day]
+
+# Day 12 · Gentlemen's semi-finals
+[2027-07-09 day]
+
+# Ladies' singles final
+[2027-07-10 final]
+
+# Gentlemen's singles final
+[2027-07-11 final]

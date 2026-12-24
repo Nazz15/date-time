@@ -1,0 +1,123 @@
+# ============================================================
+# The Ashes 2027 (men's Tests and women's multi-format series) — results
+# ============================================================
+# Headers are the date and start time (UK time). Don't change them.
+#
+# HOW TO ADD A RESULT (under the day the match finished; winner first):
+#   England 1-0 Australia | England won by 5 wickets
+#   Australia 1-0 England | Australia won by an innings and 12 runs
+#   England 0-0 Australia | Match drawn
+#
+# TEAMS: name | flag | photo | captain | full name
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+England | gb-eng
+Australia | au
+
+# Men's 1st Test, Trent Bridge — Day 1 (add the result under the day it finished, e.g. England 1-0 Australia | England won by 5 wickets)
+[2027-06-18 11:00]
+
+# Men's 1st Test, Trent Bridge — Day 2
+[2027-06-19 11:00]
+
+# Men's 1st Test, Trent Bridge — Day 3
+[2027-06-20 11:00]
+
+# Men's 1st Test, Trent Bridge — Day 4
+[2027-06-21 11:00]
+
+# Men's 1st Test, Trent Bridge — Day 5
+[2027-06-22 11:00]
+
+# Women's Test · Day 1, Headingley
+[2027-06-24 11:00]
+
+# Women's Test · Day 2, Headingley
+[2027-06-25 11:00]
+
+# Women's Test · Day 3, Headingley
+[2027-06-26 11:00]
+
+# Women's Test · Day 4, Headingley
+[2027-06-27 11:00]
+
+# Men's 2nd Test, Lord's — Day 1 (add the result under the day it finished, e.g. England 1-0 Australia | England won by 5 wickets)
+[2027-06-30 11:00]
+
+# Men's 2nd Test, Lord's — Day 2
+[2027-07-01 11:00]
+
+# Men's 2nd Test, Lord's — Day 3
+[2027-07-02 11:00]
+
+# Men's 2nd Test, Lord's — Day 4
+[2027-07-03 11:00]
+
+# Women's 1st T20I, Trent Bridge
+[2027-07-03 19:00]
+
+# Men's 2nd Test, Lord's — Day 5
+[2027-07-04 11:00]
+
+# Women's 2nd T20I, The Kia Oval
+[2027-07-06 18:30]
+
+# Men's 3rd Test, Edgbaston — Day 1 (add the result under the day it finished, e.g. England 1-0 Australia | England won by 5 wickets)
+[2027-07-08 11:00]
+
+# Men's 3rd Test, Edgbaston — Day 2
+[2027-07-09 11:00]
+
+# Women's 3rd T20I, Emirates Old Trafford
+[2027-07-09 19:00]
+
+# Men's 3rd Test, Edgbaston — Day 3
+[2027-07-10 11:00]
+
+# Men's 3rd Test, Edgbaston — Day 4
+[2027-07-11 11:00]
+
+# Men's 3rd Test, Edgbaston — Day 5
+[2027-07-12 11:00]
+
+# Women's 1st ODI, Utilita Bowl
+[2027-07-13 13:00]
+
+# Women's 2nd ODI, Lord's
+[2027-07-16 13:00]
+
+# Women's 3rd ODI, Edgbaston
+[2027-07-20 13:00]
+
+# Men's 4th Test, Utilita Bowl — Day 1 (add the result under the day it finished, e.g. England 1-0 Australia | England won by 5 wickets)
+[2027-07-21 11:00]
+
+# Men's 4th Test, Utilita Bowl — Day 2
+[2027-07-22 11:00]
+
+# Men's 4th Test, Utilita Bowl — Day 3
+[2027-07-23 11:00]
+
+# Men's 4th Test, Utilita Bowl — Day 4
+[2027-07-24 11:00]
+
+# Men's 4th Test, Utilita Bowl — Day 5
+[2027-07-25 11:00]
+
+# Men's 5th Test, The Kia Oval — Day 1 (add the result under the day it finished, e.g. England 1-0 Australia | England won by 5 wickets)
+[2027-07-29 11:00]
+
+# Men's 5th Test, The Kia Oval — Day 2
+[2027-07-30 11:00]
+
+# Men's 5th Test, The Kia Oval — Day 3
+[2027-07-31 11:00]
+
+# Men's 5th Test, The Kia Oval — Day 4
+[2027-08-01 11:00]
+
+# Men's 5th Test, The Kia Oval — Day 5
+[2027-08-02 11:00]

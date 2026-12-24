@@ -450,3 +450,17 @@
 .ev-page.ev-clay{--glow1:rgba(200,100,47,.45);--glow2:rgba(23,138,76,.26);--glow3:rgba(255,255,255,.10);--stripe:linear-gradient(90deg,#C8642F 0 25%,#fff 25% 50%,#178A4C 50% 75%,#5A2A14 75%);--stripe2:linear-gradient(90deg,#C8642F 0 25%,#178A4C 25% 50%,#E9C46A 50% 75%,#5A2A14 75%);--icon:#F2A36B;--herobg:#2A140A}
 .ev-clay .ev-board{transform:rotate(-8deg)}
 .ev-clay .ev-day.rel-today .ev-dayhd{background:linear-gradient(90deg,#C8642F,#5A2A14)}
+/* ---------- theme: American football ---------- */
+.ev-page.ev-nfl{--glow1:rgba(179,38,30,.40);--glow2:rgba(30,94,255,.30);--glow3:rgba(244,211,94,.14);--stripe:linear-gradient(90deg,#0B1F3A 0 25%,#B3261E 25% 50%,#fff 50% 75%,#2F8A3E 75%);--stripe2:linear-gradient(90deg,#0B1F3A 0 25%,#B3261E 25% 50%,#F4D35E 50% 75%,#2F8A3E 75%);--icon:#F4D35E;--herobg:#08162B}
+.ev-nfl .ev-board{transform:rotate(-6deg)}
+/* ---------- theme: cricket ---------- */
+.ev-page.ev-cricket{--glow1:rgba(46,139,74,.42);--glow2:rgba(179,38,30,.26);--glow3:rgba(242,235,217,.14);--stripe:linear-gradient(90deg,#123B22 0 25%,#2E8B4A 25% 50%,#F2EBD9 50% 75%,#B3261E 75%);--stripe2:linear-gradient(90deg,#123B22 0 25%,#2E8B4A 25% 50%,#D9C38A 50% 75%,#B3261E 75%);--icon:#F2EBD9;--herobg:#0B2616}
+.ev-cricket .ev-board{transform:rotate(-6deg)}
+.ev-cricket .ev-day.rel-today .ev-dayhd{background:linear-gradient(90deg,#2E8B4A,#123B22)}
+/* ---------- theme: grass court ---------- */
+.ev-page.ev-grass{--glow1:rgba(78,154,60,.42);--glow2:rgba(124,58,182,.32);--glow3:rgba(255,255,255,.10);--stripe:linear-gradient(90deg,#3B1E5C 0 25%,#4E9A3C 25% 50%,#fff 50% 75%,#3B1E5C 75%);--stripe2:linear-gradient(90deg,#3B1E5C 0 25%,#4E9A3C 25% 50%,#D7F24A 50% 75%,#3B1E5C 75%);--icon:#D7F24A;--herobg:#1F0F33}
+.ev-grass .ev-board{transform:rotate(-8deg)}
+.ev-grass .ev-day.rel-today .ev-dayhd{background:linear-gradient(90deg,#4E9A3C,#3B1E5C)}
+/* ---------- theme: cycling ---------- */
+.ev-page.ev-cycling{--glow1:rgba(255,209,0,.30);--glow2:rgba(43,90,61,.36);--glow3:rgba(255,255,255,.10);--stripe:linear-gradient(90deg,#FFD100 0 25%,#15151E 25% 50%,#fff 50% 75%,#2B5A3D 75%);--stripe2:linear-gradient(90deg,#FFD100 0 25%,#15151E 25% 50%,#2B5A3D 50% 75%,#1E5EFF 75%);--icon:#FFD100;--herobg:#0E2238}
+.ev-cycling .ev-board{transform:rotate(-5deg)}

@@ -1,0 +1,43 @@
+# ============================================================
+# ICC World Test Championship Final 2027 — The Oval
+# ============================================================
+# Headers are the date and expected start (UK time). Don't change them.
+#
+# When the finalists are known, add the match under Day 1:
+#   South Africa v India
+# Add the result under the day it finished (winner first, 1-0; a draw is 0-0):
+#   South Africa 1-0 India | South Africa won by 5 wickets
+#
+# TEAMS: name | flag | photo | captain | full name
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+South Africa | za | | | Holders (2025)
+Australia | au
+India | in
+England | gb-eng
+New Zealand | nz
+Sri Lanka | lk
+Pakistan | pk
+West Indies | | | | West Indies
+Bangladesh | bd
+
+# Day 1, Wed 9 Jun — add the match on day 1 (e.g. South Africa v India) and the result on the last day
+[2027-06-09 10:30]
+
+# Day 2, Thu 10 Jun — add the match on day 1 (e.g. South Africa v India) and the result on the last day
+[2027-06-10 10:30]
+
+# Day 3, Fri 11 Jun — add the match on day 1 (e.g. South Africa v India) and the result on the last day
+[2027-06-11 10:30]
+
+# Day 4, Sat 12 Jun — add the match on day 1 (e.g. South Africa v India) and the result on the last day
+[2027-06-12 10:30]
+
+# Day 5, Sun 13 Jun — add the match on day 1 (e.g. South Africa v India) and the result on the last day
+[2027-06-13 10:30]
+
+# Reserve day, Mon 14 Jun — add the match on day 1 (e.g. South Africa v India) and the result on the last day
+[2027-06-14 10:30]

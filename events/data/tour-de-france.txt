@@ -1,0 +1,81 @@
+# ============================================================
+# Tour de France 2027 — stage results
+# ============================================================
+# Headers are [date stage]. Don't change them.
+#
+# HOW TO ADD A STAGE RESULT (top three is plenty):
+#   P1 Tadej Pogačar | Yellow jersey: Tadej Pogačar
+#   P2 Jonas Vingegaard
+#   P3 Remco Evenepoel
+#
+# RIDERS: name | flag | photo | team | full name   (photo = file in /events/players/,
+#   only images you have the rights to; with no photo the flag fills the circle)
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Tadej Pogačar | si
+
+# Stage 1: Edinburgh – Carlisle (185 km, Flat) — add P1 to P3 and the yellow jersey after the |
+[2027-07-02 stage]
+
+# Stage 2: Keswick – Liverpool (223 km, Hilly) — add P1 to P3 and the yellow jersey after the |
+[2027-07-03 stage]
+
+# Stage 3: Welshpool – Cardiff (223 km, Hilly) — add P1 to P3 and the yellow jersey after the |
+[2027-07-04 stage]
+
+# Stage 4: Cherbourg-en-Cotentin – Cherbourg-en-Cotentin (172 km, Hilly) — add P1 to P3 and the yellow jersey after the |
+[2027-07-06 stage]
+
+# Stage 5: Pontorson – Plumelec (178 km, Flat) — add P1 to P3 and the yellow jersey after the |
+[2027-07-07 stage]
+
+# Stage 6: Vannes – Angers (193 km, Mountains) — add P1 to P3 and the yellow jersey after the |
+[2027-07-08 stage]
+
+# Stage 7: Blois – Chambord (38 km, Individual time trial) — add P1 to P3 and the yellow jersey after the |
+[2027-07-09 stage]
+
+# Stage 8: Bourges – Le Creusot (224 km, Hilly) — add P1 to P3 and the yellow jersey after the |
+[2027-07-10 stage]
+
+# Stage 9: Villars-les-Dombes – Grand Colombier (162 km, Mountains) — add P1 to P3 and the yellow jersey after the |
+[2027-07-11 stage]
+
+# Stage 10: Annecy – Sallanches (172 km, Mountains) — add P1 to P3 and the yellow jersey after the |
+[2027-07-13 stage]
+
+# Stage 11: Cluses – Les Saisies (150 km, Mountains) — add P1 to P3 and the yellow jersey after the |
+[2027-07-14 stage]
+
+# Stage 12: Chambéry – Valence (162 km, Flat) — add P1 to P3 and the yellow jersey after the |
+[2027-07-15 stage]
+
+# Stage 13: Aubenas – Montpellier (164 km, Flat) — add P1 to P3 and the yellow jersey after the |
+[2027-07-16 stage]
+
+# Stage 14: Montpellier – Mende (199 km, Mountains) — add P1 to P3 and the yellow jersey after the |
+[2027-07-17 stage]
+
+# Stage 15: Rodez – Albi (169 km, Hilly) — add P1 to P3 and the yellow jersey after the |
+[2027-07-18 stage]
+
+# Stage 16: Toulouse – Toulouse (33 km, Individual time trial) — add P1 to P3 and the yellow jersey after the |
+[2027-07-20 stage]
+
+# Stage 17: Muret – Pau (186 km, Flat) — add P1 to P3 and the yellow jersey after the |
+[2027-07-21 stage]
+
+# Stage 18: Pau – Saint-Lary-Soulan (Col du Portet) (174 km, Mountains) — add P1 to P3 and the yellow jersey after the |
+[2027-07-22 stage]
+
+# Stage 19: Hasparren – Laruns (160 km, Mountains) — add P1 to P3 and the yellow jersey after the |
+[2027-07-23 stage]
+
+# Stage 20: Maubourguet – Libourne (198 km, Flat) — add P1 to P3 and the yellow jersey after the |
+[2027-07-24 stage]
+
+# Stage 21: Saint-Quentin-en-Yvelines – Paris (Montmartre) (116 km, Flat) — add P1 to P3 and the yellow jersey after the |
+[2027-07-25 stage]

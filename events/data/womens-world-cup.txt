@@ -1,0 +1,174 @@
+# ============================================================
+# FIFA Women's World Cup Brazil 2027 — fixtures and results
+# ============================================================
+# Headers are the match date in Brazil (Brasília time). Don't change them.
+#
+# HOW TO WRITE A MATCH (one per line, under its date):
+#   Not played yet:   England v Morocco
+#   Result:           England 2-0 Morocco
+#   Penalties etc.:   Spain 1-1 England | Spain win 4-3 on penalties   (shoot-out winner first)
+# Knockout dates have no matches yet: add them as the teams are known.
+# When the three play-off places are decided (Feb–Mar 2027), replace e.g. "Austria/El Salvador"
+# with the winner everywhere in this file and add them under [players].
+#
+# TEAMS: name | flag | photo | captain | full name
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Brazil | br
+New Zealand | nz
+North Korea | kp
+Austria/El Salvador | 
+England | gb-eng
+Morocco | ma
+Colombia | co
+Denmark | dk
+Spain | es
+Australia | au
+Malawi | mw
+Argentina | ar
+Canada | ca
+China | cn
+Italy | it
+Venezuela/South Africa | 
+Germany | de
+Haiti/Ghana | 
+South Korea | kr
+Norway | no
+France | fr
+Iceland | is
+Cameroon | cm
+Jamaica | jm
+Japan | jp
+Mexico | mx
+Netherlands | nl
+Algeria | dz
+United States | us
+Philippines | ph
+Ireland | ie
+Sweden | se
+
+# Thu 24 Jun — Group A
+[2027-06-24 16:00]
+Brazil v New Zealand
+
+# Fri 25 Jun — Group A, Group B, Group B
+[2027-06-25 matches]
+North Korea v Austria/El Salvador
+England v Morocco
+Colombia v Denmark
+
+# Sat 26 Jun — Group C, Group C, Group D, Group D
+[2027-06-26 matches]
+Spain v Australia
+Malawi v Argentina
+Canada v China
+Italy v Venezuela/South Africa
+
+# Sun 27 Jun — Group E, Group E, Group F, Group F
+[2027-06-27 matches]
+Germany v Haiti/Ghana
+South Korea v Norway
+France v Iceland
+Cameroon v Jamaica
+
+# Mon 28 Jun — Group G, Group G, Group H
+[2027-06-28 matches]
+Japan v Mexico
+Netherlands v Algeria
+United States v Philippines
+
+# Tue 29 Jun — Group H, Group A, Group A
+[2027-06-29 matches]
+Ireland v Sweden
+Austria/El Salvador v New Zealand
+Brazil v North Korea
+
+# Wed 30 Jun — Group B, Group B, Group C
+[2027-06-30 matches]
+England v Colombia
+Denmark v Morocco
+Spain v Malawi
+
+# Thu 1 Jul — Group C, Group D, Group D
+[2027-07-01 matches]
+Argentina v Australia
+Canada v Italy
+Venezuela/South Africa v China
+
+# Fri 2 Jul — Group E, Group E, Group F
+[2027-07-02 matches]
+Germany v South Korea
+Norway v Haiti/Ghana
+France v Cameroon
+
+# Sat 3 Jul — Group F, Group G, Group G
+[2027-07-03 matches]
+Jamaica v Iceland
+Japan v Netherlands
+Algeria v Mexico
+
+# Sun 4 Jul — Group H, Group H, Group A, Group A
+[2027-07-04 matches]
+United States v Ireland
+Sweden v Philippines
+New Zealand v North Korea
+Austria/El Salvador v Brazil
+
+# Mon 5 Jul — Group B, Group B, Group C, Group C
+[2027-07-05 matches]
+Denmark v England
+Morocco v Colombia
+Argentina v Spain
+Australia v Malawi
+
+# Tue 6 Jul — Group D, Group D
+[2027-07-06 matches]
+Venezuela/South Africa v Canada
+China v Italy
+
+# Wed 7 Jul — Group E, Group E, Group F, Group F
+[2027-07-07 matches]
+Norway v Germany
+Haiti/Ghana v South Korea
+Jamaica v France
+Iceland v Cameroon
+
+# Thu 8 Jul — Group G, Group G, Group H, Group H
+[2027-07-08 matches]
+Algeria v Japan
+Mexico v Netherlands
+Sweden v United States
+Philippines v Ireland
+
+# Round of 16 — Winners A v Runners-up B · Winners C v Runners-up D
+[2027-07-10 matches]
+
+# Round of 16 — Winners B v Runners-up A · Winners D v Runners-up C
+[2027-07-11 matches]
+
+# Round of 16 — Winners E v Runners-up F · Winners G v Runners-up H
+[2027-07-12 matches]
+
+# Round of 16 — Winners F v Runners-up E · Winners H v Runners-up G
+[2027-07-13 matches]
+
+# Quarter-finals — Two quarter-finals
+[2027-07-16 matches]
+
+# Quarter-finals — Two quarter-finals
+[2027-07-17 matches]
+
+# Semi-finals — First semi-final
+[2027-07-20 matches]
+
+# Semi-finals — Second semi-final
+[2027-07-21 matches]
+
+# Third-place match — Third-place match in São Paulo
+[2027-07-24 matches]
+
+# Final — The final at the Estádio do Maracanã, Rio de Janeiro
+[2027-07-25 matches]

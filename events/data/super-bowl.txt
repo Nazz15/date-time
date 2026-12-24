@@ -1,0 +1,20 @@
+# ============================================================
+# Super Bowl LXI — matchup and result
+# ============================================================
+# The header is the kick-off in US Eastern time. Don't change it.
+#
+# Once the conference championships are played, add the matchup:
+#   Kansas City Chiefs v Los Angeles Rams
+# After the game, replace it with the score (winner's score shows green):
+#   Los Angeles Rams 27-20 Kansas City Chiefs | Super Bowl MVP: Name
+#
+# TEAMS: name | flag | photo (a team badge you have the rights to, in /events/players/) | info | full name
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+
+
+# Super Bowl LXI, SoFi Stadium — 6:30 PM ET kick-off
+[2027-02-14 18:30]

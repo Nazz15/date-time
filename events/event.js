@@ -81,7 +81,7 @@
       var k=el.dataset.next;
       if(!n){el.textContent=k==='title'?'See the results below':'';return}
       if(k==='title')el.textContent=n.title?(n.title.indexOf(n.label)>-1?n.title:n.title+' · '+n.label):n.label;
-      if(n.tba){if(k==='local')el.textContent=dlong(n.t);if(k==='day')el.textContent='Kick-off time to be confirmed';if(k==='venue')el.textContent=(n.where||E.venue.name+', '+E.venue.city);return}
+      if(n.tba){if(k==='local')el.textContent=dlong(n.t);if(k==='day')el.textContent=E.tbaText||'Kick-off time to be confirmed';if(k==='venue')el.textContent=(n.where||E.venue.name+', '+E.venue.city);return}
       if(k==='local')el.textContent=hm(n.t,z)+' '+(mode==='venue'?abbr(n.t,E.venue.tz):abbr(n.t,z));
       if(k==='day')el.textContent=rel(n.t,z);
       if(k==='venue')el.textContent=n.where?(hm(n.t,n.vtz||E.venue.tz)+' local at '+n.where):mode==='venue'?'Venue time in '+E.venue.city:hm(n.t,E.venue.tz)+' in '+E.venue.city+' ('+abbr(n.t,E.venue.tz)+') · '+WL[watch(n.t,z)]+' for you';
