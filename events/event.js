@@ -95,7 +95,7 @@
     var nx=n;
     $$('.ev-ses').forEach(function(r){var s=S[+r.dataset.i],k=st(s,now),rw=rel3(s.t,z);
       r.classList.toggle('past',k==='done');r.classList.toggle('now',k==='live');
-      var p=$('[data-stp]',r);if(p){var res=+r.dataset.res||0,rs=res?' · '+res+' result'+(res>1?'s':''):'';
+      var p=$('[data-stp]',r);if(p){var res=+r.dataset.res||0,rs=res<0?' · results in':res?' · '+res+' result'+(res>1?'s':''):'';
         p.className='ev-stp'+(k==='live'?' live':k==='done'?' done':s===nx?' soon':rw?' today':'');
         p.textContent=k==='live'?'Live now':k==='done'?(rw==='Yesterday'||rw==='Today'?'Finished '+rw.toLowerCase():'Finished')+rs:s===nx?'Next up'+(rw?' · '+rw:''):rw}});
     if(lastMin!==Math.floor(now/60000)){lastMin=Math.floor(now/60000);if(lastDay&&lastDay!==ymd(now,z))regroup();counts();filter()}
@@ -107,7 +107,7 @@
   var PAL=['#1E5EFF','#0D2240','#13A04A','#E2232A','#7A4BD1','#00A6A6','#C46A00','#2F4A7A'];
   function initials(n){var c=n.split(/[\s.\-']+/).filter(function(w){return w&&w[0]!==w[0].toLowerCase()}).map(function(w){return w[0]}).join('');return (c.slice(0,2)||n.slice(0,1)).toUpperCase()}
   function colour(n){var s=0;for(var i=0;i<n.length;i++)s+=n.charCodeAt(i);return PAL[s%PAL.length]}
-  function avatar(n){var p=P[n]||{},ph=p.photo||'',src=ph?(ph.indexOf('/')>-1?ph:'/events/players/'+ph):'',tip=(p.full||n)+(p.captain?' (captain: '+p.captain+')':'');
+  function avatar(n){var p=P[n]||{},ph=p.photo||'',src=ph?(ph.indexOf('/')>-1?ph:'/events/players/'+ph):'',tip=(p.full||n)+(p.captain?' ('+(E.infoLabel||'captain')+': '+p.captain+')':'');
     // photo first (badge shows the flag); no photo -> the flag fills the circle; neither -> initials
     var inner=src?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async">':p.flag?'<i class="fl fi fis fi-'+esc(p.flag)+'" aria-hidden="true"></i>':'<i style="background:'+colour(n)+'">'+esc(initials(n))+'</i>';
     return '<span class="av'+(!src&&p.flag?' flag':'')+'" title="'+esc(tip)+'">'+inner+(src&&p.flag?'<span class="fi fi-'+esc(p.flag)+'" aria-hidden="true"></span>':'')+'</span>'}
@@ -115,9 +115,14 @@
     if(m.sa==null)return '<li data-m class="mt"><span class="pl a">'+avatar(a)+'<b>'+esc(a)+'</b></span><span class="vs">vs</span><span class="pl b"><b>'+esc(b)+'</b>'+avatar(b)+'</span></li>';
     var wa=m.sa>m.sb,dr=m.sa===m.sb,ca=dr?'draw':wa?'win':'lose',cb=dr?'draw':wa?'lose':'win';
     return '<li data-m class="mt res"><span class="pl a '+ca+'">'+avatar(a)+'<b>'+esc(a)+'</b></span><span class="sc" aria-label="'+m.sa+' to '+m.sb+'">'+m.sa+'<i>–</i>'+m.sb+'</span><span class="pl b '+cb+'"><b>'+esc(b)+'</b>'+avatar(b)+'</span>'+(m.d?'<span class="dt">'+esc(m.d)+'</span>':'')+'</li>'}
-  function plain(m){return m.sa==null?m.a+' v '+m.b:m.a+' '+m.sa+'-'+m.sb+' '+m.b}
+  function plain(m){return m.pos?'P'+m.pos+' '+m.a:m.sa==null?m.a+' v '+m.b:m.a+' '+m.sa+'-'+m.sb+' '+m.b}
+  // finishing-order results (F1 and other races): 'P1 Name' lines -> podium plus the rest of the top 10
+  function posLi(m){var p=P[m.a]||{};return '<li data-m class="ps'+(m.pos<=3?' pod p'+m.pos:'')+'"><span class="pn">P'+m.pos+'</span>'+avatar(m.a)+'<b>'+esc(m.a)+'</b>'+(p.captain?'<small>'+esc(p.captain)+'</small>':'')+(m.d?'<span class="dt">'+esc(m.d)+'</span>':'')+'</li>'}
+  function posList(list){var ps=list.filter(function(m){return m.pos});if(!ps.length)return '';
+    var top=ps.filter(function(m){return m.pos<=3}),rest=ps.filter(function(m){return m.pos>3});
+    return top.map(posLi).join('')+(rest.length?'<li class="ps-more"><details><summary>P4 to P'+rest[rest.length-1].pos+'</summary><ul>'+rest.map(posLi).join('')+'</ul></details></li>':'')}
   function parseTxt(txt){
-    var out={updated:'',players:{},sessions:{}},sec=null,HDR=/^\[\s*(\d{4}-\d{2}-\d{2})\s+(\d{1,2}:\d{2}|[A-Za-z]+)\s*\]$/,RES=/^(.+?)\s+(\d+)\s*-\s*(\d+)\s+(.+?)(?:\s*\|\s*(.*))?$/,FIX=/^(.+?)\s+(?:v|vs|vs\.)\s+(.+)$/i;
+    var out={updated:'',players:{},sessions:{}},sec=null,HDR=/^\[\s*(\d{4}-\d{2}-\d{2})\s+(\d{1,2}:\d{2}|[A-Za-z]+)\s*\]$/,RES=/^(.+?)\s+(\d+)\s*-\s*(\d+)\s+(.+?)(?:\s*\|\s*(.*))?$/,FIX=/^(.+?)\s+(?:v|vs|vs\.)\s+(.+)$/i,POS=/^P(\d{1,2})\s*[:.\-]?\s+(.+?)(?:\s*\|\s*(.*))?$/i;
     txt.replace(/\r/g,'').split('\n').forEach(function(raw){
       if(/^\s*#/.test(raw))return;var line=raw.split('#')[0].trim();if(!line)return;var low=line.toLowerCase(),m;
       if(low.indexOf('updated:')===0){out.updated=line.slice(8).trim();return}
@@ -125,6 +130,7 @@
       if((m=HDR.exec(line))){sec=m[1]+'-'+(m[2].indexOf(':')>-1?('0'+m[2].replace(':','')).slice(-4):m[2][0].toLowerCase());out.sessions[sec]=out.sessions[sec]||[];return}
       if(sec==='players'){var p=line.split('|').map(function(x){return x.trim()});out.players[p[0]]={flag:(p[1]||'').toLowerCase(),photo:p[2]||'',captain:p[3]||'',full:p[4]||''};return}
       if(!sec)return;
+      if((m=POS.exec(line))){out.sessions[sec].push({pos:+m[1],a:m[2].trim(),d:(m[3]||'').trim()});return}
       if((m=RES.exec(line))){out.sessions[sec].push({a:m[1].trim(),b:m[4].trim(),sa:+m[2],sb:+m[3],d:(m[5]||'').trim()});return}
       if((m=FIX.exec(line)))out.sessions[sec].push({a:m[1].trim(),b:m[2].trim()});
     });
@@ -134,14 +140,14 @@
     Object.keys(d.players).forEach(function(k){P[k]=d.players[k]});
     Object.keys(d.sessions).forEach(function(id){var list=d.sessions[id],r=byId[id];if(!r){if(window.console)console.warn('Results file: no session called',id);return}
       if(!list.length)return;var i=+r.dataset.i;S[i].matches=list.map(plain);S[i].res=list;
-      var ul=$('.ev-m',r);if(ul)ul.innerHTML=list.map(matchLi).join('');
-      r.dataset.res=list.filter(function(m){return m.sa!=null}).length});
+      list.sort(function(x,y){return (x.pos||0)-(y.pos||0)});var ul=$('.ev-m',r);if(ul)ul.innerHTML=posList(list)||list.map(matchLi).join('');
+      r.dataset.res=list.some(function(m){return m.pos})?-1:list.filter(function(m){return m.sa!=null}).length});
     var u=$('#ev-updt');if(u&&d.updated)u.textContent=d.updated;
   }
   function loadData(){
     if(!E.dataUrl||!window.fetch)return;
     fetch(E.dataUrl,{cache:'no-cache'}).then(function(r){return r.ok?r.text():Promise.reject(r.status)}).then(function(t){
-      if(t===lastTxt)return;lastTxt=t;applyData(parseTxt(t));renderSched();regroup();counts();filter();tick();renderTable();
+      if(t===lastTxt)return;lastTxt=t;applyData(parseTxt(t));renderSched();regroup();counts();filter();tick();renderTable();renderPoints();
     }).catch(function(e){if(window.console)console.warn('Results file not loaded',e)});
   }
 
@@ -367,7 +373,18 @@
     rows.sort(function(a,b){return b.pts-a.pts||b.pd-a.pd||b.v.pf-a.v.pf||(a.t<b.t?-1:1)});
     tbody.innerHTML=rows.map(function(r,i){var v=r.v;return '<tr'+(i===0&&v.p?' class="lead"':'')+'><td>'+(i+1)+'</td><td class="tm">'+avatar(r.t)+'<b>'+esc(r.t)+'</b></td><td>'+v.p+'</td><td>'+v.w+'</td><td>'+v.d+'</td><td>'+v.l+'</td><td class="hide-s">'+v.pf+'</td><td class="hide-s">'+v.pa+'</td><td>'+(r.pd>0?'+':'')+r.pd+'</td><td>'+(v.bp+r.gs)+'</td><td><b>'+r.pts+'</b></td></tr>'}).join('');
   }
-  function all(){renderSched();regroup();tick();renderCmp();filter();renderTable()}
+  var pbody=$('#ev-pts tbody'),tbody2=$('#ev-teams tbody');
+  function renderPoints(){
+    if(!pbody||!E.points)return;var D={},T={};
+    (E.drivers||Object.keys(P)).forEach(function(n){D[n]={pts:0,w:0,pod:0}});
+    S.forEach(function(s){var sc=E.points[s.kind];if(!sc)return;(s.res||[]).forEach(function(m){if(!m.pos)return;
+      var d=D[m.a]||(D[m.a]={pts:0,w:0,pod:0});d.pts+=sc[m.pos-1]||0;if(s.kind==='race'){if(m.pos===1)d.w++;if(m.pos<=3)d.pod++}})});
+    var rows=Object.keys(D).map(function(n){return {n:n,v:D[n]}}).sort(function(a,b){return b.v.pts-a.v.pts||b.v.w-a.v.w||b.v.pod-a.v.pod||(a.n<b.n?-1:1)});
+    pbody.innerHTML=rows.map(function(r,i){var p=P[r.n]||{};return '<tr'+(i===0&&r.v.pts?' class="lead"':'')+'><td>'+(i+1)+'</td><td class="tm">'+avatar(r.n)+'<b>'+esc(r.n)+'</b></td><td class="hide-s">'+esc(p.captain||'')+'</td><td>'+r.v.w+'</td><td>'+r.v.pod+'</td><td><b>'+r.v.pts+'</b></td></tr>'}).join('');
+    if(tbody2){rows.forEach(function(r){var t=(P[r.n]||{}).captain;if(!t)return;(T[t]=T[t]||{pts:0,w:0}).pts+=r.v.pts;T[t].w+=r.v.w});
+      tbody2.innerHTML=Object.keys(T).map(function(t){return {t:t,v:T[t]}}).sort(function(a,b){return b.v.pts-a.v.pts||b.v.w-a.v.w||(a.t<b.t?-1:1)}).map(function(r,i){return '<tr'+(i===0&&r.v.pts?' class="lead"':'')+'><td>'+(i+1)+'</td><td class="tl"><b>'+esc(r.t)+'</b></td><td>'+r.v.w+'</td><td><b>'+r.v.pts+'</b></td></tr>'}).join('')}
+  }
+  function all(){renderSched();regroup();tick();renderCmp();filter();renderTable();renderPoints()}
   // nav.js 24h / AM-PM button calls onFmtChange()
   var prevFmt=window.onFmtChange;window.onFmtChange=function(){if(typeof prevFmt==='function')prevFmt();all();vtick()};
   segUpd();all();vtick();loadData();

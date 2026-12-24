@@ -1,0 +1,272 @@
+# ============================================================
+# Formula 1 2027 season — results
+# ============================================================
+# Edit this file, save, commit and push. The page updates on the next reload
+# (and every 5 minutes for anyone who has it open). No HTML to touch.
+#
+# SESSIONS: every Sprint, Qualifying and Grand Prix has its own header.
+# The header is the UK date and UK start time, e.g. [2027-03-14 15:00].
+# The note above each header tells you which session it is. Don't change headers.
+#
+# HOW TO ADD A RESULT: one line per position, under the session header.
+#   P1 Kimi Antonelli
+#   P2 Max Verstappen
+#   P3 George Russell
+#   ...up to P10 for a Grand Prix (P8 is enough for a Sprint, P1 to P3 for Qualifying).
+#   Add a note after a | if you like:   P1 Lando Norris | Fastest lap
+# Use the driver names exactly as listed under [players].
+# The drivers' and teams' tables work themselves out from Grand Prix and Sprint results.
+#
+# DRIVERS: name | flag | photo | team | full name   (everything after the name is optional)
+#   photo = file inside /events/players/ (only use images you have the rights to)
+#   With no photo, the driver's country flag is shown in the circle.
+#
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 14:00 IST
+
+[players]
+Kimi Antonelli | it | | Mercedes
+George Russell | gb | | Mercedes
+Lewis Hamilton | gb | | Ferrari
+Charles Leclerc | mc | | Ferrari
+Max Verstappen | nl | | Red Bull
+Isack Hadjar | fr | | Red Bull
+Lando Norris | gb | | McLaren
+Oscar Piastri | au | | McLaren
+Liam Lawson | nz | | Racing Bulls
+Arvid Lindblad | gb | | Racing Bulls
+Pierre Gasly | fr | | Alpine
+Franco Colapinto | ar | | Alpine
+Oliver Bearman | gb | | Haas
+Rafael Câmara | br | | Haas
+Nico Hülkenberg | de | | Audi
+Gabriel Bortoleto | br | | Audi
+Carlos Sainz | es | | Williams
+Alex Albon | th | | Williams
+Fernando Alonso | es | | Aston Martin
+Lance Stroll | ca | | Aston Martin
+Sergio Pérez | mx | | Cadillac
+Valtteri Bottas | fi | | Cadillac
+
+# ---------- Round 1: Bahrain Grand Prix (Sakhir) ----------
+# Bahrain Sprint — 15:00 local
+[2027-03-13 12:00]
+
+# Bahrain Qualifying — 19:00 local
+[2027-03-13 16:00]
+
+# Bahrain Grand Prix — 18:00 local
+[2027-03-14 15:00]
+
+
+# ---------- Round 2: Saudi Arabian Grand Prix (Jeddah) ----------
+# Saudi Arabia Qualifying — 20:00 local
+[2027-03-20 17:00]
+
+# Saudi Arabia Grand Prix — 21:00 local
+[2027-03-21 18:00]
+
+
+# ---------- Round 3: Australian Grand Prix (Melbourne) ----------
+# Australia Sprint — 12:00 local
+[2027-04-03 02:00]
+
+# Australia Qualifying — 16:00 local
+[2027-04-03 06:00]
+
+# Australia Grand Prix — 15:00 local
+[2027-04-04 06:00]
+
+
+# ---------- Round 4: Japanese Grand Prix (Suzuka) ----------
+# Japan Sprint — 11:00 local
+[2027-04-10 03:00]
+
+# Japan Qualifying — 15:00 local
+[2027-04-10 07:00]
+
+# Japan Grand Prix — 15:00 local
+[2027-04-11 07:00]
+
+
+# ---------- Round 5: Chinese Grand Prix (Shanghai) ----------
+# China Qualifying — 16:00 local
+[2027-04-17 09:00]
+
+# China Grand Prix — 15:00 local
+[2027-04-18 08:00]
+
+
+# ---------- Round 6: Miami Grand Prix (Miami) ----------
+# Miami Qualifying — 16:00 local
+[2027-05-01 21:00]
+
+# Miami Grand Prix — 16:00 local
+[2027-05-02 21:00]
+
+
+# ---------- Round 7: Canadian Grand Prix (Montréal) ----------
+# Canada Sprint — 12:00 local
+[2027-05-22 17:00]
+
+# Canada Qualifying — 16:00 local
+[2027-05-22 21:00]
+
+# Canada Grand Prix — 15:00 local
+[2027-05-23 20:00]
+
+
+# ---------- Round 8: Monaco Grand Prix (Monte Carlo) ----------
+# Monaco Sprint — 12:00 local
+[2027-06-05 11:00]
+
+# Monaco Qualifying — 16:00 local
+[2027-06-05 15:00]
+
+# Monaco Grand Prix — 15:00 local
+[2027-06-06 14:00]
+
+
+# ---------- Round 9: Portuguese Grand Prix (Portimão) ----------
+# Portugal Qualifying — 16:00 local
+[2027-06-19 16:00]
+
+# Portugal Grand Prix — 15:00 local
+[2027-06-20 15:00]
+
+
+# ---------- Round 10: British Grand Prix (Silverstone) ----------
+# Great Britain Sprint — 12:00 local
+[2027-07-03 12:00]
+
+# Great Britain Qualifying — 16:00 local
+[2027-07-03 16:00]
+
+# Great Britain Grand Prix — 15:00 local
+[2027-07-04 15:00]
+
+
+# ---------- Round 11: Austrian Grand Prix (Spielberg) ----------
+# Austria Qualifying — 16:00 local
+[2027-07-10 15:00]
+
+# Austria Grand Prix — 15:00 local
+[2027-07-11 14:00]
+
+
+# ---------- Round 12: Belgian Grand Prix (Spa-Francorchamps) ----------
+# Belgium Qualifying — 16:00 local
+[2027-07-24 15:00]
+
+# Belgium Grand Prix — 15:00 local
+[2027-07-25 14:00]
+
+
+# ---------- Round 13: Hungarian Grand Prix (Budapest) ----------
+# Hungary Qualifying — 16:00 local
+[2027-07-31 15:00]
+
+# Hungary Grand Prix — 15:00 local
+[2027-08-01 14:00]
+
+
+# ---------- Round 14: Italian Grand Prix (Monza) ----------
+# Italy Sprint — 12:00 local
+[2027-09-04 11:00]
+
+# Italy Qualifying — 16:00 local
+[2027-09-04 15:00]
+
+# Italy Grand Prix — 15:00 local
+[2027-09-05 14:00]
+
+
+# ---------- Round 15: Spanish Grand Prix (Madrid) ----------
+# Spain Qualifying — 16:00 local
+[2027-09-11 15:00]
+
+# Spain Grand Prix — 15:00 local
+[2027-09-12 14:00]
+
+
+# ---------- Round 16: Azerbaijan Grand Prix (Baku) ----------
+# Azerbaijan Qualifying — 16:00 local
+[2027-09-25 13:00]
+
+# Azerbaijan Grand Prix — 15:00 local
+[2027-09-26 12:00]
+
+
+# ---------- Round 17: Turkish Grand Prix (Istanbul) ----------
+# Türkiye Qualifying — 16:00 local
+[2027-10-02 14:00]
+
+# Türkiye Grand Prix — 15:00 local
+[2027-10-03 13:00]
+
+
+# ---------- Round 18: Singapore Grand Prix (Singapore) ----------
+# Singapore Qualifying — 21:00 local
+[2027-10-09 14:00]
+
+# Singapore Grand Prix — 20:00 local
+[2027-10-10 13:00]
+
+
+# ---------- Round 19: United States Grand Prix (Austin) ----------
+# USA Qualifying — 16:00 local
+[2027-10-23 22:00]
+
+# USA Grand Prix — 15:00 local
+[2027-10-24 21:00]
+
+
+# ---------- Round 20: Mexico City Grand Prix (Mexico City) ----------
+# Mexico Qualifying — 15:00 local
+[2027-10-30 22:00]
+
+# Mexico Grand Prix — 14:00 local
+[2027-10-31 20:00]
+
+
+# ---------- Round 21: São Paulo Grand Prix (São Paulo) ----------
+# Brazil Sprint — 11:00 local
+[2027-11-06 14:00]
+
+# Brazil Qualifying — 15:00 local
+[2027-11-06 18:00]
+
+# Brazil Grand Prix — 14:00 local
+[2027-11-07 17:00]
+
+
+# ---------- Round 22: Las Vegas Grand Prix (Las Vegas) ----------
+# Las Vegas Qualifying — 20:00 local
+[2027-11-20 04:00]
+
+# Las Vegas Grand Prix — 20:00 local
+[2027-11-21 04:00]
+
+
+# ---------- Round 23: Qatar Grand Prix (Lusail) ----------
+# Qatar Sprint — 17:00 local
+[2027-12-04 14:00]
+
+# Qatar Qualifying — 21:00 local
+[2027-12-04 18:00]
+
+# Qatar Grand Prix — 19:00 local
+[2027-12-05 16:00]
+
+
+# ---------- Round 24: Abu Dhabi Grand Prix (Yas Marina) ----------
+# Abu Dhabi Sprint — 14:00 local
+[2027-12-11 10:00]
+
+# Abu Dhabi Qualifying — 18:00 local
+[2027-12-11 14:00]
+
+# Abu Dhabi Grand Prix — 17:00 local
+[2027-12-12 13:00]
+

@@ -296,6 +296,28 @@
 .av>i.fl{background-size:cover!important;background-position:center;background-repeat:no-repeat;background-color:#E2E7EF;font-size:0!important;color:transparent}
 .av>i.fl:before{content:none}
 
+/* ---------- finishing-order results (F1) ---------- */
+.ev-m li.ps{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:10px;background:#F7F9FC;font-size:14px}
+.ev-m li.ps .pn{flex:none;width:30px;font-weight:800;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ev-m li.ps b{font-weight:700}
+.ev-m li.ps small{color:var(--muted);font-size:12.5px;margin-left:auto}
+.ev-m li.ps.p1{background:#FFF7E0}.ev-m li.ps.p1 .pn{color:#A87700}
+.ev-m li.ps.p2{background:#F1F3F7}.ev-m li.ps.p3{background:#FBF0E8}.ev-m li.ps.p3 .pn{color:#9A5B2E}
+.ev-m li.ps.p1 .av>i,.ev-m li.ps.p1 .av>img{box-shadow:0 0 0 2px #fff,0 0 0 3.5px #E0A800}
+.ev-m li.ps-more{list-style:none}
+.ev-m li.ps-more summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--blue);padding:6px 10px}
+.ev-m li.ps-more ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:4px}
+.ev-m:empty{display:none}
+.ev-tbc{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:2px 8px;border-radius:999px;background:#FFF4DB;color:#8A5A00;font-size:11px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;vertical-align:middle}
+.ev-rd .fi{width:18px;height:13px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ev-table td.tl{text-align:left}
+.ev-circuits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+@media (max-width:1020px){.ev-circuits{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- theme: F1 (asphalt, racing red, chequered) ---------- */
+.ev-page.ev-f1{--glow1:rgba(225,6,0,.30);--glow2:rgba(30,94,255,.22);--glow3:rgba(255,255,255,.10);--stripe:repeating-linear-gradient(90deg,#15151E 0 12px,#fff 12px 24px);--stripe2:linear-gradient(90deg,#E10600 0 50%,#15151E 50%);--icon:#FF4D45;--herobg:#121218}
+.ev-f1 .ev-board{transform:rotate(-4deg)}
+
 /* ---------- draws ---------- */
 .ev-m .pl.draw{background:#F4F6FA}.ev-m .pl.draw b{font-weight:700}
 
@@ -416,3 +438,6 @@
   .ev-cities{grid-template-columns:minmax(0,1fr)}
   .ev-m .av{display:none}
 }
+.ev-h3{margin:18px 0 8px;font-size:15px;font-weight:800}
+.ev-m li.ps .dt{order:9;flex:none;background:none;border:0;padding:0;margin:0 0 0 8px;font-size:12px;color:var(--muted);width:auto;grid-column:auto}
+@media (max-width:520px){.ev-m li.ps{flex-wrap:wrap}.ev-m li.ps .dt{margin-left:40px;width:100%}}
