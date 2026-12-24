@@ -292,6 +292,33 @@
 .ev-group .av>img,.ev-group .av>i{display:flex;width:30px;height:30px;border-radius:50%;object-fit:cover;align-items:center;justify-content:center;font-style:normal;font-size:11px;font-weight:800;color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px #E2E7EF}
 .ev-group .av .fi{position:absolute;right:-4px;bottom:-2px;width:15px;height:11px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
 
+/* ---------- draws ---------- */
+.ev-m .pl.draw{background:#F4F6FA}.ev-m .pl.draw b{font-weight:700}
+
+/* ---------- several venues ---------- */
+.ev-stadia{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ev-stad{display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);border-radius:12px;padding:10px 11px;text-decoration:none!important;color:var(--text);background:#fff}
+.ev-stad:hover{border-color:var(--blue)}
+.ev-stad b{font-size:14px;display:flex;align-items:center;gap:6px}
+.ev-stad b .fi{width:18px;height:13px;border-radius:2px;flex:none}
+.ev-stad span{font-size:12.5px;color:var(--muted)}
+.ev-stad em{font-style:normal;font-size:13px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}
+
+/* ---------- standings ---------- */
+.ev-table table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.ev-table th{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);text-align:center;padding:8px 6px;border-bottom:1px solid var(--line)}
+.ev-table td{text-align:center;padding:8px 6px;border-bottom:1px solid #F0F2F6}
+.ev-table th:nth-child(2),.ev-table td.tm{text-align:left}
+.ev-table td.tm{display:flex;align-items:center;gap:9px}
+.ev-table tr.lead td{background:#F2FBF5}
+.ev-table .av{position:relative;flex:none;width:28px;height:28px}
+.ev-table .av>img,.ev-table .av>i{display:flex;width:28px;height:28px;border-radius:50%;object-fit:cover;align-items:center;justify-content:center;font-style:normal;font-size:10.5px;font-weight:800;color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px #E2E7EF}
+.ev-table .av .fi{position:absolute;right:-4px;bottom:-2px;width:14px;height:10px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
+
+/* ---------- theme: rugby (turf green, posts white, gold) ---------- */
+.ev-page.ev-rugby{--glow1:rgba(30,94,255,.32);--glow2:rgba(22,138,76,.34);--glow3:rgba(233,196,106,.18);--stripe:linear-gradient(90deg,#0D2240 0 25%,#178A4C 25% 50%,#fff 50% 75%,#D4A72C 75%);--stripe2:linear-gradient(90deg,#0D2240 0 25%,#178A4C 25% 50%,#1E5EFF 50% 75%,#D4A72C 75%);--icon:#E9C46A;--herobg:#0A1E36}
+.ev-rugby .ev-board{transform:rotate(-6deg)}
+
 /* ---------- add-to-calendar menu ---------- */
 .ev-calmenu{position:absolute;z-index:1100;width:320px;max-width:calc(100vw - 24px);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(13,34,64,.22);padding:8px;font-family:Inter,system-ui,sans-serif}
 .ev-calmenu[hidden],.ev-calbg[hidden]{display:none}
@@ -370,6 +397,8 @@
   .ev-m .sc{padding:0 9px}
   .ev-faq{grid-template-columns:minmax(0,1fr)}
   .ev-groups{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .ev-table .hide-s{display:none}
+  .ev-table td,.ev-table th{padding:7px 4px}
   .ev-share-end{flex-direction:column;align-items:flex-start}
   .ev-page{padding-bottom:66px}
   .ev-bnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(13,34,64,.08);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}

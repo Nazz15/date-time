@@ -1,0 +1,85 @@
+# ============================================================
+# Six Nations Championship 2027 — fixtures and results
+# ============================================================
+# Edit this file, save, commit and push. The page picks up changes on the next
+# reload (and every 5 minutes for anyone who has it open). No HTML to touch.
+#
+# SESSIONS: one per match. The header is the date and the UK kick-off time (GMT),
+# exactly as the official fixture list shows it, e.g. [2027-02-05 20:10].
+# Don't change the headers unless a kick-off time moves (then ask for a rebuild).
+#
+# HOW TO WRITE A MATCH (one line under its header, home team first):
+#   Not played yet:   Ireland v England
+#   Result:           Ireland 27-20 England
+#   Bonus points:     Ireland 27-20 England | Bonus: Ireland, England
+#     - list every team that earned a bonus point (4+ tries, or losing by 7 or fewer)
+#     - a team that earned both bonus points is listed twice: Bonus: Ireland, Ireland
+#   The table on the page works itself out: 4 points a win, 2 a draw, bonus points,
+#   and 3 extra points for a Grand Slam.
+#
+# TEAMS: name | flag | photo | captain | full name   (everything after the name is optional)
+#   photo   = captain's photo file inside /events/players/ (only use images you have the rights to)
+#   captain = captain's name, shown when someone hovers the team badge
+#   Use exactly the same team name here and in the matches.
+#
+# Lines starting with # are notes and are ignored.
+
+updated: 24 Dec 2026, 12:00 IST
+
+[players]
+England | gb-eng
+France | fr
+Ireland | ie
+Italy | it
+Scotland | gb-sct
+Wales | gb-wls
+
+# ---------- Round 1 ----------
+[2027-02-05 20:10]
+Ireland v England
+
+[2027-02-06 14:10]
+Scotland v Italy
+
+[2027-02-06 16:40]
+France v Wales
+
+# ---------- Round 2 ----------
+[2027-02-13 14:10]
+Italy v Ireland
+
+[2027-02-13 16:40]
+Scotland v Wales
+
+[2027-02-14 15:10]
+England v France
+
+# ---------- Round 3 ----------
+[2027-02-20 14:10]
+Wales v Ireland
+
+[2027-02-20 16:40]
+England v Italy
+
+[2027-02-21 15:10]
+France v Scotland
+
+# ---------- Round 4 (after the fallow week) ----------
+[2027-03-05 20:10]
+Scotland v Ireland
+
+[2027-03-06 14:10]
+Italy v France
+
+[2027-03-06 16:40]
+Wales v England
+
+# ---------- Round 5: Super Saturday ----------
+[2027-03-13 14:10]
+Italy v Wales
+
+[2027-03-13 16:40]
+England v Scotland
+
+[2027-03-13 20:10]
+Ireland v France

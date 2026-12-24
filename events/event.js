@@ -80,11 +80,11 @@
     $$('[data-next]').forEach(function(el){
       var k=el.dataset.next;
       if(!n){el.textContent=k==='title'?'See the results below':'';return}
-      if(k==='title')el.textContent=n.label;
+      if(k==='title')el.textContent=n.title?n.title+' · '+n.label:n.label;
       if(n.tba){if(k==='local')el.textContent=dlong(n.t);if(k==='day')el.textContent='Kick-off time to be confirmed';if(k==='venue')el.textContent=(n.where||E.venue.name+', '+E.venue.city);return}
       if(k==='local')el.textContent=hm(n.t,z)+' '+(mode==='venue'?abbr(n.t,E.venue.tz):abbr(n.t,z));
       if(k==='day')el.textContent=rel(n.t,z);
-      if(k==='venue')el.textContent=mode==='venue'?'Venue time in '+E.venue.city:hm(n.t,E.venue.tz)+' in '+E.venue.city+' ('+abbr(n.t,E.venue.tz)+') · '+WL[watch(n.t,z)]+' for you';
+      if(k==='venue')el.textContent=n.where?(hm(n.t,n.vtz||E.venue.tz)+' local at '+n.where):mode==='venue'?'Venue time in '+E.venue.city:hm(n.t,E.venue.tz)+' in '+E.venue.city+' ('+abbr(n.t,E.venue.tz)+') · '+WL[watch(n.t,z)]+' for you';
     });
     var cd=$('#ev-cd');
     if(cd){var d=n?Math.max(0,(live?n.end:n.t)-now):0,s=Math.floor(d/1000);
@@ -112,16 +112,16 @@
     return '<span class="av" title="'+esc(tip)+'">'+inner+(p.flag?'<span class="fi fi-'+esc(p.flag)+'" aria-hidden="true"></span>':'')+'</span>'}
   function matchLi(m){var a=m.a,b=m.b;
     if(m.sa==null)return '<li data-m class="mt"><span class="pl a">'+avatar(a)+'<b>'+esc(a)+'</b></span><span class="vs">vs</span><span class="pl b"><b>'+esc(b)+'</b>'+avatar(b)+'</span></li>';
-    var wa=m.sa>m.sb;
-    return '<li data-m class="mt res"><span class="pl a '+(wa?'win':'lose')+'">'+avatar(a)+'<b>'+esc(a)+'</b></span><span class="sc" aria-label="'+m.sa+' to '+m.sb+'">'+m.sa+'<i>–</i>'+m.sb+'</span><span class="pl b '+(wa?'lose':'win')+'"><b>'+esc(b)+'</b>'+avatar(b)+'</span>'+(m.d?'<span class="dt">'+esc(m.d)+'</span>':'')+'</li>'}
+    var wa=m.sa>m.sb,dr=m.sa===m.sb,ca=dr?'draw':wa?'win':'lose',cb=dr?'draw':wa?'lose':'win';
+    return '<li data-m class="mt res"><span class="pl a '+ca+'">'+avatar(a)+'<b>'+esc(a)+'</b></span><span class="sc" aria-label="'+m.sa+' to '+m.sb+'">'+m.sa+'<i>–</i>'+m.sb+'</span><span class="pl b '+cb+'"><b>'+esc(b)+'</b>'+avatar(b)+'</span>'+(m.d?'<span class="dt">'+esc(m.d)+'</span>':'')+'</li>'}
   function plain(m){return m.sa==null?m.a+' v '+m.b:m.a+' '+m.sa+'-'+m.sb+' '+m.b}
   function parseTxt(txt){
-    var out={updated:'',players:{},sessions:{}},sec=null,HDR=/^\[\s*(\d{4}-\d{2}-\d{2})\s+([A-Za-z]+)\s*\]$/,RES=/^(.+?)\s+(\d+)\s*-\s*(\d+)\s+(.+?)(?:\s*\|\s*(.*))?$/,FIX=/^(.+?)\s+(?:v|vs|vs\.)\s+(.+)$/i;
+    var out={updated:'',players:{},sessions:{}},sec=null,HDR=/^\[\s*(\d{4}-\d{2}-\d{2})\s+(\d{1,2}:\d{2}|[A-Za-z]+)\s*\]$/,RES=/^(.+?)\s+(\d+)\s*-\s*(\d+)\s+(.+?)(?:\s*\|\s*(.*))?$/,FIX=/^(.+?)\s+(?:v|vs|vs\.)\s+(.+)$/i;
     txt.replace(/\r/g,'').split('\n').forEach(function(raw){
       if(/^\s*#/.test(raw))return;var line=raw.split('#')[0].trim();if(!line)return;var low=line.toLowerCase(),m;
       if(low.indexOf('updated:')===0){out.updated=line.slice(8).trim();return}
       if(low==='[players]'){sec='players';return}
-      if((m=HDR.exec(line))){sec=m[1]+'-'+m[2][0].toLowerCase();out.sessions[sec]=out.sessions[sec]||[];return}
+      if((m=HDR.exec(line))){sec=m[1]+'-'+(m[2].indexOf(':')>-1?('0'+m[2].replace(':','')).slice(-4):m[2][0].toLowerCase());out.sessions[sec]=out.sessions[sec]||[];return}
       if(sec==='players'){var p=line.split('|').map(function(x){return x.trim()});out.players[p[0]]={flag:(p[1]||'').toLowerCase(),photo:p[2]||'',captain:p[3]||'',full:p[4]||''};return}
       if(!sec)return;
       if((m=RES.exec(line))){out.sessions[sec].push({a:m[1].trim(),b:m[4].trim(),sa:+m[2],sb:+m[3],d:(m[5]||'').trim()});return}
@@ -132,7 +132,7 @@
   function applyData(d){
     Object.keys(d.players).forEach(function(k){P[k]=d.players[k]});
     Object.keys(d.sessions).forEach(function(id){var list=d.sessions[id],r=byId[id];if(!r){if(window.console)console.warn('Results file: no session called',id);return}
-      if(!list.length)return;var i=+r.dataset.i;S[i].matches=list.map(plain);
+      if(!list.length)return;var i=+r.dataset.i;S[i].matches=list.map(plain);S[i].res=list;
       var ul=$('.ev-m',r);if(ul)ul.innerHTML=list.map(matchLi).join('');
       r.dataset.res=list.filter(function(m){return m.sa!=null}).length});
     var u=$('#ev-updt');if(u&&d.updated)u.textContent=d.updated;
@@ -140,7 +140,7 @@
   function loadData(){
     if(!E.dataUrl||!window.fetch)return;
     fetch(E.dataUrl,{cache:'no-cache'}).then(function(r){return r.ok?r.text():Promise.reject(r.status)}).then(function(t){
-      if(t===lastTxt)return;lastTxt=t;applyData(parseTxt(t));renderSched();regroup();counts();filter();tick();
+      if(t===lastTxt)return;lastTxt=t;applyData(parseTxt(t));renderSched();regroup();counts();filter();tick();renderTable();
     }).catch(function(e){if(window.console)console.warn('Results file not loaded',e)});
   }
 
@@ -154,7 +154,7 @@
       var w=watch(s.t,z);
       $('.ev-lt',r).textContent=hm(s.t,z);
       $('.ev-ld',r).textContent=abbr(s.t,z);
-      $('.ev-vt',r).textContent=mode==='venue'?s.fmt+' · '+(s.desc||(s.n+(s.n===1?' match':' matches'))):(hm(s.t,E.venue.tz)+' '+day(s.t,E.venue.tz)+' in '+E.venue.city+' · '+WL[w]+' for you');
+      $('.ev-vt',r).textContent=s.where?(s.where+' · '+hm(s.t,s.vtz||E.venue.tz)+' local'+(mode==='venue'?'':' · '+WL[w]+' for you')):mode==='venue'?s.fmt+' · '+(s.desc||(s.n+(s.n===1?' match':' matches'))):(hm(s.t,E.venue.tz)+' '+day(s.t,E.venue.tz)+' in '+E.venue.city+' · '+WL[w]+' for you');
       var pc=$('.ev-pc',r);if(pc)pc.innerHTML=others.map(function(c){var dd=ymd(s.t,c.tz)!==ymd(s.t,z);return '<span>'+(c.cc?flag(c.cc):'')+esc(short(c))+' <b>'+hm(s.t,c.tz)+'</b>'+(dd?' '+wd(s.t,c.tz):'')+'</span>'}).join('');
       r.classList.remove('w1','w2','w3');r.classList.add('w'+w);
     });
@@ -207,9 +207,9 @@
   function icsDate(t){return new Date(t).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}
   function isoZ(t){return new Date(t).toISOString().replace(/\.\d{3}/,'')}
   function icsEsc(s){return String(s).replace(/([,;\\])/g,'\\$1').replace(/\n/g,'\\n')}
-  function calTitle(s){return E.short+': '+s.label}
+  function calTitle(s){return E.short+': '+(s.title||s.label)}
   function calLoc(){return E.venue.name+', '+E.venue.city}
-  function calBody(s){return (s.matches.length?s.matches.join('\n')+'\n\n':'')+(s.tba?'Kick-off time to be confirmed. ':'Starts '+hm(s.t,E.venue.tz)+' '+abbr(s.t,E.venue.tz)+' in '+E.venue.city+'. ')+'Times and order of play can change.\nLive schedule in your time zone: '+E.url}
+  function calBody(s){return (s.matches.length?s.matches.join('\n')+'\n\n':'')+(s.tba?'Kick-off time to be confirmed. ':'Starts '+hm(s.t,s.vtz||E.venue.tz)+' '+abbr(s.t,s.vtz||E.venue.tz)+' in '+(s.city||E.venue.city)+'. ')+'Times and order of play can change.\nLive schedule in your time zone: '+E.url}
   function ymdV(t,plus){var d=new Date(t+(plus||0)*864e5);return fmt(d.getTime(),E.venue.tz,{year:'numeric'})+'-'+fmt(d.getTime(),E.venue.tz,{month:'2-digit'})+'-'+fmt(d.getTime(),E.venue.tz,{day:'2-digit'})}
   function calLoc2(s){return s.where||calLoc()}
   function enc(x){return encodeURIComponent(x)}
@@ -221,7 +221,7 @@
     return host+'/calendar/0/action/compose?rru=addevent&path=%2Fcalendar%2Faction%2Fcompose&subject='+enc(calTitle(s))+se+'&body='+enc(calBody(s))+'&location='+enc(calLoc2(s));
   }
   function vevent(s){return ['BEGIN:VEVENT','UID:'+E.slug+'-'+s.id+'@timezonebudy.com','DTSTAMP:'+icsDate(Date.now()),s.tba?'DTSTART;VALUE=DATE:'+ymdV(s.t+36e5).replace(/-/g,''):'DTSTART:'+icsDate(s.t),s.tba?'DTEND;VALUE=DATE:'+ymdV(s.t+36e5,1).replace(/-/g,''):'DTEND:'+icsDate(s.end),
-    'SUMMARY:'+icsEsc(calTitle(s)),'LOCATION:'+icsEsc(calLoc()),'DESCRIPTION:'+icsEsc(calBody(s)),'END:VEVENT'].join('\r\n')}
+    'SUMMARY:'+icsEsc(calTitle(s)),'LOCATION:'+icsEsc(calLoc2(s)),'DESCRIPTION:'+icsEsc(calBody(s)),'END:VEVENT'].join('\r\n')}
   function dlIcs(list,name){
     var txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//TimezoneBuddy//Events//EN','CALSCALE:GREGORIAN'].concat(list.map(vevent)).concat(['END:VCALENDAR']).join('\r\n');
     var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download=name+'.ics';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
@@ -272,7 +272,7 @@
   // ---- your cities
   var cmpSel=$('#ev-cmp-s'),cmpBox=$('#ev-cities'),addIn=$('#ev-add');
   var REF=(E.refTimes||[]).map(function(r){return {t:Date.parse(r.utc),label:r.label}});
-  if(cmpSel){cmpSel.innerHTML=REF.map(function(r,i){return '<option value="r'+i+'">'+esc(r.label)+'</option>'}).join('')+S.map(function(s,i){return s.tba?'':'<option value="'+i+'">'+esc(day(s.t,E.venue.tz)+' · '+s.label)+'</option>'}).join('');
+  if(cmpSel){cmpSel.innerHTML=REF.map(function(r,i){return '<option value="r'+i+'">'+esc(r.label)+'</option>'}).join('')+S.map(function(s,i){return s.tba?'':'<option value="'+i+'">'+esc(day(s.t,E.venue.tz)+' · '+(s.title||s.label))+'</option>'}).join('');
     var n0=nextSes(Date.now());cmpSel.value=REF.length?'r'+(E.refDefault||0):(n0?S.indexOf(n0):S.length-1);cmpSel.addEventListener('change',renderCmp);}
   function saveCities(){LS.set('ev-cities',cities)}
   function others(){return cities.filter(function(c){return c.tz!==me.tz||short(c)!==short(me)})}
@@ -328,7 +328,7 @@
       var ss=$('#ev-sunset');if(ss&&d.daily&&d.daily.sunset)ss.textContent=d.daily.sunset[0].slice(11,16);
     }).catch(function(){wx.textContent='Unavailable'});}
   var vclock=$('#ev-vclock');
-  function vtick(){if(vclock)vclock.textContent=hm(Date.now(),E.venue.tz)+' '+abbr(Date.now(),E.venue.tz)}
+  function vtick(){var n=Date.now();if(vclock)vclock.textContent=hm(n,E.venue.tz)+' '+abbr(n,E.venue.tz);$$('[data-clock-tz]').forEach(function(c){c.textContent=hm(n,c.dataset.clockTz)+' '+abbr(n,c.dataset.clockTz)})}
   var apple=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)&&!/Android/.test(navigator.userAgent);
   var ov=$('#ev-mapopen');if(ov&&apple){ov.href=ov.dataset.apple;ov.setAttribute('aria-label','Open '+E.venue.name+' in Apple Maps')}
   var ovl=$('#ev-maplbl');if(ovl&&apple)ovl.textContent='Open in Apple Maps';
@@ -354,7 +354,19 @@
   if(bn.length&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)bn.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
     bn.forEach(function(a){var t=$(a.getAttribute('href'));if(t)io.observe(t)})}
 
-  function all(){renderSched();regroup();tick();renderCmp();filter()}
+  // ---- standings (round-robin team events): 4 win, 2 draw, bonus points via '| Bonus: Team, Team', +3 for a Grand Slam
+  var tbody=$('#ev-table tbody');
+  function renderTable(){
+    if(!tbody||!E.table)return;var T={};E.table.forEach(function(t){T[t]={p:0,w:0,d:0,l:0,pf:0,pa:0,bp:0}});
+    S.forEach(function(s){(s.res||[]).forEach(function(m){if(m.sa==null||!T[m.a]||!T[m.b])return;var A=T[m.a],B=T[m.b];
+      A.p++;B.p++;A.pf+=m.sa;A.pa+=m.sb;B.pf+=m.sb;B.pa+=m.sa;
+      if(m.sa>m.sb){A.w++;B.l++}else if(m.sa<m.sb){B.w++;A.l++}else{A.d++;B.d++}
+      var d=(m.d||'').toLowerCase(),i=d.indexOf('bonus:');if(i>-1)d.slice(i+6).split(',').forEach(function(n){n=n.trim();E.table.forEach(function(t){if(t.toLowerCase()===n)T[t].bp++})})})});
+    var rows=E.table.map(function(t){var v=T[t],gs=v.w===E.table.length-1?3:0;return {t:t,v:v,pd:v.pf-v.pa,gs:gs,pts:v.w*4+v.d*2+v.bp+gs}});
+    rows.sort(function(a,b){return b.pts-a.pts||b.pd-a.pd||b.v.pf-a.v.pf||(a.t<b.t?-1:1)});
+    tbody.innerHTML=rows.map(function(r,i){var v=r.v;return '<tr'+(i===0&&v.p?' class="lead"':'')+'><td>'+(i+1)+'</td><td class="tm">'+avatar(r.t)+'<b>'+esc(r.t)+'</b></td><td>'+v.p+'</td><td>'+v.w+'</td><td>'+v.d+'</td><td>'+v.l+'</td><td class="hide-s">'+v.pf+'</td><td class="hide-s">'+v.pa+'</td><td>'+(r.pd>0?'+':'')+r.pd+'</td><td>'+(v.bp+r.gs)+'</td><td><b>'+r.pts+'</b></td></tr>'}).join('');
+  }
+  function all(){renderSched();regroup();tick();renderCmp();filter();renderTable()}
   // nav.js 24h / AM-PM button calls onFmtChange()
   var prevFmt=window.onFmtChange;window.onFmtChange=function(){if(typeof prevFmt==='function')prevFmt();all();vtick()};
   segUpd();all();vtick();loadData();
