@@ -174,8 +174,8 @@
 .ev-m .pl.a{justify-content:flex-end;text-align:right}
 .ev-m .pl.b{justify-content:flex-start}
 .ev-m .av{position:relative;flex:none;width:34px;height:34px}
-.ev-m .av>img,.ev-m .av>i{display:flex;width:34px;height:34px;border-radius:50%;object-fit:cover;align-items:center;justify-content:center;font-style:normal;font-size:12.5px;font-weight:800;color:#fff;letter-spacing:.02em;box-shadow:0 0 0 2px #fff,0 0 0 3px #E2E7EF;background:#E2E7EF}
-.ev-m .av .fi{position:absolute;right:-4px;bottom:-2px;width:16px;height:12px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
+.ev-m .av>img,.ev-m .av>i{display:flex;width:34px;height:34px;border-radius:50%;object-fit:cover;align-items:center;justify-content:center;font-style:normal;font-size:12.5px;font-weight:800;color:#fff;letter-spacing:.02em;box-shadow:0 0 0 2px #fff,0 0 0 3px #E2E7EF;background-color:#E2E7EF}
+.ev-m .av>span.fi{position:absolute;right:-4px;bottom:-2px;width:16px;height:12px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
 .ev-m .pl.win .av>img,.ev-m .pl.win .av>i{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--green)}
 .ev-m .pl.lose .av>img,.ev-m .pl.lose .av>i{filter:grayscale(.9);opacity:.65}
 .ev-m .dt{grid-column:1/4;text-align:center;font-size:12.5px;color:var(--muted);padding:5px 10px;border-top:1px solid var(--line);background:#fff;font-variant-numeric:tabular-nums}
@@ -188,7 +188,7 @@
 .ev-m .pl.win.b b::after{content:" ✓";color:var(--green)}
 .ev-m .pl.lose{background:#F3F4F6}
 .ev-m .pl.lose b{color:#8A93A3;font-weight:500}
-.ev-m .pl.lose .av .fi{filter:grayscale(.85);opacity:.7}
+.ev-m .pl.lose .av>span.fi{filter:grayscale(.85);opacity:.7}
 .ev-m li.hit{box-shadow:0 0 0 2px var(--gold)}
 .ev-m li.tbc{display:flex;align-items:center;gap:8px;border:1px dashed #D5D9E0;border-radius:10px;padding:9px 12px;font-size:13.5px;color:var(--muted)}
 .ev-pc{grid-column:1/3;display:flex;flex-wrap:wrap;gap:6px}
@@ -290,7 +290,11 @@
 .ev-group li small{margin-left:auto;font-size:11.5px;font-weight:700;color:var(--muted);background:#F1F3F7;border-radius:999px;padding:2px 8px}
 .ev-group .av{position:relative;flex:none;width:30px;height:30px}
 .ev-group .av>img,.ev-group .av>i{display:flex;width:30px;height:30px;border-radius:50%;object-fit:cover;align-items:center;justify-content:center;font-style:normal;font-size:11px;font-weight:800;color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px #E2E7EF}
-.ev-group .av .fi{position:absolute;right:-4px;bottom:-2px;width:15px;height:11px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
+.ev-group .av>span.fi{position:absolute;right:-4px;bottom:-2px;width:15px;height:11px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
+
+/* ---------- flag avatars (no photo): the flag fills the circle ---------- */
+.av>i.fl{background-size:cover!important;background-position:center;background-repeat:no-repeat;background-color:#E2E7EF;font-size:0!important;color:transparent}
+.av>i.fl:before{content:none}
 
 /* ---------- draws ---------- */
 .ev-m .pl.draw{background:#F4F6FA}.ev-m .pl.draw b{font-weight:700}
@@ -313,7 +317,7 @@
 .ev-table tr.lead td{background:#F2FBF5}
 .ev-table .av{position:relative;flex:none;width:28px;height:28px}
 .ev-table .av>img,.ev-table .av>i{display:flex;width:28px;height:28px;border-radius:50%;object-fit:cover;align-items:center;justify-content:center;font-style:normal;font-size:10.5px;font-weight:800;color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px #E2E7EF}
-.ev-table .av .fi{position:absolute;right:-4px;bottom:-2px;width:14px;height:10px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
+.ev-table .av>span.fi{position:absolute;right:-4px;bottom:-2px;width:14px;height:10px;border-radius:2px;box-shadow:0 0 0 1.5px #fff;background-size:cover}
 
 /* ---------- theme: rugby (turf green, posts white, gold) ---------- */
 .ev-page.ev-rugby{--glow1:rgba(30,94,255,.32);--glow2:rgba(22,138,76,.34);--glow3:rgba(233,196,106,.18);--stripe:linear-gradient(90deg,#0D2240 0 25%,#178A4C 25% 50%,#fff 50% 75%,#D4A72C 75%);--stripe2:linear-gradient(90deg,#0D2240 0 25%,#178A4C 25% 50%,#1E5EFF 50% 75%,#D4A72C 75%);--icon:#E9C46A;--herobg:#0A1E36}

@@ -108,8 +108,9 @@
   function initials(n){var c=n.split(/[\s.\-']+/).filter(function(w){return w&&w[0]!==w[0].toLowerCase()}).map(function(w){return w[0]}).join('');return (c.slice(0,2)||n.slice(0,1)).toUpperCase()}
   function colour(n){var s=0;for(var i=0;i<n.length;i++)s+=n.charCodeAt(i);return PAL[s%PAL.length]}
   function avatar(n){var p=P[n]||{},ph=p.photo||'',src=ph?(ph.indexOf('/')>-1?ph:'/events/players/'+ph):'',tip=(p.full||n)+(p.captain?' (captain: '+p.captain+')':'');
-    var inner=src?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async">':'<i style="background:'+colour(n)+'">'+esc(initials(n))+'</i>';
-    return '<span class="av" title="'+esc(tip)+'">'+inner+(p.flag?'<span class="fi fi-'+esc(p.flag)+'" aria-hidden="true"></span>':'')+'</span>'}
+    // photo first (badge shows the flag); no photo -> the flag fills the circle; neither -> initials
+    var inner=src?'<img src="'+esc(src)+'" alt="" loading="lazy" decoding="async">':p.flag?'<i class="fl fi fis fi-'+esc(p.flag)+'" aria-hidden="true"></i>':'<i style="background:'+colour(n)+'">'+esc(initials(n))+'</i>';
+    return '<span class="av'+(!src&&p.flag?' flag':'')+'" title="'+esc(tip)+'">'+inner+(src&&p.flag?'<span class="fi fi-'+esc(p.flag)+'" aria-hidden="true"></span>':'')+'</span>'}
   function matchLi(m){var a=m.a,b=m.b;
     if(m.sa==null)return '<li data-m class="mt"><span class="pl a">'+avatar(a)+'<b>'+esc(a)+'</b></span><span class="vs">vs</span><span class="pl b"><b>'+esc(b)+'</b>'+avatar(b)+'</span></li>';
     var wa=m.sa>m.sb,dr=m.sa===m.sb,ca=dr?'draw':wa?'win':'lose',cb=dr?'draw':wa?'lose':'win';
