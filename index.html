@@ -10,17 +10,16 @@
 })();
 </script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Check the current time anywhere, convert time zones instantly, find meeting times across cities, and see live time and weather around the world.">
 <title>TimezoneBudy — Current Time Anywhere, Time Zone Converter &amp; Meeting Planner</title>
 <link rel="canonical" href="https://timezonebudy.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="/main.css?v=3">
-<link rel="stylesheet" href="/footer.css?v=3">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0d2240">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
@@ -40,308 +39,430 @@
 </script>
 
 <style>
-/* ===== Homepage v2 — scoped hn- ===== */
-.hn-wrap{max-width:1180px;margin:0 auto;padding:0 20px;}
-.hn-sec{margin:44px auto;}
-.hn-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 18px;flex-wrap:wrap;}
-.hn-head h2{font-size:24px;font-weight:700;margin:0;color:var(--clr-text);letter-spacing:-.01em;}
-.hn-head p{margin:4px 0 0;font-size:15px;color:var(--clr-text2);}
-.hn-link{font-size:14px;font-weight:600;color:var(--clr-brand);text-decoration:none;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
-.hn-link:hover{text-decoration:underline;}
-.hn-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 20px;border-radius:10px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;border:0;background:var(--clr-brand);color:#fff;}
-.hn-btn:hover{filter:brightness(1.08);}
-.hn-btn.ghost{background:transparent;color:var(--clr-text);border:1px solid var(--clr-border2);}
-.hn-btn.ghost:hover{border-color:var(--clr-brand);color:var(--clr-brand);filter:none;}
+/* ===== Homepage v3 — scoped hn- ===== */
+:root{--h-blue:#1769E8;--h-link:#1259c7;--h-navy:#142B50;--h-text2:#4a5b78;--h-sky:#EAF4FF;--h-sky2:#d3e8ff;--h-yel:#FFF4D6;--h-grn:#E5F7EF;--h-pnk:#FCE8EE;--h-vio:#EFEBFD;--h-page:#fff;--h-card:#fff;--h-alt:#F5F7FB;--h-line:#dfe7f2;--h-line2:#c6d4e8;--h-sand:#FFD470;--h-red:#c22f45;--h-sh:0 1px 2px rgba(20,43,80,.05),0 6px 18px rgba(20,43,80,.06);}
+[data-theme=dark]{--h-blue:#2f7ef0;--h-link:#86b9ff;--h-navy:#eaf1fc;--h-text2:#a6b5cc;--h-sky:#14243c;--h-sky2:#1a3357;--h-yel:#2f2917;--h-grn:#15302a;--h-pnk:#33202a;--h-vio:#25213d;--h-page:#0d1522;--h-card:#141e2e;--h-alt:#182438;--h-line:#26354c;--h-line2:#374a68;--h-sand:#7a5f22;--h-red:#ff8d9d;--h-sh:none;}
+body{background:var(--h-page);color:var(--h-navy);}
+.hn-wrap{max-width:1200px;margin:0 auto;padding:0 24px;}
+.hn-sec{margin:56px auto;}
+.hn-num,.hn-clock,.hn-res-t{font-variant-numeric:tabular-nums;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+main a:hover,.hn-foot a:hover,.hn-nav a:hover{text-decoration:none;}
+.hn-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 20px;margin:0 0 20px;flex-wrap:wrap;}
+.hn-head h2{font-size:26px;line-height:1.2;font-weight:700;margin:0;color:var(--h-navy);letter-spacing:-.015em;display:flex;align-items:center;gap:10px;}
+.hn-head h2 i{color:var(--h-link);font-size:26px;}
+.hn-head p{margin:6px 0 0;font-size:15.5px;line-height:1.5;color:var(--h-text2);max-width:68ch;}
+.hn-link{font-size:15px;font-weight:600;color:var(--h-link);text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:32px;}
+main .hn-link:hover{text-decoration:underline;}
+.hn-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font:600 15.5px Inter,sans-serif;text-decoration:none;cursor:pointer;border:0;background:var(--h-blue);color:#fff;white-space:nowrap;}
+.hn-btn:hover{background:#0f57c6;}
+.hn-btn.ghost{background:transparent;color:var(--h-link);border:1px solid var(--h-line2);}
+.hn-btn.ghost:hover{border-color:var(--h-blue);background:var(--h-sky);}
+
+/* Header */
+.hn-nav{position:sticky;top:0;z-index:1000;background:var(--h-card);border-bottom:1px solid var(--h-line);}
+.hn-nav-in{max-width:1280px;margin:0 auto;height:66px;padding:0 24px;display:flex;align-items:center;gap:14px;}
+.hn-logo{display:flex;align-items:center;gap:9px;flex:none;text-decoration:none;color:var(--h-navy);font-size:20px;font-weight:700;letter-spacing:-.02em;}
+.hn-logo b{color:var(--h-link);font-weight:700;}
+.hn-menu{display:flex;align-items:stretch;height:100%;margin:0 auto;list-style:none;}
+.hn-menu>li{position:relative;display:flex;}
+.hn-menu>li>a{display:flex;align-items:center;gap:4px;padding:0 13px;font-size:14.5px;font-weight:600;color:var(--h-navy);white-space:nowrap;box-shadow:inset 0 0 0 transparent;}
+.hn-menu>li>a i{font-size:15px;color:var(--h-text2);}
+.hn-menu>li:hover>a,.hn-menu>li:focus-within>a{color:var(--h-link);box-shadow:inset 0 -3px 0 var(--h-blue);}
+.hn-sub{position:absolute;top:100%;left:0;min-width:270px;background:var(--h-card);border:1px solid var(--h-line);border-radius:0 0 14px 14px;box-shadow:0 16px 36px rgba(20,43,80,.16);padding:8px;visibility:hidden;opacity:0;transition:opacity .12s;list-style:none;}
+.hn-menu>li:hover .hn-sub,.hn-menu>li:focus-within .hn-sub{visibility:visible;opacity:1;}
+.hn-sub a{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:9px;font-size:14.5px;font-weight:500;color:var(--h-navy);}
+.hn-sub a:hover,.hn-sub a:focus-visible{background:var(--h-sky);color:var(--h-link);}
+.hn-sub i{font-size:19px;color:var(--h-link);} .hn-sub .fi{width:20px;height:15px;border-radius:2px;}
+.hn-ctl{display:flex;align-items:center;gap:7px;flex:none;}
+.hn-ctl #utc-val{font-size:12.5px;font-weight:600;color:var(--h-text2);font-variant-numeric:tabular-nums;white-space:nowrap;margin-right:4px;}
+.hn-ctl button{min-width:40px;height:40px;padding:0 10px;border-radius:10px;border:1px solid var(--h-line);background:var(--h-alt);color:var(--h-navy);font:600 13px Inter,sans-serif;display:flex;align-items:center;justify-content:center;}
+.hn-ctl button:hover{border-color:var(--h-blue);}
+.hn-ctl button i{font-size:19px;}
+.hn-ctl .hn-burger{display:none;}
+.hn-drawer{border:0;padding:0;margin:0 0 0 auto;width:min(88vw,360px);height:100dvh;max-height:none;background:var(--h-card);color:var(--h-navy);}
+.hn-drawer::backdrop{background:rgba(12,24,46,.5);}
+.hn-dh{position:sticky;top:0;background:var(--h-card);display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--h-line);}
+.hn-dh button{width:44px;height:44px;border:0;background:none;color:inherit;font-size:24px;}
+.hn-drawer ul{list-style:none;} .hn-dl{padding:6px 16px 32px;}
+.hn-dl>li{border-bottom:1px solid var(--h-line);padding:6px 0;}
+.hn-dl a{display:flex;align-items:center;gap:12px;min-height:46px;font-size:16px;color:var(--h-navy);}
+.hn-dl>li>a{font-weight:700;}
+.hn-dl ul a{min-height:42px;padding-left:4px;font-size:15px;color:var(--h-text2);} .hn-dl i{font-size:20px;color:var(--h-link);} .hn-dl .fi{width:20px;height:15px;border-radius:2px;}
 
 /* Hero */
-.hn-hero{background:#0d2240;color:#fff;padding:40px 0 48px;}
-.hn-hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center;}
-.hn-eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a9bfe0;margin:0 0 10px;display:flex;align-items:center;gap:8px;}
-.hn-eyebrow .fi{width:20px;height:15px;border-radius:2px;}
-.hn-clock{font-family:var(--mono);font-size:clamp(46px,6.4vw,76px);font-weight:700;line-height:1;letter-spacing:-.02em;margin:0;}
-.hn-date{font-size:15px;color:#c9d4e5;margin:10px 0 0;}
-.hn-dst{display:inline-block;font-size:11px;font-weight:700;background:#1e3a66;color:#cfe0ff;border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:1px;}
-.hn-hero h1{font-size:clamp(24px,3vw,34px);line-height:1.2;font-weight:700;margin:26px 0 14px;letter-spacing:-.01em;}
-.hn-search{position:relative;display:flex;gap:6px;background:#fff;border-radius:12px;padding:6px;}
-.hn-search i{color:#5a6472;font-size:20px;align-self:center;padding-left:8px;}
-.hn-search input{flex:1;min-width:0;border:0;outline:0;font:16px Inter,sans-serif;padding:10px 6px;color:#1b2430;background:transparent;}
-.hn-search .search-dd{color:var(--clr-text);}
-.hn-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center;font-size:13px;color:#a9bfe0;}
-.hn-chip{font:600 13px Inter,sans-serif;color:#fff;background:transparent;border:1px solid #3a5276;border-radius:999px;padding:7px 13px;cursor:pointer;white-space:nowrap;flex:none;}
-.hn-chip:hover{background:#16325a;}
-.hn-found{margin-top:14px;background:#16325a;border-radius:12px;padding:14px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
-.hn-found[hidden]{display:none;}
-.hn-found b{font-size:16px;}
-.hn-found .t{font-family:var(--mono);font-size:26px;font-weight:700;margin-left:auto;}
-.hn-found .d{font-size:13px;color:#c9d4e5;width:100%;}
+.hn-hero{position:relative;overflow-x:clip;background:linear-gradient(var(--h-sky2),var(--h-sky) 78%);padding:44px 0 34px;z-index:5;}
+.hn-hero>.hn-dunes{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px;display:block;}
+.hn-map{position:absolute;top:4px;right:max(0px,calc(50% - 640px));width:min(61%,800px);aspect-ratio:1000/378;pointer-events:none;}
+.hn-map::before{content:"";position:absolute;inset:0;background:url(/img/home/world-map.svg) center/100% 100% no-repeat;opacity:.38;}
+.hn-map svg{position:absolute;inset:0;width:100%;height:100%;}
+.hn-pin{position:absolute;width:0;height:0;}
+.hn-pin i{position:absolute;left:-11px;top:-21px;font-size:22px;line-height:1;color:var(--h-blue);}
+.hn-pin span{position:absolute;left:13px;top:-24px;background:var(--h-card);color:var(--h-navy);border-radius:7px;padding:4px 8px;font-size:12px;line-height:1.25;white-space:nowrap;box-shadow:0 2px 8px rgba(20,43,80,.16);font-variant-numeric:tabular-nums;}
+.hn-pin span b{display:block;font-weight:600;color:var(--h-text2);font-size:11px;}
+.hn-pin.l span{left:auto;right:13px;}
+.hn-hero .hn-wrap{position:relative;}
+.hn-ht{max-width:500px;min-height:212px;}
+.hn-disp{font-size:clamp(34px,4vw,50px);line-height:1.08;font-weight:700;letter-spacing:-.03em;color:var(--h-navy);text-wrap:balance;}
+.hn-hero h1{font-size:18px;line-height:1.45;font-weight:500;color:var(--h-navy);margin:14px 0 12px;}
+.hn-you{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;font-size:14.5px;color:var(--h-text2);}
+.hn-you .fi{width:20px;height:15px;border-radius:2px;margin-right:7px;vertical-align:-2px;}
+.hn-you p{margin:0;} .hn-clock{font-size:21px;font-weight:700;color:var(--h-navy);} .hn-date{flex-basis:100%;}
+.hn-dst{font-size:11px;font-weight:700;background:var(--h-card);color:var(--h-link);border-radius:6px;padding:2px 7px;margin-left:6px;}
+.hn-sbox{max-width:800px;margin:22px auto 0;background:var(--h-card);border-radius:18px;padding:10px;box-shadow:0 8px 28px rgba(20,43,80,.14);}
+.hn-srow{display:flex;gap:10px;}
+.hn-search{position:relative;flex:1;min-width:0;display:flex;align-items:center;border:1.5px solid var(--h-line2);border-radius:12px;background:var(--h-card);}
+.hn-search:focus-within{border-color:var(--h-blue);box-shadow:0 0 0 3px rgba(23,105,232,.18);}
+.hn-search>i{color:var(--h-link);font-size:21px;padding-left:14px;}
+.hn-search input{flex:1;min-width:0;width:100%;border:0;outline:0;font:16px Inter,sans-serif;padding:13px 12px;color:var(--h-navy);background:transparent;}
+.hn-search input::placeholder{color:var(--h-text2);}
+.search-dd{background:var(--h-card);border-color:var(--h-line2);}
+.dd-row{min-height:46px;} .dd-name{font-size:14.5px;color:var(--h-navy);} .dd-ctry,.dd-time{font-size:12.5px;font-family:inherit;color:var(--h-text2);} .dd-row:hover{background:var(--h-sky);}
+.hn-found{margin-top:10px;background:var(--h-sky);border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;color:var(--h-navy);}
+.hn-found[hidden]{display:none;} .hn-found b{font-size:16px;} .hn-found .t{font-size:24px;font-weight:700;margin-left:auto;font-variant-numeric:tabular-nums;} .hn-found .d{font-size:14px;color:var(--h-text2);width:100%;}
+.hn-chips{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px;align-items:center;font-size:14px;font-weight:500;color:var(--h-navy);}
+.hn-chip{font:600 14px Inter,sans-serif;color:var(--h-link);background:var(--h-card);border:1px solid var(--h-line2);border-radius:999px;padding:0 15px;min-height:36px;white-space:nowrap;flex:none;}
+.hn-chip:hover{border-color:var(--h-blue);}
 
-/* Converter card */
-.hn-conv{background:var(--clr-tile);color:var(--clr-text);border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.25);}
-.hn-conv h2{font-size:19px;margin:0 0 16px;display:flex;align-items:center;gap:8px;}
-.hn-conv h2 i{color:var(--clr-brand);}
-.hn-row{display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:10px;}
+/* My World Clock */
+.hn-wc{margin:26px auto 0;border:1px solid var(--h-line);border-radius:20px;background:var(--h-card);box-shadow:var(--h-sh);padding:22px;}
+.hn-wc-top,.hn-wc-bar{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;}
+.hn-wc-top{margin-bottom:16px;}
+.hn-wc-top h2{font-size:24px;letter-spacing:-.015em;display:flex;align-items:center;gap:10px;} .hn-wc-top h2 i{color:var(--h-link);font-size:27px;}
+.hn-wc-top>span{font-size:14px;color:var(--h-text2);} .hn-wc-top .hn-seg{margin-left:auto;}
+.hn-seg{display:inline-flex;background:var(--h-sky);border-radius:999px;padding:3px;}
+.hn-seg button{border:0;background:none;border-radius:999px;min-height:36px;padding:0 16px;font:600 14px Inter,sans-serif;color:var(--h-navy);display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;}
+.hn-seg button i{font-size:17px;}
+.hn-seg button[aria-pressed=true],.hn-seg button[aria-selected=true]{background:var(--h-blue);color:#fff;}
+.hn-wc-bar{justify-content:space-between;margin-bottom:14px;}
+.hn-pills{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--h-text2);}
+.hn-pill{border:1px solid var(--h-line);background:var(--h-alt);color:var(--h-navy);border-radius:999px;min-height:38px;padding:0 16px;font:600 14px Inter,sans-serif;white-space:nowrap;display:flex;align-items:center;gap:5px;flex:none;}
+.hn-pills>span{white-space:nowrap;}
+.hn-pill:hover{border-color:var(--h-blue);}
+.hn-pill[aria-pressed=true]{background:var(--h-blue);border-color:var(--h-blue);color:#fff;}
+#hn-sort .hn-pill[aria-pressed=true]{background:var(--h-sky);color:var(--h-link);}
+.hn-tbl{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--h-line);border-radius:14px;overflow:hidden;font-size:15px;}
+.hn-tbl th{background:var(--h-sky2);text-align:left;font-size:14px;font-weight:600;padding:11px 16px;color:var(--h-navy);}
+.hn-tbl td{padding:9px 16px;border-top:1px solid var(--h-line);color:var(--h-navy);vertical-align:middle;}
+.hn-tbl tbody tr:nth-child(even){background:var(--h-alt);} .hn-tbl tbody tr:hover{background:var(--h-sky);}
+.hn-c{display:flex;align-items:center;gap:12px;font-weight:600;} .hn-c small{display:none;font-weight:400;}
+.hn-tbl .lt{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;} .hn-tbl .lt small{display:none;}
+.hn-tbl .off small{color:var(--h-text2);font-size:13px;margin-left:8px;}
+.hn-tbl th.act{text-align:right;padding-right:26px;} .hn-tbl .act{width:1%;} .hn-tbl td[data-ld],.hn-tbl .off{white-space:nowrap;} .hn-acts{display:flex;gap:4px;justify-content:flex-end;}
+.hn-act{border:0;background:none;color:var(--h-link);font:600 13.5px Inter,sans-serif;min-height:38px;padding:0 9px;border-radius:8px;display:inline-flex;align-items:center;gap:5px;}
+.hn-act i{font-size:17px;} .hn-act:hover{background:var(--h-sky2);} .hn-act.rm{color:var(--h-red);} .hn-act.rm:hover{background:var(--h-pnk);}
+.hn-act.on{background:var(--h-sky2);}
+.hn-cg{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));}
+.hn-cg.v-digital,.hn-cg.v-analog{grid-template-columns:repeat(auto-fill,minmax(236px,1fr));}
+.hn-cd{position:relative;border:1px solid var(--h-line);border-radius:14px;padding:10px 10px 10px 14px;background:var(--h-card);display:flex;align-items:center;gap:10px;min-width:0;}
+.hn-cd .nm{min-width:0;font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;} .hn-cd .nm small{display:block;font-weight:400;font-size:13px;color:var(--h-text2);overflow:hidden;text-overflow:ellipsis;}
+.hn-cd .bt{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.v-compact .bt{margin-left:auto;font-size:16px;} .v-compact .hn-act,.v-digital .hn-act,.v-analog .hn-act{padding:0 6px;} .hn-cd .hn-act span{display:none;}
+.v-digital .hn-cd,.v-analog .hn-cd{flex-wrap:wrap;padding:14px;}
+.v-digital .nm,.v-analog .nm{flex:1;} .v-digital .hn-acts,.v-analog .hn-acts{margin:-4px -6px 0 0;gap:0;}
+.v-digital .bt{flex-basis:100%;font-size:27px;letter-spacing:-.02em;} .hn-cd .dt{font-size:13.5px;color:var(--h-text2);flex-basis:100%;}
+.v-analog .fc{flex-basis:100%;display:flex;justify-content:center;} .v-analog .bt,.v-analog .dt{flex-basis:100%;text-align:center;}
+.v-digital .hn-cd.day{background:var(--h-yel);} .v-digital .hn-cd.night{background:var(--h-sky);}
+.hn-empty{border:1.5px dashed var(--h-line2);border-radius:14px;padding:24px;text-align:center;font-size:15.5px;color:var(--h-text2);}
+.hn-wc-foot{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-top:16px;}
+.hn-sug{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--h-text2);}
+.hn-sug .hn-chip{padding:0 12px;}
+
+/* Convert + meet */
+.hn-duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px;margin-top:20px;}
+.hn-conv,.hn-meet{border-radius:20px;padding:26px;}
+.hn-conv{background:var(--h-grn);} .hn-meet{background:var(--h-sky);display:flex;flex-direction:column;gap:18px;justify-content:space-between;}
+.hn-conv h2,.hn-meet h2{font-size:22px;line-height:1.25;letter-spacing:-.01em;margin:0 0 14px;display:flex;align-items:center;gap:9px;} .hn-conv h2 i{color:var(--h-link);}
+.hn-row{display:grid;grid-template-columns:minmax(0,1fr) 138px;gap:10px;}
 .hn-field{position:relative;display:flex;flex-direction:column;gap:5px;}
-.hn-field label{font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--clr-text2);text-transform:uppercase;}
-.hn-field input{font:15px Inter,sans-serif;color:var(--clr-text);background:var(--clr-bg);border:1px solid var(--clr-border2);border-radius:9px;padding:11px 12px;outline:0;min-width:0;}
-.hn-field input:focus{border-color:var(--clr-brand);}
-.hn-swap{display:flex;align-items:center;gap:10px;margin:10px 0;}
-.hn-swap::before,.hn-swap::after{content:"";flex:1;height:1px;background:var(--clr-border);}
-.hn-swap button{width:42px;height:42px;border-radius:50%;border:1px solid var(--clr-border2);background:var(--clr-tile);color:var(--clr-text);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
-.hn-swap button:hover{border-color:var(--clr-brand);color:var(--clr-brand);}
-.hn-res{margin-top:14px;background:var(--clr-bg3);border-radius:12px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
-.hn-res small{display:block;font-size:12px;color:var(--clr-text2);margin-bottom:3px;}
-.hn-res-t{font-family:var(--mono);font-size:26px;font-weight:700;}
-.hn-res-d{font-size:13px;color:var(--clr-text2);text-align:right;}
-.hn-conv-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
-
-/* Your cities */
-.hn-mine-bar{background:var(--clr-tile);border-bottom:1px solid var(--clr-border);}
-.hn-mine-head{display:flex;align-items:center;gap:10px;padding:18px 0 12px;flex-wrap:wrap;}
-.hn-mine-head h2{font-size:16px;margin:0;color:var(--clr-text);}
-.hn-mine-head span{font-size:13px;color:var(--clr-text3);}
-.hn-mine-head .hn-link{margin-left:auto;}
-.hn-mine{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding-bottom:20px;}
-.hn-mc{position:relative;border:1px solid var(--clr-border);border-radius:12px;padding:12px 12px 10px;background:var(--clr-bg);}
-.hn-mc .n{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--clr-text);padding-right:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.hn-mc .t{font-family:var(--mono);font-size:22px;font-weight:700;color:var(--clr-text);margin:6px 0 2px;}
-.hn-mc .o{font-size:12px;color:var(--clr-text2);}
-.hn-mc .x{position:absolute;top:6px;right:6px;width:24px;height:24px;border:0;background:none;color:var(--clr-text3);cursor:pointer;border-radius:6px;font-size:15px;}
-.hn-mc .x:hover{background:var(--clr-bg3);color:var(--clr-text);}
-.hn-add{border:2px dashed var(--clr-border2);border-radius:12px;background:transparent;color:var(--clr-text);font:600 14px Inter,sans-serif;cursor:pointer;min-height:84px;display:flex;align-items:center;justify-content:center;gap:6px;}
-.hn-add:hover{border-color:var(--clr-brand);color:var(--clr-brand);}
+.hn-field label{font-size:13.5px;font-weight:600;color:var(--h-navy);}
+.hn-field input{font:16px Inter,sans-serif;color:var(--h-navy);background:var(--h-card);border:1px solid var(--h-line2);border-radius:10px;padding:11px 12px;outline:0;min-width:0;width:100%;color-scheme:light;}
+[data-theme=dark] .hn-field input{color-scheme:dark;}
+.hn-field input:focus{border-color:var(--h-blue);box-shadow:0 0 0 3px rgba(23,105,232,.18);}
+.hn-swap{display:flex;justify-content:center;margin:8px 0 -14px;position:relative;z-index:1;}
+.hn-swap button{width:42px;height:42px;border-radius:50%;border:1px solid var(--h-line2);background:var(--h-card);color:var(--h-link);font-size:19px;display:flex;align-items:center;justify-content:center;} .hn-swap button:hover{border-color:var(--h-blue);}
+.hn-res{margin-top:14px;background:var(--h-card);border-radius:12px;padding:13px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+.hn-res small{display:block;font-size:13px;color:var(--h-text2);margin-bottom:2px;} .hn-res-t{font-size:25px;font-weight:700;letter-spacing:-.02em;} .hn-res-d{font-size:14px;color:var(--h-text2);}
+.hn-conv-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;} .hn-conv-cta .hn-btn{padding:0 10px;}
+.hn-meet h2{margin-bottom:8px;} .hn-meet p{font-size:15.5px;color:var(--h-text2);line-height:1.55;max-width:62ch;}
+.hn-bars{display:flex;flex-direction:column;gap:10px;}
+.hn-bar,.hn-axis{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;}
+.hn-bar .c{font-size:14px;font-weight:600;display:flex;align-items:center;gap:7px;white-space:nowrap;overflow:hidden;}
+.hn-cells{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:2px;} .hn-cells span{height:30px;border-radius:4px;background:var(--h-card);} .hn-cells span.w{background:#a9cbf7;} .hn-cells span.o{background:var(--h-blue);}
+[data-theme=dark] .hn-cells span.w{background:#36547f;}
+.hn-axis{font-size:12px;color:var(--h-text2);} .hn-axis div{display:flex;justify-content:space-between;}
+.hn-meet .hn-legend{margin-top:10px;} .hn-legend b{color:var(--h-navy);} .hn-meet .hn-btn{align-self:flex-start;}
 
 /* Tools */
-.hn-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
-.hn-tool{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--clr-tile);border:1px solid var(--clr-border);border-radius:16px;padding:20px;box-shadow:var(--sh);transition:transform .12s,box-shadow .12s,border-color .12s;}
-.hn-tool:hover{transform:translateY(-2px);box-shadow:var(--sh2);border-color:var(--clr-brand);}
-.hn-tool .top{display:flex;align-items:center;gap:12px;}
-.hn-tool .top i{font-size:22px;width:42px;height:42px;border-radius:11px;background:var(--clr-bg3);color:var(--clr-brand);display:flex;align-items:center;justify-content:center;}
-.hn-tool h3{font-size:17px;margin:0;color:var(--clr-text);}
-.hn-tool p{font-size:14px;line-height:1.5;color:var(--clr-text2);margin:0;}
-.hn-live{font-family:var(--mono);font-size:13.5px;color:var(--clr-text);background:var(--clr-bg3);border-radius:9px;padding:10px 12px;display:flex;align-items:center;gap:8px;min-height:20px;}
-.hn-live::before{content:"";width:7px;height:7px;border-radius:50%;background:#2e9e6b;flex:none;}
-.hn-tool .go{font-size:14px;font-weight:600;color:var(--clr-brand);margin-top:auto;}
+.hn-tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+.hn-tool{display:flex;flex-direction:column;text-decoration:none;border-radius:16px;padding:18px;background:var(--c);border:1px solid transparent;color:var(--h-navy);}
+.hn-tool:hover{border-color:var(--h-blue);}
+.hn-tool .top{display:flex;align-items:center;gap:11px;margin-bottom:9px;}
+.hn-tool .top i{font-size:23px;width:42px;height:42px;border-radius:12px;background:var(--h-card);color:var(--i);display:flex;align-items:center;justify-content:center;flex:none;}
+.hn-tool h3{font-size:16.5px;line-height:1.25;margin:0;}
+.hn-tool p{font-size:14.5px;line-height:1.5;color:var(--h-text2);}
+.hn-live{font-size:14px;font-weight:600;margin-top:10px;line-height:1.4;font-variant-numeric:tabular-nums;} 
+.hn-tool .go{font-size:14.5px;font-weight:600;color:var(--h-link);margin-top:auto;padding-top:12px;}
+.c-clock{--c:var(--h-sky);--i:#1769E8;} .c-plan{--c:var(--h-grn);--i:#12805a;} .c-sky{--c:var(--h-yel);--i:#b46a00;} .c-util{--c:var(--h-pnk);--i:#bf3565;} .c-place{--c:var(--h-vio);--i:#6245cf;}
+[data-theme=dark] .c-clock{--i:#7fb4ff;} [data-theme=dark] .c-plan{--i:#5fd3a8;} [data-theme=dark] .c-sky{--i:#ffc766;} [data-theme=dark] .c-util{--i:#ff9dbd;} [data-theme=dark] .c-place{--i:#b7a5ff;}
 
-/* Meeting teaser */
-.hn-meet{display:grid;grid-template-columns:2fr 3fr;gap:36px;align-items:center;background:var(--clr-tile);border:1px solid var(--clr-border);border-radius:18px;padding:30px;box-shadow:var(--sh);}
-.hn-meet h2{font-size:26px;line-height:1.2;margin:0 0 10px;color:var(--clr-text);}
-.hn-meet p{font-size:15px;color:var(--clr-text2);margin:0 0 18px;line-height:1.55;}
-.hn-bars{display:flex;flex-direction:column;gap:10px;}
-.hn-bar{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center;}
-.hn-bar .c{font-size:13px;font-weight:600;color:var(--clr-text);display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.hn-cells{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:2px;}
-.hn-cells span{height:26px;border-radius:3px;background:var(--clr-bg3);}
-.hn-cells span.w{background:#a9bbdd;}
-.hn-cells span.o{background:var(--clr-brand);}
-[data-theme=dark] .hn-cells span.w{background:#38507a;}
-.hn-axis{display:grid;grid-template-columns:110px 1fr;gap:12px;font-size:11px;color:var(--clr-text3);}
-.hn-axis div{display:flex;justify-content:space-between;}
-.hn-legend{font-size:13px;color:var(--clr-text2);margin-top:4px;padding-left:122px;}
-.hn-legend b{color:var(--clr-text);}
+/* Hubs, events */
+.hn-hubs,.hn-evs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+.hn-hub,.hn-ev{display:flex;flex-direction:column;border:1px solid var(--h-line);border-radius:16px;overflow:hidden;background:var(--h-card);color:var(--h-navy);box-shadow:var(--h-sh);}
+.hn-hub:hover,.hn-ev:hover{border-color:var(--h-blue);} .hn-ev[hidden]{display:none;}
+.hn-hub img,.hn-ev img{display:block;width:100%;height:auto;object-fit:cover;background:var(--h-sky2);} .hn-hub img{aspect-ratio:16/8.2;} .hn-ev img{aspect-ratio:16/10;}
+.hn-hub div,.hn-ev div{padding:14px 16px 16px;}
+.hn-hub h3,.hn-ev h3{font-size:16.5px;line-height:1.3;display:flex;align-items:center;gap:7px;} .hn-hub h3 i{color:var(--h-link);font-size:19px;}
+.hn-hub p,.hn-ev p{font-size:14.5px;line-height:1.45;color:var(--h-text2);margin-top:5px;}
+.hn-band{background:var(--h-yel);padding:48px 0;} .hn-band .hn-wrap{margin-top:0;}
+.hn-ev .st{align-self:flex-start;display:inline-block;font-size:13px;font-weight:600;border-radius:7px;padding:3px 9px;margin-bottom:9px;background:var(--h-sky);color:var(--h-link);} .hn-ev .st.on{background:#12805a;color:#fff;} .hn-ev .st:empty{display:none;}
+
+/* Blog */
+.hn-blog{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;}
+.hn-feat{position:relative;overflow:hidden;border-radius:20px;background:#0f4fb8;color:#fff;padding:30px;display:flex;flex-direction:column;justify-content:flex-end;min-height:330px;}
+.hn-feat svg{position:absolute;right:-50px;top:-60px;width:230px;height:230px;opacity:.2;}
+.hn-feat span{font-size:14px;font-weight:600;color:#ffdf94;} .hn-feat h3{font-size:25px;line-height:1.22;letter-spacing:-.015em;margin:8px 0 10px;text-wrap:balance;} .hn-feat p{font-size:15.5px;line-height:1.55;color:#e0ebff;}
+.hn-feat .go{margin-top:16px;font-weight:600;color:#fff;font-size:15px;text-decoration:underline;text-underline-offset:4px;}
+.hn-posts{list-style:none;display:flex;flex-direction:column;border-top:1px solid var(--h-line);}
+.hn-posts li{flex:1;border-bottom:1px solid var(--h-line);display:flex;} .hn-posts a{display:flex;align-items:center;gap:16px;width:100%;padding:13px 6px;color:var(--h-navy);} .hn-posts a:hover h3{color:var(--h-link);}
+.hn-posts i{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:23px;background:var(--c);color:var(--i);flex:none;} .hn-posts h3{font-size:16.5px;line-height:1.35;} .hn-posts span{font-size:14px;color:var(--h-text2);}
 
 /* Locations */
-.hn-tabs{display:inline-flex;background:var(--clr-bg3);border-radius:999px;padding:4px;}
-.hn-tabs button{font:600 14px Inter,sans-serif;border:0;background:transparent;color:var(--clr-text2);border-radius:999px;padding:9px 18px;cursor:pointer;}
-.hn-tabs button[aria-selected=true]{background:var(--clr-tile);color:var(--clr-text);box-shadow:var(--sh);}
-.hn-cities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
-.hn-city{display:flex;flex-direction:column;gap:4px;text-decoration:none;background:var(--clr-tile);border:1px solid var(--clr-border);border-radius:14px;padding:16px;transition:border-color .12s,box-shadow .12s;}
-.hn-city:hover{border-color:var(--clr-brand);box-shadow:var(--sh);}
-.hn-city .r1{display:flex;align-items:center;gap:8px;}
-.hn-city .r1 b{font-size:15px;color:var(--clr-text);}
-.hn-city .r1 i{margin-left:auto;font-size:18px;}
-.hn-city .r1 i.ti-sun{color:var(--clr-acc);} .hn-city .r1 i.ti-moon{color:var(--clr-brand2);}
-.hn-city .k{font-size:12px;color:var(--clr-text2);}
-.hn-city .t{font-family:var(--mono);font-size:24px;font-weight:700;color:var(--clr-text);margin-top:6px;}
-.hn-city .m{font-size:12px;color:var(--clr-text2);}
+.hn-seg.hn-tabs button{padding:0 20px;}
+.hn-cities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;}
+.hn-city{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;border:1px solid var(--h-line);border-radius:14px;padding:14px 16px;background:var(--h-card);color:var(--h-navy);} .hn-city:hover,.hn-country:hover{border-color:var(--h-blue);}
+.hn-city .r1{display:flex;align-items:center;gap:8px;min-width:0;} .hn-city .r1 b{font-size:15.5px;white-space:nowrap;} .hn-city .r1 i{font-size:17px;} .hn-city .ti-sun{color:#c27a00;} .hn-city .ti-moon{color:var(--h-link);}
+.hn-city .k{grid-row:2;font-size:13.5px;color:var(--h-text2);} .hn-city .t{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;} .hn-city .m{grid-column:1/-1;font-size:13.5px;color:var(--h-text2);}
 .hn-countries{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;}
-.hn-country{display:flex;align-items:center;gap:10px;text-decoration:none;background:var(--clr-tile);border:1px solid var(--clr-border);border-radius:12px;padding:13px 14px;color:var(--clr-text);font-size:14px;font-weight:600;}
-.hn-country:hover{border-color:var(--clr-brand);}
-.hn-country .fi{width:24px;height:17px;border-radius:3px;flex:none;}
+.hn-country{display:flex;align-items:center;gap:10px;border:1px solid var(--h-line);border-radius:12px;padding:0 14px;min-height:50px;color:var(--h-navy);font-size:15px;font-weight:600;background:var(--h-card);} .hn-country .fi{width:24px;height:18px;border-radius:3px;flex:none;}
 .hn-panel[hidden]{display:none;}
 
-/* FAQ */
-.hn-faq{display:grid;grid-template-columns:1fr 2fr;gap:36px;}
-.hn-faq details{background:var(--clr-tile);border:1px solid var(--clr-border);border-radius:12px;margin-bottom:10px;}
-.hn-faq summary{list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:15px;color:var(--clr-text);display:flex;justify-content:space-between;gap:12px;}
-.hn-faq summary::-webkit-details-marker{display:none;}
-.hn-faq summary::after{content:"+";font-size:20px;line-height:1;color:var(--clr-text2);}
-.hn-faq details[open] summary::after{content:"−";}
-.hn-faq details p{margin:0;padding:0 18px 16px;font-size:14.5px;line-height:1.6;color:var(--clr-text2);}
+/* Quick answers */
+.hn-qa{background:var(--h-sky);border-radius:22px;padding:32px;}
+.hn-qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:24px;}
+.hn-q{display:flex;align-items:center;gap:12px;background:var(--h-card);border:1px solid var(--h-line);border-radius:14px;padding:13px 16px;color:var(--h-navy);} .hn-q:hover{border-color:var(--h-blue);}
+.hn-q span{flex:1;min-width:0;font-size:15px;font-weight:600;line-height:1.35;} .hn-q small{display:block;font-size:14px;font-weight:400;color:var(--h-text2);margin-top:3px;font-variant-numeric:tabular-nums;} .hn-q i{color:var(--h-link);font-size:19px;}
+.hn-faq details{background:var(--h-card);border:1px solid var(--h-line);border-radius:14px;margin-top:8px;}
+.hn-faq summary{list-style:none;cursor:pointer;padding:15px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;} .hn-faq summary::-webkit-details-marker{display:none;}
+.hn-faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--h-link);} .hn-faq details[open] summary::after{content:"−";}
+.hn-faq details p{padding:0 18px 17px;font-size:15.5px;line-height:1.65;color:var(--h-text2);max-width:85ch;} .hn-faq details a{color:var(--h-link);text-decoration:underline;}
 
-/* Mobile dock */
+/* Footer */
+.hn-foot{position:relative;background:var(--h-sky);margin-top:56px;padding:44px 0 0;color:var(--h-navy);}
+.hn-fg{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:30px;} .hn-fg p{font-size:14.5px;line-height:1.6;color:var(--h-text2);margin-top:12px;max-width:32ch;}
+.hn-fg h4{font-size:15.5px;margin-bottom:8px;} .hn-fg div>a:not(.hn-logo){display:flex;align-items:center;min-height:32px;font-size:14.5px;color:var(--h-text2);} .hn-foot div>a:hover{color:var(--h-link)!important;text-decoration:underline!important;}
+.hn-fb{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;margin-top:30px;padding:18px 0 14px;border-top:1px solid var(--h-line2);font-size:14px;color:var(--h-text2);} .hn-fb div{display:flex;gap:20px;} .hn-fb a{color:var(--h-text2);}
+.hn-foot>svg{display:block;width:100%;height:64px;}
 .hn-dock{display:none;}
+#toast{background:#142B50;color:#fff;}
 
-@media(max-width:960px){
-  .hn-hero-grid{grid-template-columns:minmax(0,1fr);gap:28px;}
-  .hn-mine{grid-template-columns:repeat(3,minmax(0,1fr));}
-  .hn-tools{grid-template-columns:repeat(2,minmax(0,1fr));}
-  .hn-meet{grid-template-columns:1fr;gap:20px;}
-  .hn-cities{grid-template-columns:repeat(2,minmax(0,1fr));}
-  .hn-countries{grid-template-columns:repeat(2,minmax(0,1fr));}
-  .hn-faq{grid-template-columns:1fr;gap:12px;}
+@media(max-width:1240px){.hn-ctl #utc-val{display:none;}}
+@media(max-width:1060px){
+  .hn-menu{display:none;} .hn-ctl{margin-left:auto;} .hn-ctl .hn-burger{display:flex;}
+  .hn-pin span{display:none;}
+  .hn-duo,.hn-blog{grid-template-columns:minmax(0,1fr);}
+  .hn-tools{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .hn-hubs,.hn-evs,.hn-cities,.hn-qs{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .hn-countries{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .hn-fg{grid-template-columns:repeat(4,1fr);} .hn-fg>div:first-child{grid-column:1/-1;}
+  .hn-tbl .off small{display:block;margin:0;}
+  .hn-tbl th:nth-child(2),.hn-tbl td:nth-child(2){display:none;} .hn-c small{display:block;font-size:13px;color:var(--h-text2);}
 }
-@media(max-width:640px){
-  body{padding-bottom:68px;}
-  .hn-wrap{padding:0 16px;}
-  .hn-hero{padding:22px 0 26px;}
-  .hn-hero h1{margin:18px 0 12px;}
-  .hn-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;}
-  .hn-chips span{display:none;}
-  .hn-conv{padding:18px;border-radius:14px;}
-  .hn-conv-cta{grid-template-columns:1fr;}
-  .hn-row{grid-template-columns:minmax(0,1fr) 128px;}
-  .hn-hero h1{font-size:21px;}
-  .hn-found .t{font-size:21px;}
-  .hn-mine{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;}
-  .hn-mc,.hn-add{flex:0 0 132px;scroll-snap-align:start;}
-  .hn-add{flex-basis:96px;min-height:80px;}
-  .hn-sec{margin:32px auto;}
-  .hn-head h2{font-size:21px;}
-  .hn-tools{gap:10px;}
-  .hn-tool{padding:14px;gap:8px;}
-  .hn-tool p,.hn-tool .go{display:none;}
-  .hn-tool .top{flex-direction:column;align-items:flex-start;gap:8px;}
-  .hn-tool h3{font-size:15px;}
-  .hn-live{font-size:11.5px;padding:8px;}
-  .hn-meet{padding:18px;}
-  .hn-bar,.hn-axis{grid-template-columns:78px 1fr;gap:8px;}
-  .hn-cells span{height:18px;}
-  .hn-legend{padding-left:0;}
-  .hn-cities{grid-template-columns:1fr;gap:0;background:var(--clr-tile);border:1px solid var(--clr-border);border-radius:14px;overflow:hidden;}
-  .hn-city{border:0;border-bottom:1px solid var(--clr-border);border-radius:0;display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:12px 14px;}
-  .hn-city:last-child{border-bottom:0;}
-  .hn-city .r1 i{display:none;}
-  .hn-city .t{grid-column:2;grid-row:1/3;align-self:center;margin:0;font-size:19px;}
-  .hn-city .m{grid-column:1;}
-  .hn-dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:300;background:var(--clr-tile);border-top:1px solid var(--clr-border);box-shadow:0 -4px 14px rgba(0,0,0,.08);padding-bottom:env(safe-area-inset-bottom);}
-  .hn-dock a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:60px;font-size:11px;font-weight:600;color:var(--clr-text2);text-decoration:none;}
-  .hn-dock a i{font-size:21px;}
-  .hn-dock a.on{color:var(--clr-brand);}
-  #pwa-install-banner{bottom:78px !important;}
+@media(max-width:720px){
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom));}
+  .hn-wrap{padding:0 16px;} .hn-sec{margin:40px auto;}
+  .hn-nav-in{height:58px;padding:0 12px 0 16px;gap:8px;} .hn-logo{font-size:18px;} .hn-logo svg{width:27px;height:27px;} .hn-ctl{gap:5px;} .hn-ctl button{padding:0 8px;} .hn-ctl #hn-find{display:none;}
+  .hn-hero{padding:22px 0 20px;} .hn-map{width:62%;top:14px;right:-34px;} .hn-map::before{opacity:.17;} .hn-pin{display:none;} .hn-map svg{display:none;}
+  .hn-ht{min-height:0;} .hn-disp{font-size:30px;max-width:10.5em;} .hn-hero h1{font-size:16px;margin:10px 0;} .hn-clock{font-size:18px;}
+  .hn-sbox{margin-top:16px;padding:8px;} .hn-srow{flex-direction:column;gap:8px;} .hn-srow .hn-btn{width:100%;}
+  .hn-chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:12px -16px 0;padding:0 16px;} .hn-chip{min-height:40px;}
+  .hn-wc{padding:16px 12px;margin-top:16px;} .hn-wc-top{gap:8px;} .hn-wc-top h2{font-size:19px;gap:6px;} .hn-wc-top h2 i{font-size:23px;} .hn-wc-top>span{order:3;flex-basis:100%;margin-top:-4px;} .hn-wc-top .hn-seg button{padding:0 9px;font-size:13px;}
+  .hn-wc-bar{flex-wrap:nowrap;flex-direction:column;align-items:stretch;} .hn-pills{overflow-x:auto;scrollbar-width:none;margin:0 -12px;padding:2px 12px;} .hn-pill{min-height:42px;}
+  .hn-tbl th:nth-child(2),.hn-tbl td:nth-child(2),.hn-tbl th:nth-child(4),.hn-tbl td:nth-child(4),.hn-tbl th:nth-child(5),.hn-tbl td:nth-child(5){display:none;}
+  .hn-tbl th,.hn-tbl td{padding:10px 8px;} .hn-tbl th:first-child,.hn-tbl td:first-child{padding-left:12px;}
+  .hn-c{gap:10px;} .hn-c small,.hn-tbl .lt small{display:block;font-size:12.5px;font-weight:400;color:var(--h-text2);} .hn-tbl .lt{font-size:16px;text-align:right;} .hn-tbl th:nth-child(3){text-align:right;}
+  .hn-tbl .act{padding-left:0;} .hn-tbl th.act{font-size:0;} .hn-acts{gap:0;} .hn-act{min-width:40px;min-height:44px;justify-content:center;padding:0;} .hn-act span{display:none;} .hn-act i{font-size:19px;}
+  .hn-cg{grid-template-columns:minmax(0,1fr);gap:8px;} .hn-cg.v-digital,.hn-cg.v-analog{grid-template-columns:repeat(2,minmax(0,1fr));} .v-digital .hn-cd,.v-analog .hn-cd{padding:12px;gap:8px;} .v-digital .bt{font-size:19px;} .v-digital .nm,.v-analog .nm{flex-basis:60%;} .v-digital .hn-acts,.v-analog .hn-acts{order:9;flex-basis:100%;justify-content:center;margin:0;}
+  .hn-wc-foot{flex-direction:column;align-items:stretch;} .hn-views{order:-1;border-radius:14px;} .hn-views button{flex:1;padding:0 4px;font-size:13px;gap:4px;min-height:42px;border-radius:11px;}
+  .hn-conv,.hn-meet{padding:18px;border-radius:16px;} .hn-row{grid-template-columns:minmax(0,1fr) 138px;} .hn-bar,.hn-axis{grid-template-columns:84px 1fr;gap:8px;} .hn-bar .c{font-size:13px;} .hn-cells{gap:1px;} .hn-cells span{height:24px;border-radius:2px;} .hn-meet .hn-btn{align-self:stretch;}
+  .hn-head h2{font-size:22px;}
+  .hn-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;} .hn-tool{padding:14px;} .hn-tool .top{flex-direction:column;align-items:flex-start;gap:9px;margin-bottom:5px;} .hn-tool h3{font-size:15.5px;} .hn-tool p{font-size:13.5px;} .hn-live{font-size:13px;margin-top:7px;} .hn-tool .go{display:none;}
+  .hn-hubs{grid-template-columns:minmax(0,1fr);gap:10px;} .hn-hub{flex-direction:row;align-items:stretch;} .hn-hub img{width:112px;aspect-ratio:auto;height:auto;flex:none;} .hn-hub div{padding:13px 14px;}
+  .hn-evs{gap:10px;} .hn-ev div{padding:12px;} .hn-ev h3{font-size:15px;} .hn-ev p{font-size:13.5px;} .hn-band{padding:34px 0;}
+  .hn-feat{padding:22px;min-height:270px;border-radius:16px;} .hn-feat h3{font-size:21px;} .hn-posts h3{font-size:15.5px;}
+  .hn-cities,.hn-qs{grid-template-columns:minmax(0,1fr);gap:8px;} .hn-countries{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+  .hn-qa{margin-left:0;margin-right:0;padding:22px 14px;border-radius:16px;}
+  .hn-fg{grid-template-columns:1fr 1fr;gap:26px 20px;} .hn-fg div>a:not(.hn-logo){min-height:38px;} .hn-fb a{display:flex;align-items:center;min-height:36px;} .hn-foot>svg{height:40px;}
+  .hn-dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:300;background:var(--h-card);border-top:1px solid var(--h-line);padding-bottom:env(safe-area-inset-bottom);}
+  .hn-dock a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:60px;font-size:12px;font-weight:600;color:var(--h-text2);} .hn-dock a i{font-size:22px;} .hn-dock a.on{color:var(--h-link);}
+  #pwa-install-banner{bottom:78px !important;} #toast{bottom:78px;}
+  #hn-convert{scroll-margin-top:72px;}
 }
+@media(max-width:350px){.hn-tbl th,.hn-tbl td{padding:9px 4px;} .hn-tbl .fi{display:none!important;} .hn-act{min-width:36px;} .hn-tools{grid-template-columns:minmax(0,1fr);} .hn-ctl #theme-btn{display:none;} .hn-views button i{display:none;} .hn-conv-cta{grid-template-columns:minmax(0,1fr);} .hn-row{grid-template-columns:minmax(0,1fr);}}
 </style>
 </head>
 <body>
-
-<!-- ===== LIVE TOP NAV — do not modify (mirrors live site; nav.js handles logo + mobile) ===== -->
-<nav class="topnav" aria-label="Main navigation">
-  <div class="topnav-inner">
-    <a class="logo" href="/"><span>🌍</span><span class="logo-name">World<em>Clock</em></span></a>
-    <div class="nav-tabs" role="tablist">
-      <a class="nav-tab" href="/"><i class="ti ti-clock"></i> <span>World Clock</span></a>
-      <a class="nav-tab" href="/converter"><i class="ti ti-arrows-exchange"></i> <span>Converter</span></a>
-      <a class="nav-tab" href="/sunmoon"><i class="ti ti-sun"></i> <span>Sun &amp; Moon</span></a>
-      <a class="nav-tab" href="/weather"><i class="ti ti-cloud"></i> <span>Weather</span></a>
-      <a class="nav-tab" href="/time-difference-calculator"><i class="ti ti-chart-bar"></i> <span>Time Difference</span></a>
-      <a class="nav-tab" href="/tools"><i class="ti ti-tool"></i> <span>Tools</span></a>
-      <a class="nav-tab" href="/location/"><i class="ti ti-map-pin"></i> <span>Locations</span></a>
-    </div>
-    <div class="nav-utc"><span class="utc-l">UTC</span><span class="utc-v" id="utc-val">--:--:--</span></div>
-    <div class="nav-btns">
-      <button class="nav-btn" id="fmt-btn" onclick="toggle24h()">AM/PM</button>
-      <button class="nav-btn" id="theme-btn" onclick="toggleTheme()">🌙</button>
-    </div>
-  </div>
-</nav>
+<header class="hn-nav" id="hn-nav"><div class="hn-nav-in">
+  <a class="hn-logo" href="/" aria-label="TimezoneBudy home"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a>
+  <nav aria-label="Main navigation" style="height:100%;margin:0 auto"><ul class="hn-menu"><li><a href="/tools">Time Tools<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a href="/world-clock/">World Clock<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a></li><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/weather"><i class="ti ti-cloud" aria-hidden="true"></i>Weather forecast by city</a></li><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a href="/blog/">Blog</a></li></ul></nav>
+  <div class="hn-ctl"><span id="utc-val">--:--:-- UTC</span>
+    <button type="button" id="hn-find" aria-label="Search for a city"><i class="ti ti-search"></i></button>
+    <button type="button" id="fmt-btn" onclick="toggle24h()" aria-label="Switch time format">24h</button>
+    <button type="button" id="theme-btn" onclick="toggleTheme()" aria-label="Switch light or dark theme">🌙</button>
+    <button type="button" class="hn-burger" id="hn-burger" aria-label="Open menu"><i class="ti ti-menu-2"></i></button></div>
+</div></header>
+<dialog class="hn-drawer" id="hn-drawer" aria-label="Menu"><div class="hn-dh"><a class="hn-logo" href="/"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a><button type="button" id="hn-dclose" aria-label="Close menu"><i class="ti ti-x"></i></button></div><nav aria-label="Mobile navigation"><ul class="hn-dl"><li><a href="/tools">Time Tools</a><ul><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a href="/world-clock/">World Clock</a><ul><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather</a><ul><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a href="/blog/">Blog</a></li></ul></nav></dialog>
 
 <main>
-
-<!-- ===== 1+2. HERO: your time + search + converter ===== -->
-<section class="hn-hero" aria-label="Current time and converter">
-  <div class="hn-wrap hn-hero-grid">
-    <div>
-      <p class="hn-eyebrow"><span id="hn-flag"></span>Your time · <span id="hn-here">your location</span></p>
-      <p class="hn-clock" id="hn-clock">--:--:--</p>
-      <p class="hn-date" id="hn-date">&nbsp;</p>
+<!-- ===== 1. HERO ===== -->
+<section class="hn-hero" aria-label="Current time and city search">
+  <svg class="hn-dunes" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true"><path style="fill:var(--h-sand)" d="M0 40C190 4 360 34 560 66S1090 74 1440 22V96H0Z"/><path style="fill:var(--h-page)" d="M0 70C260 50 420 88 760 84S1240 78 1440 54V96H0Z"/></svg>
+  <div class="hn-map" aria-hidden="true"><svg viewBox="0 0 1000 378"><path d="M294 109Q397 34 500 79M500 79Q577 34 654 152M654 152Q771 78 888 123M888 123Q904 78 920 317M294 109Q332 64 371 288" fill="none" stroke="#1769E8" stroke-width="1.4" stroke-dasharray="2 5" stroke-linecap="round" opacity=".6"/></svg><div class="hn-pin l" style="left:29.44%;top:28.90%"><i class="ti ti-map-pin-filled" aria-hidden="true"></i><span><b>New York</b><em style="font-style:normal" data-lt="America/New_York"></em></span></div><div class="hn-pin l" style="left:49.97%;top:20.96%"><i class="ti ti-map-pin-filled" aria-hidden="true"></i><span><b>London</b><em style="font-style:normal" data-lt="Europe/London"></em></span></div><div class="hn-pin " style="left:65.36%;top:40.29%"><i class="ti ti-map-pin-filled" aria-hidden="true"></i><span><b>Dubai</b><em style="font-style:normal" data-lt="Asia/Dubai"></em></span></div><div class="hn-pin l" style="left:88.81%;top:32.57%"><i class="ti ti-map-pin-filled" aria-hidden="true"></i><span><b>Tokyo</b><em style="font-style:normal" data-lt="Asia/Tokyo"></em></span></div><div class="hn-pin l" style="left:92.00%;top:83.75%"><i class="ti ti-map-pin-filled" aria-hidden="true"></i><span><b>Sydney</b><em style="font-style:normal" data-lt="Australia/Sydney"></em></span></div><div class="hn-pin " style="left:37.06%;top:76.10%"><i class="ti ti-map-pin-filled" aria-hidden="true"></i><span><b>São Paulo</b><em style="font-style:normal" data-lt="America/Sao_Paulo"></em></span></div></div>
+  <div class="hn-wrap">
+    <div class="hn-ht">
+      <p class="hn-disp">Current Local Times Around the World</p>
       <h1>What time is it anywhere? Find out in one search.</h1>
-      <div class="hn-search">
+      <div class="hn-you"><p><span id="hn-flag"></span>Your time in <span id="hn-here">your location</span></p><p class="hn-clock" id="hn-clock">--:--:--</p><p class="hn-date" id="hn-date">&nbsp;</p></div>
+    </div>
+    <div class="hn-sbox">
+      <div class="hn-srow"><div class="hn-search">
         <i class="ti ti-search" aria-hidden="true"></i>
-        <label for="hn-q" class="sr-only" style="position:absolute;left:-9999px">Search a city or country</label>
+        <label for="hn-q" class="sr-only">Search a city or country</label>
         <input id="hn-q" type="search" placeholder="Type a city or country…" autocomplete="off">
         <div class="search-dd" id="hn-q-dd" hidden></div>
-      </div>
+      </div><button type="button" class="hn-btn" id="hn-addbtn">Add City <i class="ti ti-plus" aria-hidden="true"></i></button></div>
       <div class="hn-found" id="hn-found" hidden aria-live="polite"></div>
-      <div class="hn-chips"><span>Popular:</span>
+    </div>
+    <div class="hn-chips"><span>Popular:</span>
         <button class="hn-chip" data-c="London" data-tz="Europe/London">London</button>
         <button class="hn-chip" data-c="New York" data-tz="America/New_York">New York</button>
         <button class="hn-chip" data-c="Dubai" data-tz="Asia/Dubai">Dubai</button>
         <button class="hn-chip" data-c="Tokyo" data-tz="Asia/Tokyo">Tokyo</button>
         <button class="hn-chip" data-c="Sydney" data-tz="Australia/Sydney">Sydney</button>
       </div>
-    </div>
+  </div>
+</section>
 
-    <div class="hn-conv" id="hn-convert">
-      <h2><i class="ti ti-arrows-exchange"></i>Convert a time</h2>
+<div class="hn-wrap">
+  <!-- ===== 2. MY WORLD CLOCK (your saved cities) ===== -->
+  <section class="hn-wc" id="hn-wc" aria-labelledby="hn-wc-h">
+    <div class="hn-wc-top"><h2 id="hn-wc-h"><i class="ti ti-world" aria-hidden="true"></i>My World Clock</h2><span>Your cities, saved on this device</span>
+      <div class="hn-seg" role="group" aria-label="Time format"><button type="button" data-fmt="12">AM/PM</button><button type="button" data-fmt="24">24-Hour</button></div></div>
+    <div class="hn-wc-bar">
+      <div class="hn-pills" id="hn-reg" role="group" aria-label="Filter by region"><button type="button" class="hn-pill" data-r="all">All</button><button type="button" class="hn-pill" data-r="asia">Asia</button><button type="button" class="hn-pill" data-r="europe">Europe</button><button type="button" class="hn-pill" data-r="americas">Americas</button><button type="button" class="hn-pill" data-r="africa">Africa</button><button type="button" class="hn-pill" data-r="oceania">Oceania</button></div>
+      <div class="hn-pills" id="hn-sort" role="group" aria-label="Sort cities"><span>Sort by</span><button type="button" class="hn-pill" data-s="city">City<i class="ti ti-arrows-sort" aria-hidden="true"></i></button><button type="button" class="hn-pill" data-s="country">Country<i class="ti ti-arrows-sort" aria-hidden="true"></i></button><button type="button" class="hn-pill" data-s="time">Time<i class="ti ti-arrows-sort" aria-hidden="true"></i></button></div>
+    </div>
+    <div id="hn-mine"></div>
+    <div class="hn-wc-foot">
+      <div class="hn-sug" id="hn-sug"></div>
+      <div class="hn-seg hn-views" id="hn-views" role="group" aria-label="View"><button type="button" data-v="table"><i class="ti ti-table" aria-hidden="true"></i>Table</button><button type="button" data-v="compact"><i class="ti ti-list" aria-hidden="true"></i>Compact</button><button type="button" data-v="digital"><i class="ti ti-device-watch" aria-hidden="true"></i>Digital</button><button type="button" data-v="analog"><i class="ti ti-clock" aria-hidden="true"></i>Analog</button></div>
+    </div>
+    <p style="margin-top:12px"><a class="hn-link" href="/world-clock/">Open World Clock <i class="ti ti-arrow-right" aria-hidden="true"></i></a></p>
+  </section>
+
+  <!-- ===== 3. CONVERT + MEETING ===== -->
+  <div class="hn-duo">
+    <section class="hn-conv" id="hn-convert" aria-label="Convert a time">
+      <h2><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Convert a time</h2>
       <div class="hn-row">
         <div class="hn-field"><label for="hn-from">From</label><input id="hn-from" autocomplete="off"><div class="search-dd" id="hn-from-dd" hidden></div></div>
         <div class="hn-field"><label for="hn-time">Time</label><input id="hn-time" type="time"></div>
       </div>
       <div class="hn-swap"><button type="button" id="hn-swap" aria-label="Swap cities"><i class="ti ti-arrows-up-down"></i></button></div>
       <div class="hn-field"><label for="hn-to">To</label><input id="hn-to" autocomplete="off"><div class="search-dd" id="hn-to-dd" hidden></div></div>
-      <div class="hn-res" aria-live="polite">
-        <div><small id="hn-res-l">Result</small><span class="hn-res-t" id="hn-res-t">--:--</span></div>
-        <div class="hn-res-d" id="hn-res-d"></div>
-      </div>
-      <div class="hn-conv-cta">
-        <a class="hn-btn" id="hn-conv-link" href="/converter">Add more cities</a>
-        <a class="hn-btn ghost" id="hn-conv-meet" href="/converter#meeting">Plan a meeting</a>
-      </div>
-    </div>
+      <div class="hn-res" aria-live="polite"><div><small id="hn-res-l">Result</small><span class="hn-res-t" id="hn-res-t">--:--</span></div><div class="hn-res-d" id="hn-res-d"></div></div>
+      <div class="hn-conv-cta"><a class="hn-btn" id="hn-conv-link" href="/converter">Add more cities</a><a class="hn-btn ghost" id="hn-conv-meet" href="/converter#meeting">Plan a meeting</a></div>
+    </section>
+    <section class="hn-meet" aria-label="Meeting planner preview">
+      <div><h2>Find a meeting time that works for everyone</h2><p>Working hours (9am–6pm) for each city, lined up against your day. The highlighted hours work for all of you.</p></div>
+      <div><div class="hn-bars" id="hn-bars"></div>
+        <div class="hn-axis" style="margin-top:6px"><span></span><div><span>12am</span><span>6am</span><span>12pm</span><span>6pm</span><span>12am</span></div></div>
+        <p class="hn-legend" id="hn-legend"></p></div>
+      <a class="hn-btn" id="hn-meet-cta" href="/converter#meeting">Plan a meeting <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+    </section>
   </div>
-</section>
 
-<!-- ===== 3. YOUR CITIES ===== -->
-<section class="hn-mine-bar" aria-label="Your cities">
-  <div class="hn-wrap">
-    <div class="hn-mine-head">
-      <h2>Your cities</h2><span>Saved on this device</span>
-      <a class="hn-link" href="/world-clock/">Open World Clock <i class="ti ti-arrow-right"></i></a>
+  <!-- ===== 4. TOOLS ===== -->
+  <section class="hn-sec" id="hn-tools-sec" aria-label="Time tools">
+    <div class="hn-head"><div><h2><i class="ti ti-tool" aria-hidden="true"></i>Explore All Time Tools</h2><p>Every time tool, already showing your answer. Live previews for where you are right now.</p></div><a class="hn-link" href="/tools">Open the tools page <i class="ti ti-arrow-right" aria-hidden="true"></i></a></div>
+    <div class="hn-tools">
+<a class="hn-tool c-clock" href="/world-clock/"><div class="top"><i class="ti ti-world" aria-hidden="true"></i><h3>World Clock</h3></div><p>Live time in all your cities, side by side.</p><div class="hn-live" id="lv-clock">…</div><span class="go">Open World Clock</span></a>
+<a class="hn-tool c-plan" href="/time-difference-calculator"><div class="top"><i class="ti ti-arrows-left-right" aria-hidden="true"></i><h3>Time Difference Calculator</h3></div><p>The exact gap between any two places.</p><div class="hn-live" id="lv-diff">…</div><span class="go">Compare two cities</span></a>
+<a class="hn-tool c-plan" href="/converter" id="tl-conv"><div class="top"><i class="ti ti-arrows-exchange" aria-hidden="true"></i><h3>Time Zone Converter</h3></div><p>Convert any time between zones, DST-aware.</p><div class="hn-live" id="lv-conv">…</div><span class="go">Convert a time</span></a>
+<a class="hn-tool c-plan" href="/converter#meeting" id="tl-meet"><div class="top"><i class="ti ti-calendar-event" aria-hidden="true"></i><h3>Meeting Planner</h3></div><p>See where working hours overlap.</p><div class="hn-live" id="lv-meet">…</div><span class="go">Plan a meeting</span></a>
+<a class="hn-tool c-clock" href="/world-time-map"><div class="top"><i class="ti ti-map" aria-hidden="true"></i><h3>World Time Map</h3></div><p>Day and night across the globe, live.</p><div class="hn-live" id="lv-map">…</div><span class="go">Open the map</span></a>
+<a class="hn-tool c-place" href="/location/"><div class="top"><i class="ti ti-map-pin" aria-hidden="true"></i><h3>Location Time</h3></div><p>Local time for countries and cities.</p><div class="hn-live" id="lv-loc">…</div><span class="go">Browse locations</span></a>
+<a class="hn-tool c-sky" href="/sunmoon"><div class="top"><i class="ti ti-sun" aria-hidden="true"></i><h3>Sun &amp; Moon</h3></div><p>Sunrise, sunset and moon phase anywhere.</p><div class="hn-live" id="lv-moon">Moon phase loading…</div><span class="go">See sun &amp; moon</span></a>
+<a class="hn-tool c-sky" href="/weather"><div class="top"><i class="ti ti-cloud" aria-hidden="true"></i><h3>Weather</h3></div><p>Current conditions next to local time.</p><div class="hn-live" id="lv-wx">Live temperatures…</div><span class="go">Check weather</span></a>
+<a class="hn-tool c-util" href="/tools#countdown"><div class="top"><i class="ti ti-hourglass" aria-hidden="true"></i><h3>Countdown Timer</h3></div><p>Set hours, minutes and seconds, then start.</p><span class="go">Start a countdown</span></a>
+<a class="hn-tool c-util" href="/tools#stopwatch"><div class="top"><i class="ti ti-clock-play" aria-hidden="true"></i><h3>Stopwatch</h3></div><p>Time anything and record laps.</p><span class="go">Start the stopwatch</span></a>
+<a class="hn-tool c-util" href="/tools#datecalc"><div class="top"><i class="ti ti-calendar-plus" aria-hidden="true"></i><h3>Date Calculator</h3></div><p>Days between dates, or add and subtract time.</p><span class="go">Calculate dates</span></a>
+<a class="hn-tool c-place" href="/holiday/"><div class="top"><i class="ti ti-calendar-star" aria-hidden="true"></i><h3>Holiday Calendar</h3></div><p>Public and bank holidays by country.</p><span class="go">See holidays</span></a>
     </div>
-    <div class="hn-mine" id="hn-mine"></div>
+  </section>
+
+  <!-- ===== 5. GUIDES & HUBS ===== -->
+  <section class="hn-sec" id="hn-hubs-sec" aria-label="Guides and hubs">
+    <div class="hn-head"><h2><i class="ti ti-book" aria-hidden="true"></i>Explore Our Guides &amp; Hubs</h2></div>
+    <div class="hn-hubs">
+<a class="hn-hub" href="/blog/time-difference-between-major-cities/"><img src="/img/home/hub-time-difference.webp" alt="" width="560" height="320" loading="lazy"><div><h3><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Guides</h3><p>How far apart New York, London, Dubai and India really are.</p></div></a>
+<a class="hn-hub" href="/location/"><img src="/img/home/hub-world-clock.webp" alt="" width="560" height="320" loading="lazy"><div><h3><i class="ti ti-building-skyscraper" aria-hidden="true"></i>World Clock by City</h3><p>Current time in cities across 20 countries.</p></div></a>
+<a class="hn-hub" href="/sunmoon"><img src="/img/home/hub-sun-moon.webp" alt="" width="560" height="320" loading="lazy"><div><h3><i class="ti ti-moon-stars" aria-hidden="true"></i>Sun &amp; Moon Guides</h3><p>Sunrise, sunset and moon phases for any date.</p></div></a>
+<a class="hn-hub" href="/weather/all/"><img src="/img/home/hub-weather.webp" alt="" width="560" height="320" loading="lazy"><div><h3><i class="ti ti-cloud" aria-hidden="true"></i>Weather by Location</h3><p>Live conditions in cities around the world.</p></div></a>
+<a class="hn-hub" href="/holiday/"><img src="/img/home/hub-holidays.webp" alt="" width="560" height="320" loading="lazy"><div><h3><i class="ti ti-calendar-star" aria-hidden="true"></i>Public Holidays by Country</h3><p>Plan around national and bank holidays.</p></div></a>
+<a class="hn-hub" href="/world-time-map"><img src="/img/home/world-map.svg" alt="" width="560" height="320" loading="lazy" style="object-fit:contain;padding:10px"><div><h3><i class="ti ti-map" aria-hidden="true"></i>World Time Map</h3><p>See where it’s day and night right now.</p></div></a>
+<a class="hn-hub" href="/events/"><img src="/img/home/event-cup-finals.webp" alt="" width="560" height="320" loading="lazy"><div><h3><i class="ti ti-trophy" aria-hidden="true"></i>Global Events</h3><p>Sports schedules in your time zone.</p></div></a>
+<a class="hn-hub" href="/blog/"><img src="/img/home/hub-blog.webp" alt="" width="560" height="320" loading="lazy"><div><h3><i class="ti ti-notebook" aria-hidden="true"></i>Blog and Time Guides</h3><p>Clear answers on time zones and daylight saving.</p></div></a>
+    </div>
+  </section>
+</div>
+
+<!-- ===== 6. EVENTS (JS keeps the next four showing; past ones drop off by date) ===== -->
+<section class="hn-band" id="hn-ev-sec" aria-label="Global events"><div class="hn-wrap">
+  <div class="hn-head"><div><h2><i class="ti ti-trophy" aria-hidden="true"></i>Global events in your time zone</h2><p>Major sports events, with every start time converted to where you are.</p></div><a class="hn-link" href="/events/">All event guides <i class="ti ti-arrow-right" aria-hidden="true"></i></a></div>
+  <div class="hn-evs" id="hn-evs">
+<a class="hn-ev" href="/events/pdc-world-darts-championship/" data-s="2026-12-11" data-e="2027-01-03"><img src="/img/home/event-pdc-world-darts-championship.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>World Darts Championship 2026/27</h3><p>11 Dec 2026 – 3 Jan 2027, London</p></div></a>
+<a class="hn-ev" href="/events/australian-open/" data-s="2027-01-11" data-e="2027-01-31"><img src="/img/home/event-australian-open.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Australian Open 2027</h3><p>11–31 Jan 2027, Melbourne</p></div></a>
+<a class="hn-ev" href="/events/six-nations/" data-s="2027-02-05" data-e="2027-03-13"><img src="/img/home/event-six-nations.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Six Nations Championship 2027</h3><p>5 Feb – 13 Mar 2027, Europe</p></div></a>
+<a class="hn-ev" href="/events/super-bowl/" data-s="2027-02-14" data-e="2027-02-15"><img src="/img/home/event-super-bowl.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Super Bowl LXI</h3><p>14 Feb 2027, USA</p></div></a>
+<a class="hn-ev" href="/events/formula-1/" data-s="2027-03-12" data-e="2027-12-12" hidden><img src="/img/home/event-formula-1.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Formula 1 2027 season</h3><p>12 Mar – 12 Dec 2027, worldwide</p></div></a>
+<a class="hn-ev" href="/events/the-masters/" data-s="2027-04-08" data-e="2027-04-11" hidden><img src="/img/home/event-the-masters.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>The Masters 2027</h3><p>8–11 Apr 2027, USA</p></div></a>
+<a class="hn-ev" href="/events/womens-six-nations/" data-s="2027-04-10" data-e="2027-05-15" hidden><img src="/img/home/event-womens-six-nations.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Women’s Six Nations 2027</h3><p>10 Apr – 15 May 2027, Europe</p></div></a>
+<a class="hn-ev" href="/events/cup-finals/" data-s="2027-05-22" data-e="2027-06-05" hidden><img src="/img/home/event-cup-finals.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Football cup finals 2027</h3><p>22 May – 5 Jun 2027, Europe</p></div></a>
+<a class="hn-ev" href="/events/roland-garros/" data-s="2027-05-23" data-e="2027-06-06" hidden><img src="/img/home/event-roland-garros.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Roland-Garros 2027</h3><p>23 May – 6 Jun 2027, Paris</p></div></a>
+<a class="hn-ev" href="/events/world-test-championship-final/" data-s="2027-06-09" data-e="2027-06-13" hidden><img src="/img/home/event-world-test-championship-final.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>WTC Final 2027</h3><p>9–13 Jun 2027, London</p></div></a>
+<a class="hn-ev" href="/events/the-ashes/" data-s="2027-06-18" data-e="2027-08-02" hidden><img src="/img/home/event-the-ashes.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>The Ashes 2027</h3><p>18 Jun – 2 Aug 2027, England</p></div></a>
+<a class="hn-ev" href="/events/womens-world-cup/" data-s="2027-06-24" data-e="2027-07-25" hidden><img src="/img/home/event-womens-world-cup.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>FIFA Women’s World Cup 2027</h3><p>24 Jun – 25 Jul 2027, Brazil</p></div></a>
+<a class="hn-ev" href="/events/wimbledon/" data-s="2027-06-28" data-e="2027-07-11" hidden><img src="/img/home/event-wimbledon.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Wimbledon 2027</h3><p>28 Jun – 11 Jul 2027, London</p></div></a>
+<a class="hn-ev" href="/events/tour-de-france/" data-s="2027-07-02" data-e="2027-07-25" hidden><img src="/img/home/event-tour-de-france.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Tour de France 2027</h3><p>2–25 Jul 2027, UK and France</p></div></a>
+<a class="hn-ev" href="/events/basketball-world-cup/" data-s="2027-08-27" data-e="2027-09-12" hidden><img src="/img/home/event-basketball-world-cup.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>FIBA Basketball World Cup 2027</h3><p>27 Aug – 12 Sep 2027, Qatar</p></div></a>
+<a class="hn-ev" href="/events/us-open/" data-s="2027-08-29" data-e="2027-09-12" hidden><img src="/img/home/event-us-open.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>US Open 2027</h3><p>29 Aug – 12 Sep 2027, New York</p></div></a>
+<a class="hn-ev" href="/events/rugby-world-cup/" data-s="2027-10-01" data-e="2027-11-13" hidden><img src="/img/home/event-rugby-world-cup.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>Rugby World Cup 2027</h3><p>1 Oct – 13 Nov 2027, Australia</p></div></a>
+<a class="hn-ev" href="/events/cricket-world-cup/" data-s="2027-10-02" data-e="2027-11-21" hidden><img src="/img/home/event-cricket-world-cup.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>ICC Men’s Cricket World Cup 2027</h3><p>2 Oct – 21 Nov 2027, Southern Africa</p></div></a>
+<a class="hn-ev" href="/events/afc-asian-cup/" data-s="2027-12-23" data-e="2028-01-21" hidden><img src="/img/home/event-afc-asian-cup.webp" alt="" width="480" height="360" loading="lazy"><div><span class="st"></span><h3>AFC Asian Cup 2027 (rescheduled)</h3><p>23 Dec 2027 – 21 Jan 2028, Saudi Arabia</p></div></a>
   </div>
-</section>
+</div></section>
 
 <div class="hn-wrap">
-
-  <!-- ===== 4. TOOLS WITH LIVE PREVIEWS ===== -->
-  <section class="hn-sec" id="hn-tools-sec" aria-label="Time tools">
-    <div class="hn-head"><div><h2>Every time tool, already showing your answer</h2><p>Live previews for where you are right now.</p></div></div>
-    <div class="hn-tools">
-      <a class="hn-tool" href="/world-clock/"><div class="top"><i class="ti ti-world"></i><h3>World Clock</h3></div><p>Live time in all your cities, side by side.</p><div class="hn-live" id="lv-clock">…</div><span class="go">Open World Clock →</span></a>
-      <a class="hn-tool" href="/converter" id="tl-conv"><div class="top"><i class="ti ti-arrows-exchange"></i><h3>Time Zone Converter</h3></div><p>Convert any time between zones, DST-aware.</p><div class="hn-live" id="lv-conv">…</div><span class="go">Convert a time →</span></a>
-      <a class="hn-tool" href="/converter#meeting" id="tl-meet"><div class="top"><i class="ti ti-calendar-event"></i><h3>Meeting Planner</h3></div><p>See where working hours overlap.</p><div class="hn-live" id="lv-meet">…</div><span class="go">Plan a meeting →</span></a>
-      <a class="hn-tool" href="/sunmoon"><div class="top"><i class="ti ti-sun"></i><h3>Sun &amp; Moon</h3></div><p>Sunrise, sunset and moon phase anywhere.</p><div class="hn-live" id="lv-moon">Moon phase loading…</div><span class="go">See sun &amp; moon →</span></a>
-      <a class="hn-tool" href="/weather"><div class="top"><i class="ti ti-cloud"></i><h3>Weather</h3></div><p>Current conditions next to local time.</p><div class="hn-live" id="lv-wx">Live temperatures…</div><span class="go">Check weather →</span></a>
-      <a class="hn-tool" href="/world-time-map"><div class="top"><i class="ti ti-map"></i><h3>World Time Map</h3></div><p>Day and night across the globe, live.</p><div class="hn-live" id="lv-map">…</div><span class="go">Open the map →</span></a>
+  <!-- ===== 7. BLOG ===== -->
+  <section class="hn-sec" id="hn-blog-sec" aria-label="From the blog">
+    <div class="hn-head"><div><h2><i class="ti ti-news" aria-hidden="true"></i>From the blog</h2><p>Practical answers on time zones, remote teams, travel and daylight saving.</p></div><a class="hn-link" href="/blog/">All articles <i class="ti ti-arrow-right" aria-hidden="true"></i></a></div>
+    <div class="hn-blog">
+      <a class="hn-feat" href="/blog/best-time-for-international-meeting/"><svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="33" opacity=".5"/><path d="M50 22V50L69 63"/></svg><span>Remote work, 5 min read</span><h3>Best Time to Schedule an International Meeting (With Real Examples)</h3><p>How to find the overlap window, the slots that work for common city combinations, and how to stop one team always taking the 10 PM call.</p><span class="go">Read the meeting guide</span></a>
+      <ul class="hn-posts">
+<li><a href="/blog/time-difference-between-major-cities/"><i class="ti ti-arrows-left-right c-clock" aria-hidden="true"></i><div><h3>Time Difference Between New York, London, Dubai, India and Other Major Cities</h3><span>Time zones, 5 min read</span></div></a></li>
+<li><a href="/blog/daylight-saving-time-clock-change-dates/"><i class="ti ti-sun-high c-sky" aria-hidden="true"></i><div><h3>When Do the Clocks Change? Daylight Saving Time 2027 Dates</h3><span>Daylight saving, 5 min read</span></div></a></li>
+<li><a href="/blog/how-to-convert-time-zones/"><i class="ti ti-arrows-exchange c-plan" aria-hidden="true"></i><div><h3>How to Convert Time Zones (and Never Get the Date Wrong)</h3><span>Time zones</span></div></a></li>
+<li><a href="/blog/pst-to-est-time-zone-conversions/"><i class="ti ti-clock-edit c-util" aria-hidden="true"></i><div><h3>PST to EST, CST, GMT and IST: Time Zone Conversions Made Simple</h3><span>Time zones</span></div></a></li>
+      </ul>
     </div>
   </section>
 
-  <!-- ===== 5. MEETING TEASER ===== -->
-  <section class="hn-sec hn-meet" aria-label="Meeting planner preview">
-    <div>
-      <h2>Find a meeting time that works for everyone</h2>
-      <p>Working hours (9am–6pm) for each city, lined up against your day. The highlighted hours work for all of you.</p>
-      <a class="hn-btn" id="hn-meet-cta" href="/converter#meeting">Plan a meeting <i class="ti ti-arrow-right"></i></a>
-    </div>
-    <div>
-      <div class="hn-bars" id="hn-bars"></div>
-      <div class="hn-axis" style="margin-top:6px"><span></span><div><span>12am</span><span>6am</span><span>12pm</span><span>6pm</span><span>12am</span></div></div>
-      <p class="hn-legend" id="hn-legend"></p>
-    </div>
-  </section>
-
-  <!-- ===== 6. LOCATIONS (cities + countries) ===== -->
+  <!-- ===== 8. LOCATIONS ===== -->
   <section class="hn-sec" id="hn-loc-sec" aria-label="Time around the world">
-    <div class="hn-head">
-      <h2>Time around the world right now</h2>
-      <div class="hn-tabs" role="tablist">
-        <button role="tab" aria-selected="true" aria-controls="hn-p-cities" id="hn-t-cities">Cities</button>
-        <button role="tab" aria-selected="false" aria-controls="hn-p-countries" id="hn-t-countries">Countries</button>
-      </div>
-    </div>
-    <div class="hn-panel" id="hn-p-cities" role="tabpanel" aria-labelledby="hn-t-cities">
-      <div class="hn-cities" id="hn-cities"></div>
-    </div>
+    <div class="hn-head"><h2><i class="ti ti-map-pin" aria-hidden="true"></i>Time around the world right now</h2>
+      <div class="hn-seg hn-tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="hn-p-cities" id="hn-t-cities">Cities</button><button role="tab" aria-selected="false" aria-controls="hn-p-countries" id="hn-t-countries">Countries</button></div></div>
+    <div class="hn-panel" id="hn-p-cities" role="tabpanel" aria-labelledby="hn-t-cities"><div class="hn-cities" id="hn-cities"></div></div>
     <div class="hn-panel" id="hn-p-countries" role="tabpanel" aria-labelledby="hn-t-countries" hidden>
       <div class="hn-countries">
         <a class="hn-country" href="/location/india/"><span class="fi fi-in"></span>India</a>
@@ -355,25 +476,31 @@
         <a class="hn-country" href="/location/singapore/"><span class="fi fi-sg"></span>Singapore</a>
         <a class="hn-country" href="/location/france/"><span class="fi fi-fr"></span>France</a>
       </div>
+    
     </div>
-    <p style="margin:16px 0 0"><a class="hn-link" href="/location/">View all locations <i class="ti ti-arrow-right"></i></a></p>
+    <p style="margin:16px 0 0"><a class="hn-link" href="/location/">View all locations <i class="ti ti-arrow-right" aria-hidden="true"></i></a></p>
   </section>
 
-  <!-- ===== 7. FAQ ===== -->
-  <section class="hn-sec hn-faq" aria-label="Frequently asked questions">
-    <div class="hn-head" style="display:block"><h2>Quick answers</h2><p>The questions people ask us most.</p></div>
-    <div>
+  <!-- ===== 9. QUICK ANSWERS + FAQ ===== -->
+  <section class="hn-sec hn-qa hn-faq" aria-label="Frequently asked questions">
+    <div class="hn-head"><div><h2><i class="ti ti-bulb" aria-hidden="true"></i>Quick answers</h2><p>The questions people ask us most.</p></div></div>
+    <div class="hn-qs">
+<a class="hn-q" href="/time-difference-calculator"><span>What is the time difference between two cities?<small id="qa-diff">Pick any two and compare</small></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+<a class="hn-q" href="/location/united-kingdom/london/"><span>What time is it in London?<small id="qa-lon">Live local time</small></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+<a class="hn-q" href="/location/united-states/new-york/"><span>What time is it in New York?<small id="qa-ny">Live local time</small></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+<a class="hn-q" href="/holiday/"><span>When is the next public holiday?<small>Check the calendar for your country</small></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+<a class="hn-q" href="/sunmoon"><span>What time is sunrise and sunset?<small id="qa-sun">For any city and date</small></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+<a class="hn-q" href="/blog/how-to-convert-time-zones/"><span>How do time zones work?<small>Offsets, date changes and daylight saving</small></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+    </div>
       <details open><summary>What time is it in UTC right now?</summary><p>It's <b id="hn-faq-utc">--:--</b> UTC. UTC (Coordinated Universal Time) is the world's reference time. It never changes for daylight saving, so it is the same everywhere. Every time zone is described as an offset from it, such as UTC+5:30 for India or UTC-5 for New York in winter.</p></details>
       <details><summary>How do I convert time between two time zones?</summary><p>Pick a "From" city, enter the time, and pick a "To" city in the converter at the top of this page. The result updates instantly and accounts for daylight saving time on that date. For more than two cities, open the full <a href="/converter">Time Zone Converter</a>.</p></details>
       <details><summary>Does TimezoneBudy adjust for daylight saving time?</summary><p>Yes. All times use your browser's built-in IANA time zone database, so daylight saving changes are applied automatically for every city, including countries that change on different dates, like the US and the UK.</p></details>
       <details><summary>How do I find the best meeting time across time zones?</summary><p>Add each participant's city to the <a href="/converter#meeting">Meeting Planner</a>. It lines up 9am–6pm working hours for every city and highlights the hours where they overlap, so you can pick a slot that works for everyone.</p></details>
-    </div>
   </section>
-
 </div>
 </main>
 
-<!-- ===== 8. MOBILE DOCK ===== -->
+<!-- ===== MOBILE DOCK ===== -->
 <nav class="hn-dock" aria-label="Quick tools">
   <a href="/world-clock/"><i class="ti ti-clock"></i>Clock</a>
   <a href="#hn-convert" class="on"><i class="ti ti-arrows-exchange"></i>Convert</a>
@@ -382,50 +509,10 @@
   <a href="/weather"><i class="ti ti-cloud"></i>Weather</a>
 </nav>
 
-<!-- ===== LIVE FOOTER — mirrors live site ===== -->
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-col footer-brand">
-        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">World<em>Clock</em></span></a>
-        <p class="footer-tagline">Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Tools</h4>
-        <a href="/world-clock/">World Clock</a>
-        <a href="/converter">Timezone Converter</a>
-        <a href="/converter#meeting">Meeting Planner</a>
-        <a href="/sunmoon">Sun &amp; Moon</a>
-        <a href="/weather">Weather</a>
-        <a href="/tools">Time Tools</a>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Locations</h4>
-        <a href="/location/">Browse All Countries</a>
-        <a href="/location/india/">India</a>
-        <a href="/location/united-states/">United States</a>
-        <a href="/location/united-kingdom/">United Kingdom</a>
-        <a href="/location/china/">China</a>
-        <a href="/location/japan/">Japan</a>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Company</h4>
-        <a href="/about">About Us</a>
-        <a href="/contact">Contact Us</a>
-        <a href="/blog/">Blog</a>
-        <a href="/privacy-policy">Privacy Policy</a>
-        <a href="/terms">Terms of Service</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
-      <div class="footer-bottom-links">
-        <a href="/privacy-policy">Privacy</a>
-        <a href="/terms">Terms</a>
-        <a href="/contact">Contact</a>
-      </div>
-    </div>
-  </div>
+<footer class="hn-foot"><div class="hn-wrap">
+  <div class="hn-fg"><div><a class="hn-logo" href="/"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a><p>Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p></div><div><h4>Time Tools</h4><a href="/world-clock/">World Clock</a><a href="/time-difference-calculator">Time Difference</a><a href="/converter">Timezone Converter</a><a href="/converter#meeting">Meeting Planner</a><a href="/tools#countdown">Countdown Timer</a><a href="/tools#stopwatch">Stopwatch</a><a href="/tools#datecalc">Date Calculator</a><a href="/tools">Time Tools</a></div><div><h4>Resources</h4><a href="/holiday/">Holiday Calendar</a><a href="/events/">Events</a><a href="/weather">Weather</a><a href="/sunmoon">Sun &amp; Moon</a><a href="/world-time-map">World Time Map</a><a href="/location/">Location Time</a><a href="/blog/">Blog</a></div><div><h4>Locations</h4><a href="/location/">Browse All Countries</a><a href="/location/india/">India</a><a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a><a href="/location/china/">China</a><a href="/location/japan/">Japan</a></div><div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
+  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC94D" d="M0 14C240 6 420 40 700 50S1180 30 1440 2V64H0Z"/><path fill="#1769E8" d="M0 34C300 20 520 62 800 58S1240 42 1440 22V64H0Z"/></svg>
 </footer>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -464,6 +551,8 @@
   }
   function tzLink(list){return list.map(function(c){return encodeURIComponent(c.tz);}).join(',');}
 
+  // Sydney, Australia is missing from cities.js, so 'Sydney' used to resolve to Melbourne
+  if(!CITIES.some(function(c){return c.name==='Sydney'&&c.cc==='au';})) CITIES.push({name:'Sydney',country:'Australia',cc:'au',tz:'Australia/Sydney',region:'oceania',pop:2});
   boot(); // util.js: loads pins, theme, UTC ticker
   var HERE=localCity();
 
@@ -488,11 +577,24 @@
     showFound(c); renderMine(); track('hero_city_pick',{city:c.name,source:src});
   }
   initSearch('hn-q','hn-q-dd',function(c){$('hn-q').value='';$('hn-q-dd').hidden=true;pickCity(c,'search');},{showPinned:true});
-  $('hn-q').addEventListener('keydown',function(e){
-    if(e.key==='Enter'){var h=WC._srchIdx['hn-q'];if(h&&h.length){$('hn-q').value='';$('hn-q-dd').hidden=true;pickCity(h[0],'enter');}}
-  });
+  // Enter or Add City: add the best match (waits for util.js's 140ms search delay)
+  function addTyped(src){
+    var q=$('hn-q').value.trim(); if(!q){$('hn-q').focus();return;}
+    setTimeout(function(){
+      var h=WC._srchIdx['hn-q'];
+      if($('hn-q').value.trim()!==q) return;
+      if(h&&h.length){$('hn-q').value='';$('hn-q-dd').hidden=true;pickCity(h[0],src);} else toast('No city found. Check the spelling or try a nearby city.');
+    },170);
+  }
+  $('hn-q').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();addTyped('enter');}});
+  $('hn-addbtn').addEventListener('click',function(){addTyped('button');});
+  $('hn-find').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});$('hn-q').focus({preventScroll:true});});
+  var DR=$('hn-drawer');
+  $('hn-burger').addEventListener('click',function(){DR.showModal();});
+  $('hn-dclose').addEventListener('click',function(){DR.close();});
+  DR.addEventListener('click',function(e){if(e.target===DR)DR.close();});
   document.querySelectorAll('.hn-chip').forEach(function(b){
-    b.addEventListener('click',function(){var c=findCity(b.dataset.c,b.dataset.tz);if(c)pickCity(c,'chip');});
+    b.addEventListener('click',function(){var c=pinLike(b.dataset.c,b.dataset.tz)||findCity(b.dataset.c,b.dataset.tz);if(c)pickCity(c,'chip');});
   });
 
   // ---------- 2. converter ----------
@@ -525,20 +627,111 @@
   $('hn-time').addEventListener('input',function(){renderConv();track('converter_change');});
   $('hn-swap').addEventListener('click',function(){var t=CV.from;CV.from=CV.to;CV.to=t;renderConv();});
 
-  // ---------- 3. your cities ----------
+  // ---------- 3. my world clock (saved cities: same wc_pins list as /world-clock/) ----------
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m];});}
+  function pinLike(name,tz){return WC.pinned.find(function(p){return p.tz===tz&&(p.name.indexOf(name)===0||name.indexOf(p.name)===0);});}
+  function regionOf(c){var x=findCity(c.name,c.tz);return x?x.region:'other';}
+  function ckey(c){return c.name+'|'+c.tz;}
+  var MW={view:store('hn_view')||'table',region:'all',sort:'',asc:true,top:[]};
+  if(['table','compact','digital','analog'].indexOf(MW.view)<0)MW.view='table';
+  try{MW.top=JSON.parse(store('hn_top')||'[]');}catch(e){}
+  function mineRows(){
+    var now=new Date(),rows=WC.pinned.map(function(c,i){return {c:c,i:i,top:MW.top.indexOf(ckey(c))>=0};})
+      .filter(function(r){return MW.region==='all'||regionOf(r.c)===MW.region;});
+    rows.sort(function(a,b){
+      if(a.top!==b.top)return a.top?-1:1;
+      var d=MW.sort==='city'?a.c.name.localeCompare(b.c.name):MW.sort==='country'?String(a.c.country).localeCompare(String(b.c.country)):MW.sort==='time'?offMin(now,a.c.tz)-offMin(now,b.c.tz):0;
+      return (MW.asc?d:-d)||a.i-b.i;
+    });
+    return rows;
+  }
+  function acts(r){
+    var n=esc(r.c.name);
+    return '<div class="hn-acts"><button type="button" class="hn-act'+(r.top?' on':'')+'" data-a="pin" data-i="'+r.i+'" aria-pressed="'+r.top+'" aria-label="Pin '+n+' to the top" title="Pin to the top"><i class="ti ti-pin'+(r.top?'-filled':'')+'"></i><span>'+(r.top?'Pinned':'Pin')+'</span></button>'
+      +'<button type="button" class="hn-act rm" data-a="rm" data-i="'+r.i+'" aria-label="Remove '+n+'" title="Remove"><i class="ti ti-trash"></i><span>Remove</span></button></div>';
+  }
   function renderMine(){
-    var el=$('hn-mine');
-    el.innerHTML=WC.pinned.slice(0,5).map(function(c,i){
-      return '<div class="hn-mc" data-tz="'+c.tz+'"><div class="n">'+flag(c.cc,16)+c.name+'</div>'
-        +'<div class="t">'+fmt(c.tz)+'</div><div class="o">'+diffTxt(c.tz)+'</div>'
-        +'<button class="x" aria-label="Remove '+c.name+'" data-i="'+i+'">×</button></div>';
-    }).join('')+'<button class="hn-add" id="hn-add"><i class="ti ti-plus"></i>Add city</button>';
-    el.querySelectorAll('.x').forEach(function(b){b.addEventListener('click',function(){removePin(+b.dataset.i);});});
-    $('hn-add').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});$('hn-q').focus();track('add_city_click');});
+    var rows=mineRows(),el=$('hn-mine'),v=MW.view;
+    if(!rows.length){
+      el.innerHTML='<div class="hn-empty">'+(WC.pinned.length?'None of your cities are in this region yet.':'You have no saved cities yet.')+' Add one below, or search at the top of the page.</div>';
+    } else if(v==='table'){
+      el.innerHTML='<table class="hn-tbl"><thead><tr><th scope="col">City</th><th scope="col">Country</th><th scope="col">Local time</th><th scope="col">Date</th><th scope="col">UTC offset</th><th scope="col" class="act">Action</th></tr></thead><tbody>'
+        +rows.map(function(r){var c=r.c,tz=c.tz;return '<tr><td><div class="hn-c">'+flag(c.cc,28)+'<div>'+esc(c.name)+'<small>'+esc(c.country)+'</small></div></div></td><td>'+esc(c.country)+'</td><td class="lt"><span data-lt="'+tz+'"></span><small data-ld="'+tz+'"></small></td><td data-ld="'+tz+'"></td><td class="off">'+utcOff(tz)+'<small>'+diffTxt(tz)+'</small></td><td class="act">'+acts(r)+'</td></tr>';}).join('')+'</tbody></table>';
+    } else {
+      el.innerHTML='<div class="hn-cg v-'+v+'">'+rows.map(function(r){
+        var c=r.c,tz=c.tz,nm=flag(c.cc,v==='compact'?24:26)+'<div class="nm" title="'+esc(c.name)+'">'+esc(c.name)+'<small>'+(v==='compact'?diffTxt(tz):esc(c.country))+'</small></div>';
+        if(v==='compact')return '<div class="hn-cd">'+nm+'<span class="bt" data-lt="'+tz+'"></span>'+acts(r)+'</div>';
+        if(v==='digital')return '<div class="hn-cd '+(daynight(tz)?'day':'night')+'">'+nm+acts(r)+'<span class="bt" data-lt="'+tz+'" data-sec="1"></span><span class="dt"><span data-ld="'+tz+'"></span>, '+utcOff(tz)+'</span></div>';
+        return '<div class="hn-cd">'+nm+acts(r)+'<div class="fc" data-al="'+tz+'"></div><span class="bt" data-lt="'+tz+'"></span><span class="dt"><span data-ld="'+tz+'"></span>, '+utcOff(tz)+'</span></div>';
+      }).join('')+'</div>';
+    }
+    document.querySelectorAll('#hn-reg [data-r]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===MW.region);});
+    document.querySelectorAll('#hn-views [data-v]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===v);});
+    document.querySelectorAll('#hn-sort [data-s]').forEach(function(b){
+      var on=b.dataset.s===MW.sort;b.setAttribute('aria-pressed',on);
+      b.querySelector('i').className='ti ti-'+(on?(MW.asc?'arrow-up':'arrow-down'):'arrows-sort');
+    });
+    renderSug(); paintLive();
     var n=WC.pinned.length;
-    $('lv-clock').textContent=n+' saved '+(n===1?'city':'cities')+(n?' · '+WC.pinned[0].name+' '+fmt(WC.pinned[0].tz):'');
+    $('lv-clock').textContent=n+' saved '+(n===1?'city':'cities')+(n?', '+WC.pinned[0].name+' '+fmt(WC.pinned[0].tz):'');
+  }
+  // one-tap additions, matched to the chosen region
+  var SUG={all:[['Paris','fr'],['Singapore','sg'],['Sydney','au'],['Los Angeles','us'],['Cairo','eg'],['Toronto','ca'],['Berlin','de']],
+    asia:[['Dubai','ae'],['Singapore','sg'],['Delhi','in'],['Hong Kong','hk'],['Seoul','kr'],['Bangkok','th'],['Tokyo','jp']],
+    europe:[['Paris','fr'],['Berlin','de'],['Madrid','es'],['Dublin','ie'],['Amsterdam','nl'],['Rome','it']],
+    americas:[['Los Angeles','us'],['Chicago','us'],['Toronto','ca'],['Vancouver','ca'],['Mexico City','mx'],['Denver','us']],
+    africa:[['Cairo','eg'],['Lagos','ng'],['Johannesburg','za'],['Nairobi','ke'],['Casablanca','ma'],['Accra','gh']],
+    oceania:[['Sydney','au'],['Melbourne','au'],['Auckland','nz'],['Perth','au'],['Brisbane','au'],['Suva','fj']]};
+  function byCC(n,cc){return CITIES.find(function(c){return c.name===n&&c.cc===cc;});}
+  function renderSug(){
+    var l=SUG[MW.region].map(function(s){return byCC(s[0],s[1]);}).filter(function(c){return c&&!pinLike(c.name,c.tz);}).slice(0,4);
+    $('hn-sug').innerHTML=l.length?'<span>Add a city</span>'+l.map(function(c){return '<button type="button" class="hn-chip" data-n="'+esc(c.name)+'" data-cc="'+c.cc+'" aria-label="Add '+esc(c.name)+'">+ '+esc(c.name)+'</button>';}).join(''):'';
+  }
+  $('hn-sug').addEventListener('click',function(e){var b=e.target.closest('[data-n]');if(b){addPin(byCC(b.dataset.n,b.dataset.cc));track('add_city_click');}});
+  $('hn-reg').addEventListener('click',function(e){var b=e.target.closest('[data-r]');if(b){MW.region=b.dataset.r;renderMine();track('home_region',{region:MW.region});}});
+  // first tap A–Z, second reverses, third returns to your own order
+  $('hn-sort').addEventListener('click',function(e){var b=e.target.closest('[data-s]');if(!b)return;var s=b.dataset.s;
+    if(MW.sort!==s){MW.sort=s;MW.asc=true;}else if(MW.asc)MW.asc=false;else{MW.sort='';MW.asc=true;} renderMine();});
+  $('hn-views').addEventListener('click',function(e){var b=e.target.closest('[data-v]');if(b){MW.view=b.dataset.v;store('hn_view',MW.view);renderMine();track('home_view',{view:MW.view});}});
+  $('hn-mine').addEventListener('click',function(e){
+    var b=e.target.closest('[data-a]');if(!b)return;var c=WC.pinned[+b.dataset.i],k=ckey(c),p=MW.top.indexOf(k);
+    if(p>=0)MW.top.splice(p,1); else if(b.dataset.a==='pin')MW.top.unshift(k);
+    store('hn_top',JSON.stringify(MW.top));
+    if(b.dataset.a==='rm')removePin(+b.dataset.i); else renderMine();
+  });
+  function syncFmt(){document.querySelectorAll('[data-fmt]').forEach(function(b){b.setAttribute('aria-pressed',(b.dataset.fmt==='24')===!!WC.is24h);});}
+  document.querySelectorAll('[data-fmt]').forEach(function(b){b.addEventListener('click',function(){if((b.dataset.fmt==='24')!==!!WC.is24h)toggle24h();});});
+  function put(e,t){if(e.textContent!==t)e.textContent=t;}
+  function paintLive(){
+    document.querySelectorAll('[data-lt]').forEach(function(e){put(e,fmt(e.dataset.lt,e.dataset.sec?{sec:true}:{}));});
+    document.querySelectorAll('[data-ld]').forEach(function(e){put(e,fmtDate(e.dataset.ld));});
+    document.querySelectorAll('[data-al]').forEach(function(e){e.innerHTML=analogSVG(e.dataset.al,120);});
   }
   window.onPinsChanged=function(){renderMine();if(FOUND)showFound(FOUND);};
+
+  // ---------- events: running first, then next up; finished ones drop off ----------
+  function renderEvents(){
+    var d=new Date(),day=function(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]);},today=new Date(d.getFullYear(),d.getMonth(),d.getDate()),n=0;
+    document.querySelectorAll('#hn-evs .hn-ev').forEach(function(a){
+      var s=day(a.dataset.s),e=day(a.dataset.e),st=a.querySelector('.st'),show=e>=today&&n<4;
+      a.hidden=!show; if(!show)return; n++;
+      var k=Math.round((s-today)/864e5),on=k<=0;
+      st.classList.toggle('on',on); st.textContent=on?'On now':k===1?'Starts tomorrow':'Starts in '+k+' days';
+    });
+    if(!n)$('hn-ev-sec').hidden=true;
+  }
+
+  // ---------- quick answers + the two extra live previews ----------
+  function gap(a,b){var m=offMin(new Date(),b.tz)-offMin(new Date(),a.tz),x=Math.abs(m);return m===0?'the same time as':Math.floor(x/60)+'h'+(x%60?' '+x%60+'m':'')+(m>0?' ahead of':' behind');}
+  function renderAnswers(){
+    var L={tz:'Europe/London'},N={tz:'America/New_York'},here=offMin(new Date(),HERE.tz)===offMin(new Date(),L.tz);
+    put($('qa-lon'),'It’s '+fmt(L.tz)+', '+fmtDate(L.tz)); put($('qa-ny'),'It’s '+fmt(N.tz)+', '+fmtDate(N.tz));
+    put($('qa-diff'),'For example, New York is '+gap(L,N)+' London');
+    put($('lv-diff'),(here?'New York':'London')+' is '+gap(HERE,here?N:L)+' you');
+    put($('lv-loc'),HERE.name+' is on '+utcOff(HERE.tz));
+    if(window.SunCalc){var t=SunCalc.getTimes(new Date(),51.51,-0.13);put($('qa-sun'),'London today: '+fmt(L.tz,{date:t.sunrise})+' and '+fmt(L.tz,{date:t.sunset}));}
+  }
 
   // ---------- 5. meeting teaser ----------
   // pick up to 2 other cities that actually share working hours with the visitor
@@ -629,7 +822,7 @@
     var names=['New moon','Waxing crescent','First quarter','Waxing gibbous','Full moon','Waning gibbous','Last quarter','Waning crescent'];
     $('lv-moon').textContent=names[Math.round(p*8)%8]+' · '+Math.round(m.fraction*100)+'% lit';
   }
-  window.addEventListener('load',renderMoon);
+  window.addEventListener('load',function(){renderMoon();renderAnswers();});
 
   // ---------- tool-card clicks ----------
   document.querySelectorAll('.hn-tool').forEach(function(a){
@@ -646,18 +839,16 @@
   // ---------- boot ----------
   function tickAll(){
     tickHero();
-    document.querySelectorAll('.hn-mc').forEach(function(c){c.querySelector('.t').textContent=fmt(c.dataset.tz);});
+    paintLive();
     if(FOUND) showFound(FOUND);
   }
-  window.onFmtChange=function(){renderConv();renderMine();renderMeet();renderCities();tickAll();};
-  renderConv(); renderMine(); renderMeet(); renderCities(); tickAll();
+  window.onFmtChange=function(){syncFmt();renderAnswers();renderConv();renderMine();renderMeet();renderCities();tickAll();};
+  syncFmt(); renderEvents(); renderAnswers(); renderConv(); renderMine(); renderMeet(); renderCities(); tickAll();
   setInterval(tickAll,1000);
-  setInterval(function(){renderCities();renderConv();renderMine();},30000);
+  setInterval(function(){renderCities();renderConv();renderAnswers();},30000);
   setInterval(renderMeet,600000);
 })();
 </script>
 
-<!-- nav_inject_v2 -->
-<script src="/nav.js?v=3"></script>
 </body>
 </html>
