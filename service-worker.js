@@ -2,7 +2,7 @@
 // Strategy: cache-first for static assets (CSS/JS/icons), network-first for
 // HTML pages (so live clocks/weather/content stay fresh), with an offline fallback.
 
-const CACHE_VERSION = 'v5';
+const CACHE_VERSION = 'v6';
 const STATIC_CACHE = 'tzbuddy-static-' + CACHE_VERSION;
 const PAGES_CACHE = 'tzbuddy-pages-' + CACHE_VERSION;
 
@@ -72,7 +72,9 @@ self.addEventListener('fetch', function (event) {
       caches.match(event.request).then(function (cached) {
         if (cached) return cached;
         return fetch(event.request).then(function (response) {
-          if (response.ok) {
+          // never save an HTML page under an image/CSS/JS address (happens if a file is requested before it is deployed)
+          const type = response.headers.get('content-type') || '';
+          if (response.ok && type.indexOf('text/html') === -1) {
             const clone = response.clone();
             caches.open(STATIC_CACHE).then(function (cache) { cache.put(event.request, clone); });
           }
