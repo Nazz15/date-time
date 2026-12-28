@@ -224,9 +224,72 @@
   function broken(i) { if (!i.parentNode) return; i.parentNode.classList.add('cp-nophoto'); i.outerHTML = '<i class="ti ti-photo" aria-hidden="true"></i>'; }
   all('.cp-ph img').forEach(function (i) { if (i.complete && i.src && !i.naturalWidth && i.loading !== 'lazy') broken(i); else i.addEventListener('error', function () { broken(i); }); });
 
+  /* ---- place popup: one dialog for the page, filled from the card that was clicked ---- */
+  var pop, popCard, SUMS = {}, popT;
+  function row(i, k, v, id) { return '<div' + (id ? ' id="' + id + '"' + (v ? '' : ' hidden') : '') + '><i class="ti ti-' + i + '" aria-hidden="true"></i><dt>' + k + '</dt><dd>' + v + '</dd></div>'; }
+  function popTime() { var e = $('ctPopT'); if (e) { var d = new Date(); e.querySelector('dd').textContent = clock(TZ, d) + ' ' + abbr(TZ, d); } }
+  function brief(s) { // whole sentences only, about 450 characters
+    if (s.length < 520) return s;
+    var m, re = /[a-z0-9)\]”"]{3}[.!?] (?=[A-Z“"0-9])/g, cut = 0;
+    while ((m = re.exec(s)) && m.index + 4 <= 520) cut = m.index + 4;
+    return cut > 80 ? s.slice(0, cut) : s.slice(0, s.lastIndexOf(' ', 480)) + '…';
+  }
+  function wikiInfo(url) { // short introduction and position from Wikipedia's public summary service
+    if (!SUMS[url]) {
+      var c = window.AbortController ? new AbortController() : null, t = c && setTimeout(function () { c.abort(); }, 7000);
+      SUMS[url] = fetch(url.replace('/wiki/', '/api/rest_v1/page/summary/').replace(/[^/]+$/, function (x) { return encodeURIComponent(decodeURIComponent(x)); }), c ? { signal: c.signal } : {})
+        .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (r) { clearTimeout(t); if (r.type !== 'standard' || !r.extract) throw 0; return r; });
+      SUMS[url].catch(function () { clearTimeout(t); delete SUMS[url]; });
+    }
+    return SUMS[url];
+  }
+  function makePop() {
+    pop = document.createElement('dialog'); pop.className = 'ct-pop'; pop.setAttribute('aria-labelledby', 'ctPopH');
+    pop.innerHTML = '<div class="ct-pop-in"><button type="button" class="ct-pop-x" aria-label="Close"><i class="ti ti-x" aria-hidden="true"></i></button><div class="ct-pop-s" id="ctPopS"></div><div class="ct-pop-f" id="ctPopF"></div></div>';
+    P.appendChild(pop);
+    pop.querySelector('.ct-pop-x').addEventListener('click', shut);
+    pop.addEventListener('mousedown', function (e) { pop.down = e.target === pop; });
+    pop.addEventListener('click', function (e) { if (e.target === pop && pop.down) shut(); });
+    pop.addEventListener('cancel', function (e) { e.preventDefault(); shut(); }); // Esc, and the back gesture on Android
+    pop.addEventListener('close', function () { clearTimeout(popT); pop.classList.remove('on'); lock(false); if (popCard) popCard.focus({ preventScroll: true }); popCard = null; });
+  }
+  function lock(on) {
+    var h = document.documentElement, w = window.innerWidth - h.clientWidth;
+    if (on) { h.classList.add('ct-lock'); document.body.style.paddingRight = w ? w + 'px' : ''; }
+    else { h.classList.remove('ct-lock'); document.body.style.paddingRight = ''; }
+  }
+  function shut() { if (!pop.open) return; pop.classList.remove('on'); clearTimeout(popT); popT = setTimeout(function () { pop.close(); }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 240); }
+  function show(b) {
+    if (!pop) makePop();
+    if (pop.open) return;
+    var c = b.closest('.cp-place'), T = function (s) { return c.querySelector(s).textContent; }, n = T('h3'), area = T('.rg'), im = c.querySelector('.cp-ph img'), url = b.dataset.wiki, quote = b.hasAttribute('data-quote');
+    var map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(n + ', ' + PLACE + ', ' + D.country);
+    popCard = b;
+    $('ctPopS').innerHTML = '<div class="ct-pop-ph' + (im ? '' : ' cp-nophoto') + '">' + (im ? '' : '<i class="ti ti-photo" aria-hidden="true"></i>') + '</div><div class="ct-pop-b"><span class="ct-cat">' + esc(T('.ct-cat')) + '</span><h2 id="ctPopH">' + esc(n) + '</h2>' +
+      '<p class="loc"><i class="ti ti-map-pin" aria-hidden="true"></i>' + esc((area === PLACE ? '' : area + ', ') + PLACE + (D.country === PLACE ? '' : ', ' + D.country)) + '</p><p>' + esc(T('.cp-place-b p')) + '</p>' +
+      (quote ? '<section id="ctPopW" aria-busy="true"><h3>Background</h3><div class="sk"><i></i><i></i><i></i></div></section>' : '') +
+      '<h3>Good to know</h3><dl class="ct-pop-d">' + row('category', 'Type', esc(T('.ct-cat'))) + row('map-pin', 'Area', esc(area)) + row('calendar-heart', 'Best time for ' + esc(PLACE), esc(D.best)) + row('clock', 'Local time', '–', 'ctPopT') + row('world-latitude', 'Coordinates', '', 'ctPopC') + '</dl></div>';
+    if (im) {
+      var g = new Image(), big = (im.getAttribute('srcset') || '').split(',').pop().trim().split(' ')[0];
+      g.alt = im.alt; g.style.objectPosition = im.style.objectPosition; g.src = im.currentSrc || im.src;
+      g.onerror = function () { var x = g.parentNode; if (x) { x.classList.add('cp-nophoto'); x.innerHTML = '<i class="ti ti-photo" aria-hidden="true"></i>'; } };
+      $('ctPopS').firstChild.appendChild(g);
+      if (big && big !== g.src) { var l = new Image(); l.onload = function () { g.src = big; }; l.src = big; }
+    }
+    $('ctPopF').innerHTML = '<a class="cp-btn pri" href="' + esc(url) + '" target="_blank" rel="noopener">Visit Wikipedia<i class="ti ti-external-link" aria-hidden="true"></i><span class="ct-sr"> about ' + esc(n) + ', opens in a new tab</span></a><a class="cp-btn" href="' + esc(map) + '" target="_blank" rel="noopener"><i class="ti ti-map-2" aria-hidden="true"></i>View on map<span class="ct-sr">, opens in a new tab</span></a>';
+    popTime(); lock(true); pop.showModal(); $('ctPopS').scrollTop = 0; void pop.offsetWidth; pop.classList.add('on');
+    if (quote) wikiInfo(url).then(function (r) {
+      if (popCard !== b) return;
+      var w = $('ctPopW'), q = r.coordinates; w.removeAttribute('aria-busy');
+      w.innerHTML = '<h3>Background</h3><p>' + esc(brief(r.extract)) + '</p><p class="src">Text from Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>';
+      if (q) { $('ctPopC').hidden = false; $('ctPopC').querySelector('dd').textContent = Math.abs(q.lat).toFixed(4) + '° ' + (q.lat < 0 ? 'S' : 'N') + ', ' + Math.abs(q.lon).toFixed(4) + '° ' + (q.lon < 0 ? 'W' : 'E'); }
+    }).catch(function () { if (popCard === b && $('ctPopW')) $('ctPopW').remove(); }); // the popup still works without it
+  }
+  all('.ct-more').forEach(function (b) { b.addEventListener('click', function () { if (window.HTMLDialogElement) show(b); else window.open(b.dataset.wiki, '_blank', 'noopener'); }); });
+
   /* ---- run ---- */
   var mo = all('.cp-months li')[+ymd(TZ, new Date()).slice(5, 7) - 1]; if (mo) { mo.classList.add('now'); mo.setAttribute('aria-current', 'date'); }
-  function minute() { you(); diffs(); sunDot(); sunIn(); }
+  function minute() { you(); diffs(); sunDot(); sunIn(); popTime(); }
   window.onFmtChange = function () { tick(); minute(); paint(); sunMoon(); events(); };
   tick(); minute(); dst(); sunMoon(); holidays(); loadWx();
   var last = ymd(TZ, new Date());

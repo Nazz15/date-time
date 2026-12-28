@@ -20,7 +20,7 @@ from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__)); LOC = os.path.dirname(HERE); ROOT = os.path.dirname(LOC)
-SITE = 'https://timezonebudy.com'; VER = '1'
+SITE = 'https://timezonebudy.com'; VER = '2'
 E = lambda s: html.escape(str(s), quote=True)
 rd = lambda p: open(p, encoding='utf-8-sig').read()
 TODAY = date.today()
@@ -55,9 +55,13 @@ HERO_ALT = {'naples': 'Mount Vesuvius above the Bay of Naples', 'houston': 'Hous
 NOMAP = {'brasilia', 'chongqing', 'nice', 'frankfurt', 'venice', 'guadalajara', 'monterrey', 'valencia', 'ajman', 'edinburgh', 'liverpool'}
 # tall photos whose subject is not in the middle: which part of the photo the card shows
 POS = {'Al Noor Mosque (Sharjah)': '50% 74%'}
-# these have no English Wikipedia article of their own, so "Explore more" opens the map instead
-NOWIKI = {'Memorial JK', 'Farol da Barra', 'Mercado Modelo', 'El Rey (archaeological site)', 'Depot Boijmans Van Beuningen', 'Markthal (Rotterdam)', 'St Nicholas Orthodox Cathedral, Nice', 'Cours Saleya', 'San Thome Church', 'Kapaleeshwarar Temple, Mylapore',
-  'Heroes Monument (Surabaya)', 'Al Faisaliah Centre', 'Al Hisn Sharjah', 'Blue Souk', 'Al Fahidi Historical Neighbourhood', 'El Retiro Park', 'Al Qasba', 'Cancún', 'Ajman'}
+# Wikipedia article to use when it is not simply the name written in the city file. A language prefix (fr:) means there is no English article.
+WIKI = {'Memorial JK': 'JK Memorial', 'Farol da Barra': 'Barra Lighthouse', 'Markthal (Rotterdam)': 'Market Hall (Rotterdam)', 'St Nicholas Orthodox Cathedral, Nice': 'Russian Orthodox Cathedral, Nice',
+  'San Thome Church': 'St. Thomas Cathedral Basilica, Chennai', 'Kapaleeshwarar Temple, Mylapore': 'Kapaleeshwarar Temple', 'Heroes Monument (Surabaya)': 'Heroes Monument', 'Al Faisaliah Centre': 'Al Faisaliah Tower',
+  'Al Hisn Sharjah': 'Sharjah Fort', 'Al Fahidi Historical Neighbourhood': 'Al Bastakiya', 'El Retiro Park': 'Parque del Buen Retiro', 'Cours Saleya': 'fr:Cours Saleya', 'Mercado Modelo': 'pt:Mercado Modelo', 'El Rey (archaeological site)': 'es:El Rey (sitio arqueológico)',
+  'Depot Boijmans Van Beuningen': 'Museum Boijmans Van Beuningen', 'Cancún': 'Hotel Zone (Cancún)', 'Blue Souk': 'Sharjah', 'Al Qasba': 'Sharjah'}
+# the article is about something wider than the place itself, so the popup links to it but does not quote it
+WIDER = {'Depot Boijmans Van Beuningen', 'Cancún', 'Blue Souk', 'Al Qasba', 'Ajman'}
 
 # ---------------------------------------------------------------- data
 PHOTO = dict(l.split('|', 1) for l in rd(f'{HERE}/photos.txt').splitlines() if '|' in l and l[0] != '#')
@@ -241,11 +245,11 @@ def build(row, T, photos, chrome):
     # cards
     def card(p):
         n, area, cat, wiki, desc = p; w = wiki or n; f = PHOTO[w]
-        if w in NOWIKI: href, tip, ic = f'https://www.google.com/maps/search/?api=1&query={quote(re.sub(" and .*", "", n) + " " + city)}', f'Explore more: {n} on Google Maps', 'map-pin'
-        else: href, tip, ic = 'https://en.wikipedia.org/wiki/' + quote(w.replace(' ', '_'), safe="(),!*'"), f'Explore more: {n} on Wikipedia', 'external-link'
+        lg, _, tt = WIKI.get(w, w).rpartition(':') if re.match('(fr|pt|es):', WIKI.get(w, w)) else ('en', '', WIKI.get(w, w)); tt = quote(tt.replace(' ', '_'), safe="(),!*'")
+        more = '' if lg != 'en' or w in WIDER else ' data-quote'
         return f'''   <article class="cp-place">
     <div class="cp-ph"><img src="{E(commons(f, 500))}" srcset="{E(commons(f, 500))} 500w, {E(commons(f, 960))} 960w" sizes="(max-width:640px) 80vw, 400px" alt="{E(n)}, {E(city)}" width="500" height="250" loading="lazy" decoding="async"{f' style="object-position:{POS[w]}"' if w in POS else ''}></div>
-    <div class="cp-place-b"><span class="ct-cat">{E(cat)}</span><h3>{E(n)}</h3><span class="rg">{E(area)}</span><p>{E(desc)}</p><a class="ct-more" href="{E(href)}" target="_blank" rel="noopener" aria-label="{E(tip)}">Explore more <i class="ti ti-{ic}" aria-hidden="true"></i></a></div>
+    <div class="cp-place-b"><span class="ct-cat">{E(cat)}</span><h3>{E(n)}</h3><span class="rg">{E(area)}</span><p>{E(desc)}</p><button type="button" class="ct-more" data-wiki="https://{lg}.wikipedia.org/wiki/{E(tt)}"{more} aria-haspopup="dialog" aria-label="Explore more: {E(n)}">Explore more <i class="ti ti-arrow-right" aria-hidden="true"></i></button></div>
    </article>'''
     cred = credit + ', '.join(f'<a href="{E(commons_page(PHOTO[p[3] or p[0]]))}" target="_blank" rel="noopener">{E(p[0])}</a>' for p in places)
     holrow = lambda h: f'''    <li><div class="cp-row cp-hol"><span class="cp-d"><b>{int(h[0][8:])}</b><small>{MON[int(h[0][5:7])-1][:3]}</small></span><span><strong>{E(h[1])}</strong><span class="mt">{date.fromisoformat(h[0]):%A} · {h[0][:4]}{' · date may shift' if h[3] else ''}</span></span><span class="cp-tag {'R' if h[2] else 'N'}">{E(h[2] or 'National')}</span></div></li>'''
@@ -316,7 +320,7 @@ def build(row, T, photos, chrome):
 </head>
 <body>
 <div id="tzb-nav-mount" style="height:65px"></div>
-<main class="cp-page ct-page" data-slug="{slug}" data-tz="{tz}" data-evtz="{evtz}" data-abbr='{abj}' data-lat="{la}" data-lon="{lo}" data-place="{E(city)}" data-events="/location/{c}/events.txt">
+<main class="cp-page ct-page" data-slug="{slug}" data-tz="{tz}" data-evtz="{evtz}" data-abbr='{abj}' data-lat="{la}" data-lon="{lo}" data-place="{E(city)}" data-country="{E(country)}" data-best="{E(t['best'][0].upper() + t['best'][1:])}" data-events="/location/{c}/events.txt">
 
 <section class="cp-hero ct-hero">
  <div class="cp-hero-img"><img src="{E(big)}" srcset="{E(sset)}" sizes="(max-width:640px) 62vw, 60vw" alt="{E(halt)}" width="860" height="645" fetchpriority="high" style="object-position:50% 50%"></div>
