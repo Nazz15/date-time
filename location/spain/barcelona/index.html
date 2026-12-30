@@ -22,7 +22,6 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="/main.css?v=3">
-<link rel="stylesheet" href="/footer.css?v=3">
 <link rel="stylesheet" href="/pwa.css?v=2">
 <link rel="stylesheet" href="/location/country.css?v=2">
 <link rel="stylesheet" href="/location/city.css?v=2">
@@ -34,9 +33,21 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://timezonebudy.com/"}, {"@type": "ListItem", "position": 2, "name": "Locations", "item": "https://timezonebudy.com/location/"}, {"@type": "ListItem", "position": 3, "name": "Spain", "item": "https://timezonebudy.com/location/spain/"}, {"@type": "ListItem", "position": 4, "name": "Barcelona", "item": "https://timezonebudy.com/location/spain/barcelona/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "City", "name": "Barcelona", "url": "https://timezonebudy.com/location/spain/barcelona/", "image": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=1200&h=630&q=70&auto=format&fit=crop", "description": "Gaudí's architecture, a Gothic old town and city beaches make Barcelona Spain's most visited city. The Sagrada Família is nearly complete after 140 years.", "geo": {"@type": "GeoCoordinates", "latitude": 41.3851, "longitude": 2.1734}, "containedInPlace": {"@type": "Country", "name": "Spain"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Popular places to visit in Barcelona", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Sagrada Família", "description": "Gaudí's basilica was begun in 1882, and its central tower now makes it the world's tallest church. Morning and late afternoon sun set the stained glass alight.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/960px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "Park Güell", "description": "Gaudí's mosaic benches, gingerbread gatehouses and city views. The central zone needs a timed ticket, while the surrounding woodland is quieter.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/960px-Parc_guell_-_panoramio.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Casa Batlló", "description": "A house with bone-like balconies and a dragon-scale roof, remodelled by Gaudí in 1904 to 1906. It glows beautifully in the early evening.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Casa_Batllo_Overview_Barcelona_Spain_cut.jpg/960px-Casa_Batllo_Overview_Barcelona_Spain_cut.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "TouristAttraction", "name": "La Rambla", "description": "The famous tree-lined walk from Plaça de Catalunya to the sea is being renovated in stages. La Boqueria market is halfway along. Watch for pickpockets.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/15-10-27-Vista_des_de_l'est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg/960px-15-10-27-Vista_des_de_l'est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "TouristAttraction", "name": "Gothic Quarter", "description": "Medieval lanes hide Roman walls, small squares and the cathedral, with its cloister of thirteen geese. Get lost here early, before the tour groups.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Barcelona_-_Carrer_del_Bisbe.jpg/960px-Barcelona_-_Carrer_del_Bisbe.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "TouristAttraction", "name": "Camp Nou", "description": "FC Barcelona's giant stadium reopened in stages from late 2025 while rebuilding continues. Check which tours and stands are available before you go.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Camp_Nou_aerial.jpg/960px-Camp_Nou_aerial.jpg"}}]}</script>
+<link rel="stylesheet" href="/shell.css?v=1">
 </head>
 <body>
-<div id="tzb-nav-mount" style="height:65px"></div>
+<!-- SITE HEADER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<header class="hn-nav" id="hn-nav"><div class="hn-nav-in">
+  <a class="hn-logo" href="/" aria-label="TimezoneBudy home"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a>
+  <nav aria-label="Main navigation" style="height:100%;margin:0 auto"><ul class="hn-menu"><li><a href="/tools">Time Tools<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a class="cur" href="/world-clock/">World Clock<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a></li><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/weather"><i class="ti ti-cloud" aria-hidden="true"></i>Weather forecast by city</a></li><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a href="/blog/">Blog</a></li></ul></nav>
+  <div class="hn-ctl"><span id="utc-val">--:--:-- UTC</span>
+    <button type="button" id="hn-find" aria-label="Search for a city"><i class="ti ti-search"></i></button>
+    <button type="button" id="fmt-btn" onclick="toggle24h()" aria-label="Switch time format">24h</button>
+    <button type="button" id="theme-btn" onclick="toggleTheme()" aria-label="Switch light or dark theme">🌙</button>
+    <button type="button" class="hn-burger" id="hn-burger" aria-label="Open menu"><i class="ti ti-menu-2"></i></button></div>
+</div></header>
+<dialog class="hn-drawer" id="hn-drawer" aria-label="Menu"><div class="hn-dh"><a class="hn-logo" href="/"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a><button type="button" id="hn-dclose" aria-label="Close menu"><i class="ti ti-x"></i></button></div><nav aria-label="Mobile navigation"><ul class="hn-dl"><li><a href="/tools">Time Tools</a><ul><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a class="cur" href="/world-clock/">World Clock</a><ul><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather</a><ul><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a href="/blog/">Blog</a></li></ul></nav></dialog>
+<!-- SITE HEADER END -->
 <main class="cp-page ct-page" data-slug="barcelona" data-tz="Europe/Madrid" data-evtz="Europe/Madrid" data-abbr='{"America/New_York":{"-300":"EST","-240":"EDT"},"Asia/Dubai":{"x":"GST"},"Asia/Kolkata":{"x":"IST"},"Asia/Tokyo":{"x":"JST"},"Europe/London":{"0":"GMT","60":"BST"},"Europe/Madrid":{"60":"CET","120":"CEST"}}' data-lat="41.3851" data-lon="2.1734" data-place="Barcelona" data-country="Spain" data-best="May to June and September to early October" data-events="/location/spain/events.txt">
 
 <section class="cp-hero ct-hero">
@@ -228,51 +239,14 @@
   <a href="/holiday/"><i class="ti ti-calendar-event"></i>Holidays</a>
   <a href="/location/" class="on"><i class="ti ti-map-pin"></i>Places</a>
 </nav>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-col footer-brand">
-        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">Timezone<em>Buddy</em></span></a>
-        <p class="footer-tagline">Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Tools</h4>
-        <a href="/world-clock/">World Clock</a>
-        <a href="/converter">Timezone Converter</a>
-        <a href="/converter#meeting">Meeting Planner</a>
-        <a href="/sunmoon">Sun &amp; Moon</a>
-        <a href="/weather">Weather</a>
-        <a href="/tools">Time Tools</a>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Locations</h4>
-        <a href="/location/">Browse All Countries</a>
-        <a href="/location/india/">India</a>
-        <a href="/location/united-states/">United States</a>
-        <a href="/location/united-kingdom/">United Kingdom</a>
-        <a href="/location/china/">China</a>
-        <a href="/location/japan/">Japan</a>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Company</h4>
-        <a href="/about">About Us</a>
-        <a href="/contact">Contact Us</a>
-        <a href="/blog/">Blog</a>
-        <a href="/privacy-policy">Privacy Policy</a>
-        <a href="/terms">Terms of Service</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
-      <div class="footer-bottom-links">
-        <a href="/privacy-policy">Privacy</a>
-        <a href="/terms">Terms</a>
-        <a href="/contact">Contact</a>
-      </div>
-    </div>
-  </div>
+<!-- SITE FOOTER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<footer class="hn-foot"><div class="hn-wrap">
+  <div class="hn-fg"><div><a class="hn-logo" href="/"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a><p>Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p></div><div><h4>Time Tools</h4><a href="/world-clock/">World Clock</a><a href="/time-difference-calculator">Time Difference</a><a href="/converter">Timezone Converter</a><a href="/converter#meeting">Meeting Planner</a><a href="/tools#countdown">Countdown Timer</a><a href="/tools#stopwatch">Stopwatch</a><a href="/tools#datecalc">Date Calculator</a><a href="/tools">Time Tools</a></div><div><h4>Resources</h4><a href="/holiday/">Holiday Calendar</a><a href="/events/">Events</a><a href="/weather">Weather</a><a href="/sunmoon">Sun &amp; Moon</a><a href="/world-time-map">World Time Map</a><a href="/location/">Location Time</a><a href="/blog/">Blog</a></div><div><h4>Locations</h4><a href="/location/">Browse All Countries</a><a href="/location/india/">India</a><a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a><a href="/location/china/">China</a><a href="/location/japan/">Japan</a></div><div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
+  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC94D" d="M0 14C240 6 420 40 700 50S1180 30 1440 2V64H0Z"/><path fill="#1769E8" d="M0 34C300 20 520 62 800 58S1240 42 1440 22V64H0Z"/></svg>
 </footer>
-<script src="/nav.js?v=4"></script>
+<!-- SITE FOOTER END -->
+<script src="/nav.js?v=5"></script>
 <script>window.CT_HOLIDAYS=[["2027-01-01","New Year's Day",0,0],["2027-01-06","Epiphany",0,0],["2027-03-26","Good Friday",0,0],["2027-03-29","Easter Monday","Catalonia",0],["2027-05-01","Labour Day",0,0],["2027-06-24","Saint John the Baptist","Catalonia",0],["2027-09-11","National Day of Catalonia","Catalonia",0],["2027-10-12","National Day",0,0],["2027-11-01","All Saints' Day",0,0],["2027-12-06","Constitution Day",0,0],["2027-12-08","Immaculate Conception",0,0],["2027-12-25","Christmas Day",0,0],["2028-01-01","New Year's Day",0,0],["2028-01-06","Epiphany",0,0],["2028-04-14","Good Friday",0,0],["2028-04-17","Easter Monday","Catalonia",0],["2028-05-01","Labour Day",0,0],["2028-06-24","Saint John the Baptist","Catalonia",0],["2028-08-15","Assumption Day",0,0],["2028-09-11","National Day of Catalonia","Catalonia",0],["2028-10-12","National Day",0,0],["2028-11-01","All Saints' Day",0,0],["2028-12-06","Constitution Day",0,0],["2028-12-08","Immaculate Conception",0,0],["2028-12-25","Christmas Day",0,0],["2028-12-26","Saint Stephen's Day","Catalonia",0]];</script>
 <script src="/location/city.js?v=2"></script>
 <script src="/pwa-install.js" defer></script>

@@ -1,0 +1,65 @@
+/* shell.css: the one header, mobile menu and footer used on every page (prefix hn-).
+   The markup lives in index.html. After changing it there, run: python sync_header_footer.py */
+:root{--nav-h:67px;--h-blue:#1769E8;--h-link:#1259c7;--h-navy:#142B50;--h-text2:#4a5b78;--h-sky:#EAF4FF;--h-sky2:#d3e8ff;--h-yel:#FFF4D6;--h-grn:#E5F7EF;--h-pnk:#FCE8EE;--h-vio:#EFEBFD;--h-page:#fff;--h-card:#fff;--h-alt:#F5F7FB;--h-line:#dfe7f2;--h-line2:#c6d4e8;--h-sand:#FFD470;--h-red:#c22f45;--h-sh:0 1px 2px rgba(20,43,80,.05),0 6px 18px rgba(20,43,80,.06);}
+[data-theme=dark]{--h-blue:#2f7ef0;--h-link:#86b9ff;--h-navy:#eaf1fc;--h-text2:#a6b5cc;--h-sky:#14243c;--h-sky2:#1a3357;--h-yel:#2f2917;--h-grn:#15302a;--h-pnk:#33202a;--h-vio:#25213d;--h-page:#0d1522;--h-card:#141e2e;--h-alt:#182438;--h-line:#26354c;--h-line2:#374a68;--h-sand:#7a5f22;--h-red:#ff8d9d;--h-sh:none;}
+
+/* Same starting point on every page, whatever that page's own styles are */
+.hn-nav,.hn-drawer,.hn-foot{color:var(--h-navy);font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:normal;letter-spacing:normal;text-align:left;-webkit-font-smoothing:antialiased;}
+.hn-nav *,.hn-drawer *,.hn-foot *{box-sizing:border-box;margin:0;padding:0;}
+.hn-nav a,.hn-drawer a,.hn-foot a{text-decoration:none;}
+.hn-nav button,.hn-drawer button{cursor:pointer;}
+
+/* Header */
+.hn-nav{position:sticky;top:0;z-index:1000;background:var(--h-card);border-bottom:1px solid var(--h-line);}
+.hn-nav-in{max-width:1280px;margin:0 auto;height:66px;padding:0 24px;display:flex;align-items:center;gap:14px;}
+.hn-logo{display:flex;align-items:center;gap:9px;flex:none;color:var(--h-navy);font-size:20px;font-weight:700;letter-spacing:-.02em;}
+.hn-logo b{color:var(--h-link);font-weight:700;}
+.hn-menu{display:flex;align-items:stretch;height:100%;margin:0 auto;list-style:none;}
+.hn-menu>li{position:relative;display:flex;}
+.hn-menu>li>a{display:flex;align-items:center;gap:4px;padding:0 13px;font-size:14.5px;font-weight:600;color:var(--h-navy);white-space:nowrap;box-shadow:inset 0 0 0 transparent;}
+.hn-menu>li>a i{font-size:15px;color:var(--h-text2);}
+.hn-menu>li:hover>a,.hn-menu>li:focus-within>a,.hn-menu>li>a.cur{color:var(--h-link);box-shadow:inset 0 -3px 0 var(--h-blue);}
+.hn-sub{position:absolute;top:100%;left:0;min-width:270px;background:var(--h-card);border:1px solid var(--h-line);border-radius:0 0 14px 14px;box-shadow:0 16px 36px rgba(20,43,80,.16);padding:8px;visibility:hidden;opacity:0;transition:opacity .12s;list-style:none;}
+.hn-menu>li:hover .hn-sub,.hn-menu>li:focus-within .hn-sub{visibility:visible;opacity:1;}
+.hn-sub a{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:9px;font-size:14.5px;font-weight:500;color:var(--h-navy);}
+.hn-sub a:hover,.hn-sub a:focus-visible{background:var(--h-sky);color:var(--h-link);}
+.hn-sub i{font-size:19px;color:var(--h-link);} .hn-sub .fi{width:20px;height:15px;border-radius:2px;}
+.hn-ctl{display:flex;align-items:center;gap:7px;flex:none;}
+.hn-ctl #utc-val{font-size:12.5px;font-weight:600;color:var(--h-text2);font-variant-numeric:tabular-nums;white-space:nowrap;margin-right:4px;}
+.hn-ctl button{min-width:40px;height:40px;padding:0 10px;border-radius:10px;border:1px solid var(--h-line);background:var(--h-alt);color:var(--h-navy);font:600 13px Inter,sans-serif;display:flex;align-items:center;justify-content:center;}
+.hn-ctl button:hover{border-color:var(--h-blue);}
+.hn-ctl button i{font-size:19px;}
+.hn-ctl .hn-burger{display:none;}
+
+/* Mobile menu */
+.hn-drawer{border:0;padding:0;margin:0 0 0 auto;width:min(88vw,360px);height:100dvh;max-height:none;background:var(--h-card);color:var(--h-navy);}
+.hn-drawer::backdrop{background:rgba(12,24,46,.5);}
+.hn-dh{position:sticky;top:0;background:var(--h-card);display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--h-line);}
+.hn-dh button{font-family:inherit;width:44px;height:44px;border:0;background:none;color:inherit;font-size:24px;}
+.hn-drawer ul{list-style:none;} .hn-dl{padding:6px 16px 32px;}
+.hn-dl>li{border-bottom:1px solid var(--h-line);padding:6px 0;}
+.hn-dl a{display:flex;align-items:center;gap:12px;min-height:46px;font-size:16px;color:var(--h-navy);}
+.hn-dl>li>a{font-weight:700;}
+.hn-dl ul a{min-height:42px;padding-left:4px;font-size:15px;color:var(--h-text2);} .hn-dl i{font-size:20px;color:var(--h-link);} .hn-dl .fi{width:20px;height:15px;border-radius:2px;}
+.hn-dl>li>a.cur,.hn-dl ul a[aria-current]{color:var(--h-link);}
+
+/* Footer */
+.hn-foot{position:relative;background:var(--h-sky);margin-top:56px;padding:44px 0 0;color:var(--h-navy);}
+.hn-foot .hn-wrap{max-width:1200px;margin:0 auto;padding:0 24px;}
+.hn-fg{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:30px;} .hn-fg p{font-size:14.5px;line-height:1.6;color:var(--h-text2);margin-top:12px;max-width:32ch;}
+.hn-fg h4{font-size:15.5px;font-weight:700;margin-bottom:8px;color:inherit;} .hn-fg div>a:not(.hn-logo){display:flex;align-items:center;min-height:32px;font-size:14.5px;color:var(--h-text2);} .hn-foot div>a:hover{color:var(--h-link)!important;text-decoration:underline!important;}
+.hn-fb{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;margin-top:30px;padding:18px 0 14px;border-top:1px solid var(--h-line2);font-size:14px;color:var(--h-text2);} .hn-fb div{display:flex;gap:20px;} .hn-fb a{color:var(--h-text2);}
+.hn-foot>svg{display:block;width:100%;height:64px;}
+
+@media(max-width:1240px){.hn-ctl #utc-val{display:none;}}
+@media(max-width:1060px){
+  .hn-menu{display:none;} .hn-ctl{margin-left:auto;} .hn-ctl .hn-burger{display:flex;}
+  .hn-fg{grid-template-columns:repeat(4,1fr);} .hn-fg>div:first-child{grid-column:1/-1;}
+}
+@media(max-width:720px){
+  :root{--nav-h:59px;}
+  .hn-nav-in{height:58px;padding:0 12px 0 16px;gap:8px;} .hn-logo{font-size:18px;} .hn-logo svg{width:27px;height:27px;} .hn-ctl{gap:5px;} .hn-ctl button{padding:0 8px;} .hn-ctl #hn-find{display:none;}
+  .hn-foot .hn-wrap{padding:0 16px;}
+  .hn-fg{grid-template-columns:1fr 1fr;gap:26px 20px;} .hn-fg div>a:not(.hn-logo){min-height:38px;} .hn-fb a{display:flex;align-items:center;min-height:36px;} .hn-foot>svg{height:40px;}
+}
+@media(max-width:350px){.hn-ctl #theme-btn{display:none;}}

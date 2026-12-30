@@ -20,6 +20,7 @@ from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__)); LOC = os.path.dirname(HERE); ROOT = os.path.dirname(LOC)
+sys.path.insert(0, ROOT); from sync_header_footer import apply as sync
 SITE = 'https://timezonebudy.com'; VER = '2'
 E = lambda s: html.escape(str(s), quote=True)
 rd = lambda p: open(p, encoding='utf-8-sig').read()
@@ -466,7 +467,7 @@ def build(row, T, photos, chrome):
 '''
 
 def main():
-    only = set(sys.argv[1:]); s = rd(f'{LOC}/india/index.html'); chrome = s[s.index('<nav class="v2-dock"'):s.index('</footer>') + 9]  # same dock and footer as the country pages
+    only = set(sys.argv[1:]); s = rd(f'{LOC}/india/index.html'); chrome = s[s.index('<nav class="v2-dock"'):s.index('</nav>', s.index('<nav class="v2-dock"')) + 6] + '\n<footer class="site-footer"></footer>'  # same dock as the country pages; sync() adds the shared header and footer
     texts, photos, n = {}, {}, 0
     for r in ROWS:
         c = r['country_slug']
@@ -474,7 +475,7 @@ def main():
         if c not in texts: texts[c], photos[c] = text_blocks(c), country_photos(c)
         if r['slug'] not in texts[c]: print('No text yet for', r['slug'], '- skipped'); continue
         d = f"{LOC}/{c}/{r['slug']}"; os.makedirs(d, exist_ok=True)
-        open(f'{d}/index.html', 'w', encoding='utf-8', newline='\n').write(build(r, texts[c], photos[c], chrome)); n += 1
+        open(f'{d}/index.html', 'w', encoding='utf-8', newline='\n').write(sync(build(r, texts[c], photos[c], chrome), f"/location/{c}/{r['slug']}/")); n += 1
     print(n, 'city pages built')
 
 if __name__ == '__main__': main()

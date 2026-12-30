@@ -62,7 +62,7 @@
 .ev-ibtn:hover{background:#E8EEFF;color:var(--blue)}
 
 /* ---------- sub nav ---------- */
-.ev-subnav{position:sticky;top:64px;z-index:15;display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;background:rgba(242,244,248,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:10px 0;margin:12px 0 4px}
+.ev-subnav{position:sticky;top:var(--nav-h,67px);z-index:15;display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;background:rgba(242,244,248,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:10px 0;margin:12px 0 4px}
 .ev-subnav::-webkit-scrollbar{display:none}
 .ev-subnav a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:14px;font-weight:600;color:#3A4452;text-decoration:none;padding:8px 12px;border-radius:999px}
 .ev-subnav a:hover{background:#fff;color:var(--blue)}

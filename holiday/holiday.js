@@ -19,7 +19,7 @@ function inTxt(s){var n=daysUntil(s);return n===0?'Today':n===1?'Tomorrow':n===-
 function dot(t){var m=TMAP[t];return '<span class="hl-l" style="--c:'+m.c+'" title="'+m.n+'">'+m.l+'</span>';}
 function flag(cc,w){return cc?'<span class="fi fi-'+esc(cc)+'" aria-hidden="true"'+(w?' style="width:'+w+'px;height:'+Math.round(w*.75)+'px"':'')+'></span>':'';}
 function toastMsg(m){if(window.toast)toast(m);}
-function navH(){var n=document.querySelector('.tzb-nav,.topnav');if(!n)return;var cs=getComputedStyle(n);document.documentElement.style.setProperty('--hl-navh',(cs.position==='sticky'||cs.position==='fixed')?n.offsetHeight+'px':'0px');}
+function navH(){var n=document.querySelector('.hn-nav');if(!n)return;var cs=getComputedStyle(n);document.documentElement.style.setProperty('--hl-navh',(cs.position==='sticky'||cs.position==='fixed')?n.offsetHeight+'px':'0px');}
 window.addEventListener('resize',navH);setTimeout(navH,300);setTimeout(navH,1200);
 
 /* ---------- .ics ---------- */

@@ -2,7 +2,7 @@
 // Strategy: cache-first for static assets (CSS/JS/icons), network-first for
 // HTML pages (so live clocks/weather/content stay fresh), with an offline fallback.
 
-const CACHE_VERSION = 'v6';
+const CACHE_VERSION = 'v7';
 const STATIC_CACHE = 'tzbuddy-static-' + CACHE_VERSION;
 const PAGES_CACHE = 'tzbuddy-pages-' + CACHE_VERSION;
 
@@ -11,7 +11,7 @@ const PRECACHE_URLS = [
   '/',
   '/converter.html',
   '/sunmoon.html',
-  '/weather.html',
+  '/weather/',
   '/tools.html',
   '/about.html',
   '/contact.html',
@@ -19,7 +19,8 @@ const PRECACHE_URLS = [
   '/terms.html',
   '/main.css',
   '/location.css',
-  '/footer.css',
+  '/shell.css?v=1',
+  '/nav.js?v=5',
   '/util.js',
   '/clock.js',
   '/locations-menu.js',

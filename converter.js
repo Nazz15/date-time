@@ -446,7 +446,7 @@ function bind() {
   bindDrag();
 }
 function navH() {
-  var n = document.querySelector('.tzb-nav,.topnav'); if (!n) return;
+  var n = document.querySelector('.hn-nav'); if (!n) return;
   var cs = getComputedStyle(n);
   document.documentElement.style.setProperty('--mp-navh', (cs.position === 'sticky' || cs.position === 'fixed') ? n.offsetHeight + 'px' : '0px');
 }

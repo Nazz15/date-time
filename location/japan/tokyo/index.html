@@ -22,7 +22,6 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="/main.css?v=3">
-<link rel="stylesheet" href="/footer.css?v=3">
 <link rel="stylesheet" href="/pwa.css?v=2">
 <link rel="stylesheet" href="/location/country.css?v=2">
 <link rel="stylesheet" href="/location/city.css?v=2">
@@ -35,9 +34,21 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "City", "name": "Tokyo", "url": "https://timezonebudy.com/location/japan/tokyo/", "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200&h=630&q=70&auto=format&fit=crop", "description": "The world's largest metropolitan area runs on immaculate trains and tiny restaurants. Shrines, neon and quiet back lanes often share the same block.", "geo": {"@type": "GeoCoordinates", "latitude": 35.6895, "longitude": 139.6917}, "containedInPlace": {"@type": "Country", "name": "Japan"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Popular places to visit in Tokyo", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "TouristAttraction", "name": "Sensō-ji", "description": "Tokyo's oldest temple traces its story to the year 645. Pass the great red lantern of Kaminarimon and the snack stalls of Nakamise, or come after dark for quiet.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sensoji_2023.jpg/960px-Sensoji_2023.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "TouristAttraction", "name": "Shibuya Crossing", "description": "Traffic stops in every direction and up to a few thousand people cross at once. See it from street level first, then from one of the decks above.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/960px-Shibuya_Crossing,_Aerial.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "TouristAttraction", "name": "Meiji Shrine", "description": "A forest of about 100,000 donated trees surrounds this shrine to Emperor Meiji. Weddings pass through at weekends, and Harajuku's shops wait just outside the gate.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Meiji_Jingu_2023-3.jpg/960px-Meiji_Jingu_2023-3.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "TouristAttraction", "name": "Tokyo Skytree", "description": "At 634 metres it is the tallest tower in the world. Two decks look out over the plain, with Mount Fuji visible on clear winter mornings.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/960px-Tokyo_Skytree_2014_%E2%85%A2.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "TouristAttraction", "name": "Tokyo Tower", "description": "The orange and white tower opened in 1958 and still defines the skyline at night. Nearby Zojo-ji temple gives a fine photo of old and new together.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "TouristAttraction", "name": "Shinjuku Gyoen", "description": "A former imperial garden mixing Japanese, English and French styles. Around a thousand cherry trees bloom at different times, which makes the season here longer than elsewhere.", "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG/960px-Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "Tokyo Marathon", "startDate": "2027-03-07", "endDate": "2027-03-07", "url": "https://www.marathon.tokyo/en/", "location": {"@type": "Place", "name": "Shinjuku to Marunouchi, Tokyo", "address": {"@type": "PostalAddress", "addressLocality": "Tokyo", "addressCountry": "JP"}}}</script>
+<link rel="stylesheet" href="/shell.css?v=1">
 </head>
 <body>
-<div id="tzb-nav-mount" style="height:65px"></div>
+<!-- SITE HEADER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<header class="hn-nav" id="hn-nav"><div class="hn-nav-in">
+  <a class="hn-logo" href="/" aria-label="TimezoneBudy home"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a>
+  <nav aria-label="Main navigation" style="height:100%;margin:0 auto"><ul class="hn-menu"><li><a href="/tools">Time Tools<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a class="cur" href="/world-clock/">World Clock<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a></li><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/weather"><i class="ti ti-cloud" aria-hidden="true"></i>Weather forecast by city</a></li><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a href="/blog/">Blog</a></li></ul></nav>
+  <div class="hn-ctl"><span id="utc-val">--:--:-- UTC</span>
+    <button type="button" id="hn-find" aria-label="Search for a city"><i class="ti ti-search"></i></button>
+    <button type="button" id="fmt-btn" onclick="toggle24h()" aria-label="Switch time format">24h</button>
+    <button type="button" id="theme-btn" onclick="toggleTheme()" aria-label="Switch light or dark theme">🌙</button>
+    <button type="button" class="hn-burger" id="hn-burger" aria-label="Open menu"><i class="ti ti-menu-2"></i></button></div>
+</div></header>
+<dialog class="hn-drawer" id="hn-drawer" aria-label="Menu"><div class="hn-dh"><a class="hn-logo" href="/"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a><button type="button" id="hn-dclose" aria-label="Close menu"><i class="ti ti-x"></i></button></div><nav aria-label="Mobile navigation"><ul class="hn-dl"><li><a href="/tools">Time Tools</a><ul><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a class="cur" href="/world-clock/">World Clock</a><ul><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather</a><ul><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a href="/blog/">Blog</a></li></ul></nav></dialog>
+<!-- SITE HEADER END -->
 <main class="cp-page ct-page" data-slug="tokyo" data-tz="Asia/Tokyo" data-evtz="Asia/Tokyo" data-abbr='{"America/Los_Angeles":{"-480":"PST","-420":"PDT"},"America/New_York":{"-300":"EST","-240":"EDT"},"Asia/Singapore":{"x":"SGT"},"Asia/Tokyo":{"x":"JST"},"Australia/Sydney":{"600":"AEST","660":"AEDT"},"Europe/London":{"0":"GMT","60":"BST"}}' data-lat="35.6895" data-lon="139.6917" data-place="Tokyo" data-country="Japan" data-best="Late March to May and October to November" data-events="/location/japan/events.txt">
 
 <section class="cp-hero ct-hero">
@@ -229,51 +240,14 @@
   <a href="/holiday/"><i class="ti ti-calendar-event"></i>Holidays</a>
   <a href="/location/" class="on"><i class="ti ti-map-pin"></i>Places</a>
 </nav>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-col footer-brand">
-        <a class="footer-logo" href="/"><span>🌍</span><span class="logo-name">Timezone<em>Buddy</em></span></a>
-        <p class="footer-tagline">Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Tools</h4>
-        <a href="/world-clock/">World Clock</a>
-        <a href="/converter">Timezone Converter</a>
-        <a href="/converter#meeting">Meeting Planner</a>
-        <a href="/sunmoon">Sun &amp; Moon</a>
-        <a href="/weather">Weather</a>
-        <a href="/tools">Time Tools</a>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Locations</h4>
-        <a href="/location/">Browse All Countries</a>
-        <a href="/location/india/">India</a>
-        <a href="/location/united-states/">United States</a>
-        <a href="/location/united-kingdom/">United Kingdom</a>
-        <a href="/location/china/">China</a>
-        <a href="/location/japan/">Japan</a>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-heading">Company</h4>
-        <a href="/about">About Us</a>
-        <a href="/contact">Contact Us</a>
-        <a href="/blog/">Blog</a>
-        <a href="/privacy-policy">Privacy Policy</a>
-        <a href="/terms">Terms of Service</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span>
-      <div class="footer-bottom-links">
-        <a href="/privacy-policy">Privacy</a>
-        <a href="/terms">Terms</a>
-        <a href="/contact">Contact</a>
-      </div>
-    </div>
-  </div>
+<!-- SITE FOOTER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<footer class="hn-foot"><div class="hn-wrap">
+  <div class="hn-fg"><div><a class="hn-logo" href="/"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a><p>Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p></div><div><h4>Time Tools</h4><a href="/world-clock/">World Clock</a><a href="/time-difference-calculator">Time Difference</a><a href="/converter">Timezone Converter</a><a href="/converter#meeting">Meeting Planner</a><a href="/tools#countdown">Countdown Timer</a><a href="/tools#stopwatch">Stopwatch</a><a href="/tools#datecalc">Date Calculator</a><a href="/tools">Time Tools</a></div><div><h4>Resources</h4><a href="/holiday/">Holiday Calendar</a><a href="/events/">Events</a><a href="/weather">Weather</a><a href="/sunmoon">Sun &amp; Moon</a><a href="/world-time-map">World Time Map</a><a href="/location/">Location Time</a><a href="/blog/">Blog</a></div><div><h4>Locations</h4><a href="/location/">Browse All Countries</a><a href="/location/india/">India</a><a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a><a href="/location/china/">China</a><a href="/location/japan/">Japan</a></div><div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
+  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC94D" d="M0 14C240 6 420 40 700 50S1180 30 1440 2V64H0Z"/><path fill="#1769E8" d="M0 34C300 20 520 62 800 58S1240 42 1440 22V64H0Z"/></svg>
 </footer>
-<script src="/nav.js?v=4"></script>
+<!-- SITE FOOTER END -->
+<script src="/nav.js?v=5"></script>
 <script>window.CT_HOLIDAYS=[["2027-01-01","New Year's Day",0,0],["2027-01-11","Coming of Age Day",0,0],["2027-02-11","Foundation Day",0,0],["2027-02-23","Emperor's Birthday",0,0],["2027-03-21","Vernal Equinox Day",0,0],["2027-03-22","Substitute Holiday",0,0],["2027-04-29","Showa Day",0,0],["2027-05-03","Constitution Day",0,0],["2027-05-04","Greenery Day",0,0],["2027-05-05","Children's Day",0,0],["2027-07-19","Marine Day",0,0],["2027-08-11","Mountain Day",0,0],["2027-09-20","Respect for the Aged Day",0,0],["2027-09-23","Autumnal Equinox Day",0,0],["2027-10-11","Sports Day",0,0],["2027-11-03","Culture Day",0,0],["2027-11-23","Labor Thanksgiving Day",0,0],["2028-01-01","New Year's Day",0,0],["2028-01-10","Coming of Age Day",0,0],["2028-02-11","Foundation Day",0,0],["2028-02-23","Emperor's Birthday",0,0],["2028-03-20","Vernal Equinox Day",0,0],["2028-04-29","Showa Day",0,0],["2028-05-03","Constitution Day",0,0],["2028-05-04","Greenery Day",0,0],["2028-05-05","Children's Day",0,0],["2028-07-17","Marine Day",0,0],["2028-08-11","Mountain Day",0,0],["2028-09-18","Respect for the Aged Day",0,0],["2028-09-22","Autumnal Equinox Day",0,0],["2028-10-09","Sports Day",0,0],["2028-11-03","Culture Day",0,0],["2028-11-23","Labor Thanksgiving Day",0,0]];</script>
 <script src="/location/city.js?v=2"></script>
 <script src="/pwa-install.js" defer></script>
