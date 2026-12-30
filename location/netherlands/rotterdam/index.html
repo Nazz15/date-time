@@ -4,6 +4,31 @@
 <script>(function(){try{var s=localStorage.getItem('wc_theme');}catch(e){}var d=s==='dark'||(!s&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- ANALYTICS START (shared: edit in index.html, then run sync_header_footer.py) -->
+<script>
+(function(w,d){
+  if(!/^(www\.)?timezonebudy\.com$/.test(location.hostname))return; /* live site only */
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(c,n,p){ /* the site's own track() events go to Tag Manager as tzb_event */
+    if(c==='event'){w.dataLayer.push({tzb:null});w.dataLayer.push({event:'tzb_event',tzb:Object.assign({},p,{name:n})});}
+    else w.dataLayer.push(arguments);
+  };
+  var tz='',c=null;
+  try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  try{c=JSON.parse(localStorage.getItem('tzb_consent'));}catch(e){}
+  if(!c||Date.now()-c.t>15552e6)c=null; /* ask again after 6 months */
+  var eu=/^(Europe\/|Arctic\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Nicosia|Famagusta))/.test(tz);
+  function s(a,r){var o={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:a};if(r)o.region=r;return o;}
+  gtag('consent','default',s(eu?'denied':'granted'));
+  gtag('consent','default',s('denied','AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ')));
+  if(c)gtag('consent','update',{analytics_storage:c.v});
+  w.__tzbAsk=eu&&!c;
+  w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+  var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-T4R8JZWN';d.head.appendChild(j);
+  j=d.createElement('script');j.defer=true;j.src='/consent.js?v=1';d.head.appendChild(j);
+})(window,document);
+</script>
+<!-- ANALYTICS END -->
 <title>Current Time in Rotterdam, Netherlands: CET, Weather &amp; Sunrise | TimezoneBudy</title>
 <meta name="description" content="Live time in Rotterdam (CET, UTC+1) with hourly and 14-day weather, sunrise and moon times, holidays, events and places to visit, from Erasmusbrug to Cube Houses.">
 <link rel="canonical" href="https://timezonebudy.com/location/netherlands/rotterdam/">
@@ -243,7 +268,7 @@
 <!-- SITE FOOTER START (shared: edit in index.html, then run sync_header_footer.py) -->
 <footer class="hn-foot"><div class="hn-wrap">
   <div class="hn-fg"><div><a class="hn-logo" href="/"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a><p>Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p></div><div><h4>Time Tools</h4><a href="/world-clock/">World Clock</a><a href="/time-difference-calculator">Time Difference</a><a href="/converter">Timezone Converter</a><a href="/converter#meeting">Meeting Planner</a><a href="/tools#countdown">Countdown Timer</a><a href="/tools#stopwatch">Stopwatch</a><a href="/tools#datecalc">Date Calculator</a><a href="/tools">Time Tools</a></div><div><h4>Resources</h4><a href="/holiday/">Holiday Calendar</a><a href="/events/">Events</a><a href="/weather">Weather</a><a href="/sunmoon">Sun &amp; Moon</a><a href="/world-time-map">World Time Map</a><a href="/location/">Location Time</a><a href="/blog/">Blog</a></div><div><h4>Locations</h4><a href="/location/">Browse All Countries</a><a href="/location/india/">India</a><a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a><a href="/location/china/">China</a><a href="/location/japan/">Japan</a></div><div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
-  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
+  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/privacy-policy#cookies" data-cookie-settings>Cookie settings</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC94D" d="M0 14C240 6 420 40 700 50S1180 30 1440 2V64H0Z"/><path fill="#1769E8" d="M0 34C300 20 520 62 800 58S1240 42 1440 22V64H0Z"/></svg>
 </footer>
 <!-- SITE FOOTER END -->

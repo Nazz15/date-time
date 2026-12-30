@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copies the homepage header and footer into every page of the site.
+"""Copies the homepage header, footer and analytics block into every page of the site.
 
 index.html is the master copy. Change the header or footer there, then run
     python sync_header_footer.py
@@ -17,6 +17,7 @@ CSS, JS = '/shell.css?v=1', '/nav.js?v=5'
 
 H = re.compile(r'<!-- SITE HEADER START.*?<!-- SITE HEADER END -->', re.S)
 F = re.compile(r'<!-- SITE FOOTER START.*?<!-- SITE FOOTER END -->', re.S)
+A = re.compile(r'<!-- ANALYTICS START.*?<!-- ANALYTICS END -->\n?', re.S)  # Tag Manager + consent
 # older headers and footers, only used the first time a page is converted
 OLD_H = re.compile(r'<nav class="topnav".*?</nav>|<div id="tzb-nav-mount"[^>]*></div>|<header id="tzb-nav"></header>|<header(?: class="bl-hd")?>.*?</header>', re.S)
 OLD_F = re.compile(r'<footer(?: class="(?:site-footer|bl-ft|wx-footer|wa-footer)")?>.*?</footer>', re.S)
@@ -44,6 +45,10 @@ def master():
     home = read(os.path.join(ROOT, 'index.html'))
     return H.search(home).group(0), F.search(home).group(0)
 
+def analytics():
+    m = A.search(read(os.path.join(ROOT, 'index.html')))
+    return m.group(0).rstrip('\n') + '\n' if m else ''
+
 def mark(header, url):
     """Highlight the current section and page in the menu."""
     top = SECTION.get(url.strip('/').split('/')[0])
@@ -68,6 +73,12 @@ def apply(t, url, parts=None):
     add = [u for k, u in LINKS if k not in h] + [CSS]
     h = h.rstrip('\n') + '\n' + ''.join('<link rel="stylesheet" href="%s">\n' % u for u in add)
     t = h + t[end:]
+    # analytics: right after the viewport tag, so the charset stays near the top
+    block = analytics()
+    if block:
+        t = A.sub('', t); m = re.search(r'<meta name="viewport"[^>]*>\n?', t)
+        if not m: raise ValueError('no viewport tag found')
+        t = t[:m.end()].rstrip('\n') + '\n' + block + t[m.end():]
     # script
     if re.search(r'src="/nav\.js[^"]*"', t): t = re.sub(r'src="/nav\.js[^"]*"', 'src="%s"' % JS, t)
     else: t = t.replace(foot, foot + '\n<script src="%s" defer></script>' % JS, 1)

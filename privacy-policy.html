@@ -11,6 +11,31 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<!-- ANALYTICS START (shared: edit in index.html, then run sync_header_footer.py) -->
+<script>
+(function(w,d){
+  if(!/^(www\.)?timezonebudy\.com$/.test(location.hostname))return; /* live site only */
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(c,n,p){ /* the site's own track() events go to Tag Manager as tzb_event */
+    if(c==='event'){w.dataLayer.push({tzb:null});w.dataLayer.push({event:'tzb_event',tzb:Object.assign({},p,{name:n})});}
+    else w.dataLayer.push(arguments);
+  };
+  var tz='',c=null;
+  try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  try{c=JSON.parse(localStorage.getItem('tzb_consent'));}catch(e){}
+  if(!c||Date.now()-c.t>15552e6)c=null; /* ask again after 6 months */
+  var eu=/^(Europe\/|Arctic\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Nicosia|Famagusta))/.test(tz);
+  function s(a,r){var o={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:a};if(r)o.region=r;return o;}
+  gtag('consent','default',s(eu?'denied':'granted'));
+  gtag('consent','default',s('denied','AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ')));
+  if(c)gtag('consent','update',{analytics_storage:c.v});
+  w.__tzbAsk=eu&&!c;
+  w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+  var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-T4R8JZWN';d.head.appendChild(j);
+  j=d.createElement('script');j.defer=true;j.src='/consent.js?v=1';d.head.appendChild(j);
+})(window,document);
+</script>
+<!-- ANALYTICS END -->
 <title>Privacy Policy | TimezoneBudy</title>
 <meta name="description" content="TimezoneBudy's privacy policy. Learn what data we collect, how we use third-party APIs, and how your information is protected.">
 <link rel="canonical" href="https://timezonebudy.com/privacy-policy.html">
@@ -63,7 +88,7 @@
 <main class="legal-wrap">
   <div class="legal-hero">
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: June 20, 2026</div>
+    <div class="updated">Last updated: December 30, 2026</div>
   </div>
 
   <div class="toc">
@@ -84,7 +109,7 @@
 
   <h2 id="overview">1. Overview</h2>
   <p>TimezoneBudy ("we," "our," or "us") operates timezonebudy.com (the "Site"). This Privacy Policy explains what information we collect, how it's used, and your choices regarding that information. By using the Site, you agree to the practices described here.</p>
-  <p>In short: we do not sell your data, we do not run third-party advertising trackers, and most of your preferences (pinned cities, theme, time format) are stored only in your own browser — never on our servers.</p>
+  <p>In short: we do not sell your data, we do not run third-party advertising trackers, we use analytics (Google Analytics and Microsoft Clarity) to improve the Site, and most of your preferences (pinned cities, theme, time format) are stored only in your own browser — never on our servers.</p>
 
   <h2 id="data-we-collect">2. Data We Collect</h2>
   <p>We collect minimal data. Specifically:</p>
@@ -92,6 +117,7 @@
     <tr><th>Data Type</th><th>When Collected</th><th>Purpose</th></tr>
     <tr><td>Contact form submissions (name, email, phone, message)</td><td>Only when you submit our <a href="/contact.html">Contact form</a></td><td>To respond to your inquiry</td></tr>
     <tr><td>IP address</td><td>Automatically, via Cloudflare's network</td><td>Spam prevention and basic security (rate limiting)</td></tr>
+    <tr><td>Usage data (pages viewed, clicks, scrolling, searches on some pages, device and browser type, approximate location)</td><td>When analytics is active (see <a href="#cookies">Cookies</a>)</td><td>To understand how the Site is used and fix problems</td></tr>
     <tr><td>Pinned cities, theme, time format</td><td>When you use the World Clock or other tools</td><td>Stored in your browser's localStorage only — never sent to our servers</td></tr>
   </table>
   <p>We do not require account creation, and we do not collect names, emails, or any personal identifiers simply for browsing the Site.</p>
@@ -114,6 +140,9 @@
     <tr><td>BigDataCloud</td><td>Reverse geocoding for "Use My Location"</td><td>Your coordinates, only if you click "Use My Location"</td></tr>
     <tr><td>flag-icons (jsDelivr CDN)</td><td>Country flag images</td><td>Standard CDN request, no personal data</td></tr>
     <tr><td>Google Fonts</td><td>Website typography</td><td>Standard font request, no personal data</td></tr>
+    <tr><td>Google Tag Manager</td><td>Loads the analytics tools below</td><td>Standard script request, including your IP address</td></tr>
+    <tr><td>Google Analytics 4</td><td>Visitor statistics</td><td>Usage data and a random visitor ID stored in a cookie</td></tr>
+    <tr><td>Microsoft Clarity</td><td>Heatmaps and session replays</td><td>Clicks, scrolling and mouse movement on our pages, and a random visitor ID stored in a cookie</td></tr>
   </table>
   <p>These services have their own privacy policies governing how they handle requests. We do not control or have access to data sent directly between your browser and these third parties.</p>
 
@@ -122,7 +151,13 @@
   <p>We retain contact form submissions only as long as needed to resolve your inquiry, after which they may be deleted at our discretion.</p>
 
   <h2 id="cookies">6. Cookies</h2>
-  <p>TimezoneBudy does not use tracking or advertising cookies. Cloudflare, our hosting provider, may set minimal technical cookies necessary for security and performance (such as DDoS protection) — these are not used to track you across other websites.</p>
+  <p>TimezoneBudy does not use advertising cookies. We use analytics cookies from two services:</p>
+  <ul>
+    <li><strong>Google Analytics</strong> (<code>_ga</code>, <code>_ga_*</code>): counts visits and shows which pages and tools are used. See <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>.</li>
+    <li><strong>Microsoft Clarity</strong> (<code>_clck</code>, <code>_clsk</code>): records how pages are used through heatmaps and session replays. See the <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft Privacy Statement</a>.</li>
+  </ul>
+  <p>In the EEA, the UK and Switzerland, Google Analytics and Microsoft Clarity stay off unless you accept. Elsewhere they are on by default. You can change your choice at any time: <a href="/privacy-policy#cookies" data-cookie-settings>Cookie settings</a>.</p>
+  <p>Cloudflare, our hosting provider, may set minimal technical cookies necessary for security and performance (such as DDoS protection) — these are not used to track you across other websites.</p>
 
   <h2 id="geolocation">7. Geolocation</h2>
   <p>Features like "Use My Location" (on the Weather and Sun &amp; Moon pages) request your device's location via your browser's built-in Geolocation API. This only happens if you explicitly click the relevant button, and your browser will always prompt you for permission first. Your coordinates are used only to fetch local data and are not stored on our servers.</p>
@@ -140,7 +175,7 @@
 <!-- SITE FOOTER START (shared: edit in index.html, then run sync_header_footer.py) -->
 <footer class="hn-foot"><div class="hn-wrap">
   <div class="hn-fg"><div><a class="hn-logo" href="/"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2f7fe0"/><path d="M4 9h16M4 15h16M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="#fff" stroke-width="1.1" opacity=".85"/></svg><span>Timezone<b>Budy</b></span></a><p>Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p></div><div><h4>Time Tools</h4><a href="/world-clock/">World Clock</a><a href="/time-difference-calculator">Time Difference</a><a href="/converter">Timezone Converter</a><a href="/converter#meeting">Meeting Planner</a><a href="/tools#countdown">Countdown Timer</a><a href="/tools#stopwatch">Stopwatch</a><a href="/tools#datecalc">Date Calculator</a><a href="/tools">Time Tools</a></div><div><h4>Resources</h4><a href="/holiday/">Holiday Calendar</a><a href="/events/">Events</a><a href="/weather">Weather</a><a href="/sunmoon">Sun &amp; Moon</a><a href="/world-time-map">World Time Map</a><a href="/location/">Location Time</a><a href="/blog/">Blog</a></div><div><h4>Locations</h4><a href="/location/">Browse All Countries</a><a href="/location/india/">India</a><a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a><a href="/location/china/">China</a><a href="/location/japan/">Japan</a></div><div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
-  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
+  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/privacy-policy#cookies" data-cookie-settings>Cookie settings</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
   <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC94D" d="M0 14C240 6 420 40 700 50S1180 30 1440 2V64H0Z"/><path fill="#1769E8" d="M0 34C300 20 520 62 800 58S1240 42 1440 22V64H0Z"/></svg>
 </footer>
 <!-- SITE FOOTER END -->
