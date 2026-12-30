@@ -2,7 +2,7 @@
 // Strategy: cache-first for static assets (CSS/JS/icons), network-first for
 // HTML pages (so live clocks/weather/content stay fresh), with an offline fallback.
 
-const CACHE_VERSION = 'v7';
+const CACHE_VERSION = 'v8';
 const STATIC_CACHE = 'tzbuddy-static-' + CACHE_VERSION;
 const PAGES_CACHE = 'tzbuddy-pages-' + CACHE_VERSION;
 
@@ -19,7 +19,7 @@ const PRECACHE_URLS = [
   '/terms.html',
   '/main.css',
   '/location.css',
-  '/shell.css?v=1',
+  '/shell.css?v=2',
   '/nav.js?v=5',
   '/util.js',
   '/clock.js',
@@ -27,6 +27,8 @@ const PRECACHE_URLS = [
   '/locations-data.json',
   '/cities.js',
   '/manifest.json',
+  '/img/logo.webp',
+  '/img/logo-dark.webp',
   '/offline.html'
 ];
 
@@ -64,7 +66,7 @@ self.addEventListener('fetch', function (event) {
   // Only handle same-origin GET requests
   if (event.request.method !== 'GET' || url.origin !== location.origin) return;
 
-  const isStaticAsset = /\.(css|js|json|png|jpg|svg|woff2?)$/.test(url.pathname);
+  const isStaticAsset = /\.(css|js|json|png|jpg|webp|svg|woff2?)$/.test(url.pathname);
   const isHTMLPage = event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname === '/' || url.pathname.endsWith('/');
 
   if (isStaticAsset) {

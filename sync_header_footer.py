@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copies the homepage header, footer and analytics block into every page of the site.
+"""Copies the homepage header, footer, favicon and analytics blocks into every page of the site.
 
 index.html is the master copy. Change the header or footer there, then run
     python sync_header_footer.py
@@ -13,11 +13,13 @@ import os, re, sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SKIP_DIRS = {'.git', 'output', 'node_modules', '_build'}
 SKIP = {'index.html', 'admin.html', 'theme-init-snippet.html'}
-CSS, JS = '/shell.css?v=1', '/nav.js?v=5'
+CSS, JS = '/shell.css?v=2', '/nav.js?v=5'
 
 H = re.compile(r'<!-- SITE HEADER START.*?<!-- SITE HEADER END -->', re.S)
 F = re.compile(r'<!-- SITE FOOTER START.*?<!-- SITE FOOTER END -->', re.S)
 A = re.compile(r'<!-- ANALYTICS START.*?<!-- ANALYTICS END -->\n?', re.S)  # Tag Manager + consent
+I = re.compile(r'<!-- ICONS START.*?<!-- ICONS END -->\n?', re.S)  # favicon links
+OLD_I = re.compile(r'[ \t]*<link rel="(?:shortcut icon|icon|apple-touch-icon)" href="[^"]*"[^>]*>\r?\n?')
 # older headers and footers, only used the first time a page is converted
 OLD_H = re.compile(r'<nav class="topnav".*?</nav>|<div id="tzb-nav-mount"[^>]*></div>|<header id="tzb-nav"></header>|<header(?: class="bl-hd")?>.*?</header>', re.S)
 OLD_F = re.compile(r'<footer(?: class="(?:site-footer|bl-ft|wx-footer|wa-footer)")?>.*?</footer>', re.S)
@@ -49,6 +51,10 @@ def analytics():
     m = A.search(read(os.path.join(ROOT, 'index.html')))
     return m.group(0).rstrip('\n') + '\n' if m else ''
 
+def icons():
+    m = I.search(read(os.path.join(ROOT, 'index.html')))
+    return m.group(0).rstrip('\n') + '\n' if m else ''
+
 def mark(header, url):
     """Highlight the current section and page in the menu."""
     top = SECTION.get(url.strip('/').split('/')[0])
@@ -70,6 +76,11 @@ def apply(t, url, parts=None):
     end = t.index('</head>'); h = t[:end]
     if 'data-theme' not in h: h = re.sub(r'<head>', lambda m: '<head>\n' + THEME, h, count=1)
     h = re.sub(r'[ \t]*<link rel="stylesheet" href="/(?:footer|shell)\.css[^"]*">\n?', '', h)
+    ico = icons()
+    if ico:
+        # keep the block where it is; pages with older favicon links are converted
+        if I.search(h): h = I.sub(lambda m: ico, h, count=1)
+        else: h = OLD_I.sub('', h).rstrip('\n') + '\n' + ico
     add = [u for k, u in LINKS if k not in h] + [CSS]
     h = h.rstrip('\n') + '\n' + ''.join('<link rel="stylesheet" href="%s">\n' % u for u in add)
     t = h + t[end:]

@@ -314,9 +314,11 @@ def build(row, T, photos, chrome):
 <link rel="stylesheet" href="/location/city.css?v={VER}">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0d2240">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<!-- ICONS START -->
+<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/icons/icon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2">
+<!-- ICONS END -->
 {ldh}
 </head>
 <body>
