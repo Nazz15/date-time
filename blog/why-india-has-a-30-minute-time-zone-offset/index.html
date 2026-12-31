@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+(function() {
+  var saved = localStorage.getItem('wc_theme');
+  var isDark = saved === 'dark' ||
+    (!saved && matchMedia('(prefers-color-scheme:dark)').matches);
+  document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- ANALYTICS START (shared: edit in index.html, then run sync_header_footer.py) -->
+<script>
+(function(w,d){
+  if(!/^(www\.)?timezonebudy\.com$/.test(location.hostname))return; /* live site only */
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(c,n,p){ /* the site's own track() events go to Tag Manager as tzb_event */
+    if(c==='event'){w.dataLayer.push({tzb:null});w.dataLayer.push({event:'tzb_event',tzb:Object.assign({},p,{name:n})});}
+    else w.dataLayer.push(arguments);
+  };
+  var tz='',c=null;
+  try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  try{c=JSON.parse(localStorage.getItem('tzb_consent'));}catch(e){}
+  if(!c||Date.now()-c.t>15552e6)c=null; /* ask again after 6 months */
+  var eu=/^(Europe\/|Arctic\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Nicosia|Famagusta))/.test(tz);
+  function s(a,r){var o={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:a};if(r)o.region=r;return o;}
+  gtag('consent','default',s(eu?'denied':'granted'));
+  gtag('consent','default',s('denied','AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ')));
+  if(c)gtag('consent','update',{analytics_storage:c.v});
+  w.__tzbAsk=eu&&!c;
+  w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+  var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-T4R8JZWN';d.head.appendChild(j);
+  j=d.createElement('script');j.defer=true;j.src='/consent.js?v=1';d.head.appendChild(j);
+})(window,document);
+</script>
+<!-- ANALYTICS END -->
+<title>Why India Has a 30-Minute Time Offset | TimezoneBuddy</title>
+<meta name="description" content="India runs on UTC+5:30 because its clock follows the 82.5°E meridian. See the maths, the history of Indian Standard Time, and other places with odd offsets.">
+<link rel="canonical" href="https://timezonebudy.com/blog/why-india-has-a-30-minute-time-zone-offset/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="TimezoneBuddy">
+<meta property="og:title" content="Why India Has a 30-Minute Time Offset | TimezoneBuddy">
+<meta property="og:description" content="India runs on UTC+5:30 because its clock follows the 82.5°E meridian. See the maths, the history of Indian Standard Time, and other places with odd offsets.">
+<meta property="og:url" content="https://timezonebudy.com/blog/why-india-has-a-30-minute-time-zone-offset/">
+<meta property="og:image" content="https://timezonebudy.com/blog/img/why-india-has-a-30-minute-time-zone-offset.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-31">
+<link rel="preload" as="image" href="/blog/img/why-india-has-a-30-minute-time-zone-offset.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Why Does India Have a 30-Minute Time Zone Offset (UTC+5:30)?", "description": "India runs on UTC+5:30 because its clock follows the 82.5°E meridian. See the maths, the history of Indian Standard Time, and other places with odd offsets.", "image": "https://timezonebudy.com/blog/img/why-india-has-a-30-minute-time-zone-offset.png", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "mainEntityOfPage": "https://timezonebudy.com/blog/why-india-has-a-30-minute-time-zone-offset/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "TimezoneBuddy", "url": "https://timezonebudy.com"}, "articleSection": "Time zones", "keywords": "why india has 30 minute time zone, why is india utc+5:30, indian standard time, ist utc+5:30, india one time zone, 82.5 longitude, half hour time zones"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://timezonebudy.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://timezonebudy.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Why Does India Have a 30-Minute Time Zone Offset (UTC+5:30)?", "item": "https://timezonebudy.com/blog/why-india-has-a-30-minute-time-zone-offset/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is India UTC+5:30 and not UTC+5 or UTC+6?", "acceptedAnswer": {"@type": "Answer", "text": "Indian Standard Time is based on the 82.5°E meridian. Dividing that by 15 degrees per hour gives 5.5 hours. That line sits near the middle of India, so it keeps the clock fairly close to the Sun across the country."}}, {"@type": "Question", "name": "When did India adopt a single time zone?", "acceptedAnswer": {"@type": "Answer", "text": "Indian Standard Time came into force on 1 January 1906. Calcutta kept its own local time until 1948 and Bombay until 1955, after which one clock applied everywhere."}}, {"@type": "Question", "name": "Why does India have only one time zone?", "acceptedAnswer": {"@type": "Answer", "text": "A single clock keeps railways, broadcasting, banking and government simple. The trade-off is that sunrise in the north-east comes about two hours earlier than in the west."}}, {"@type": "Question", "name": "Which other countries have a half-hour time zone?", "acceptedAnswer": {"@type": "Answer", "text": "Examples include Iran (UTC+3:30), Afghanistan (UTC+4:30), Myanmar (UTC+6:30), Sri Lanka (UTC+5:30), and parts of Australia and Canada. Nepal uses a 45-minute offset, UTC+5:45."}}, {"@type": "Question", "name": "How do I convert India time to UTC?", "acceptedAnswer": {"@type": "Answer", "text": "Subtract 5 hours and 30 minutes. For example, 9:00 AM in India is 3:30 AM UTC."}}, {"@type": "Question", "name": "Does India change its clocks for daylight saving time?", "acceptedAnswer": {"@type": "Answer", "text": "No. India uses IST all year, so its difference from daylight saving countries changes by an hour twice a year."}}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap">
+<link rel="stylesheet" href="/blog/blog.css?v=3">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
+<!-- ICONS START -->
+<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/icons/icon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2">
+<!-- ICONS END -->
+<link rel="stylesheet" href="/shell.css?v=2">
+</head>
+<body>
+<!-- SITE HEADER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<header class="hn-nav" id="hn-nav"><div class="hn-nav-in">
+  <a class="hn-logo" href="/" aria-label="TimezoneBudy home"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a>
+  <nav aria-label="Main navigation" style="height:100%;margin:0 auto"><ul class="hn-menu"><li><a href="/tools">Time Tools<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a href="/world-clock/">World Clock<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a></li><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/weather"><i class="ti ti-cloud" aria-hidden="true"></i>Weather forecast by city</a></li><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a class="cur" href="/blog/">Blog</a></li></ul></nav>
+  <div class="hn-ctl"><span id="utc-val">--:--:-- UTC</span>
+    <button type="button" id="hn-find" aria-label="Search for a city"><i class="ti ti-search"></i></button>
+    <button type="button" id="fmt-btn" onclick="toggle24h()" aria-label="Switch time format">24h</button>
+    <button type="button" id="theme-btn" onclick="toggleTheme()" aria-label="Switch light or dark theme">🌙</button>
+    <button type="button" class="hn-burger" id="hn-burger" aria-label="Open menu"><i class="ti ti-menu-2"></i></button></div>
+</div></header>
+<dialog class="hn-drawer" id="hn-drawer" aria-label="Menu"><div class="hn-dh"><a class="hn-logo" href="/"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a><button type="button" id="hn-dclose" aria-label="Close menu"><i class="ti ti-x"></i></button></div><nav aria-label="Mobile navigation"><ul class="hn-dl"><li><a href="/tools">Time Tools</a><ul><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a href="/world-clock/">World Clock</a><ul><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather</a><ul><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a class="cur" href="/blog/">Blog</a></li></ul></nav></dialog>
+<!-- SITE HEADER END -->
+<div class="bl-progress" aria-hidden="true"><i></i></div>
+<main>
+<div class="bl-w bl-crumb bl-meta"><a href="/">Home</a> › <a href="/blog/">Blog</a> › Time zones</div>
+<div class="bl-w bl-grid">
+<aside class="bl-toc" aria-label="On this page"><b>ON THIS PAGE</b><a href="#maths">The maths behind UTC+5:30</a><a href="#middle">Why 82.5°E and not 75°E or 90°E</a><a href="#history">How Indian Standard Time came about</a><a href="#cost">The cost of one clock for a wide country</a><a href="#others">Other half-hour and quarter-hour offsets</a><a href="#convert">Converting India time in your head</a><a href="#dst">Does India use daylight saving time?</a><a href="#faq">FAQ</a><div class="bl-toc-bar"><i></i></div></aside>
+<article class="bl-art">
+<span class="bl-tag">Time zones</span>
+<h1>Why Does India Have a 30-Minute Time Zone Offset (UTC+5:30)?</h1>
+<p class="bl-dek">India's clock sits five and a half hours ahead of UTC, not five or six. The half hour comes from a line of longitude near Mirzapur, and from a decision to give a very wide country one clock.</p>
+<div class="bl-byline"><span>Updated <time datetime="2026-12-31">31 Dec 2026</time> · 6 min read</span><button class="bl-sharebtn" type="button" data-sharebtn aria-label="Share this article"><i class="ti ti-share"></i> <span>Share</span></button></div>
+<details class="bl-mtoc"><summary>On this page (8)</summary><a href="#maths">The maths behind UTC+5:30</a><a href="#middle">Why 82.5°E and not 75°E or 90°E</a><a href="#history">How Indian Standard Time came about</a><a href="#cost">The cost of one clock for a wide country</a><a href="#others">Other half-hour and quarter-hour offsets</a><a href="#convert">Converting India time in your head</a><a href="#dst">Does India use daylight saving time?</a><a href="#faq">FAQ</a></details>
+<div class="bl-take"><b>Key takeaways</b><ul><li>India's UTC+5:30 comes from the 82.5°E meridian. Divide 82.5 by 15 degrees per hour and you get 5.5 hours.</li><li>That meridian sits almost exactly halfway between India's western and eastern edges, which is why it was chosen.</li><li>Indian Standard Time began on 1 January 1906. Calcutta kept its own time until 1948 and Bombay until 1955.</li><li>India is wide enough for about two hours of solar time, so sunrise in the east comes much earlier than in the west.</li></ul></div>
+<div class="bl-hero"><img src="/blog/img/why-india-has-a-30-minute-time-zone-offset.png" alt="Why Does India Have a 30-Minute Time Zone Offset (UTC+5:30)?" width="1200" height="630" fetchpriority="high"></div>
+<div class="bl-body">
+
+<div class="bl-answer"><p><b>Quick answer:</b> India uses <b>UTC+5:30</b> because Indian Standard Time is set by the <b>82.5°E line of longitude</b>, which runs near Mirzapur in Uttar Pradesh. The Earth turns 15 degrees every hour, and 82.5 divided by 15 is exactly 5.5. That meridian is close to the middle of India, so a single clock based on it is never far from the Sun's time in the centre of the country. India has used one standard time since 1906.</p></div>
+
+
+<h2 id="maths">The maths behind UTC+5:30</h2>
+<p>Time zones are built on a simple fact: the Earth makes one full turn of 360 degrees in 24 hours, so it turns 15 degrees every hour, or one degree every four minutes. A place's clock should sit roughly at its longitude divided by 15.</p>
+<ul>
+<li>India's standard meridian is <b>82.5°E</b>.</li>
+<li>82.5 ÷ 15 = <b>5.5 hours</b>, which is five hours and thirty minutes ahead of UTC.</li>
+</ul>
+<p>The half hour is therefore not a quirk added on top. It is just where the chosen line of longitude falls. If you want the underlying idea behind offsets, start with <a href="/blog/what-is-a-time-zone/">What Is a Time Zone?</a> and <a href="/blog/what-is-utc/">What Is UTC?</a></p>
+<p>Here is how far India's main cities are from that line. The "solar" column is the offset each city's own Sun would suggest.</p>
+<div class="bl-tbl"><table>
+<thead><tr><th>City</th><th>Longitude</th><th>Approximate solar offset</th><th>Gap to IST</th></tr></thead>
+<tbody>
+<tr><td>Mumbai</td><td>72.9°E</td><td>UTC+4:51</td><td>IST is 39 minutes ahead</td></tr>
+<tr><td>Delhi</td><td>77.2°E</td><td>UTC+5:09</td><td>IST is 21 minutes ahead</td></tr>
+<tr><td>Chennai</td><td>80.3°E</td><td>UTC+5:21</td><td>IST is 9 minutes ahead</td></tr>
+<tr><td>Kolkata</td><td>88.4°E</td><td>UTC+5:53</td><td>IST is 23 minutes behind</td></tr>
+</tbody></table></div>
+<p>So Mumbai's Sun runs more than half an hour behind its clock, while Kolkata's runs almost half an hour ahead. Chennai is the closest to the official time.</p>
+
+<h2 id="middle">Why 82.5°E and not 75°E or 90°E</h2>
+<p>A whole-hour zone was possible. 75°E would give UTC+5 and 90°E would give UTC+6. Both would have put one half of the country a full hour away from its Sun, though.</p>
+<p>India stretches from about 68°E in the west to about 97°E in the east, nearly 30 degrees of longitude and roughly 3,000 km. The midpoint of that span is close to 82.5°E. Choosing that meridian meant the clock was as fair as it could be to both ends, and the price was a half-hour offset.</p>
+<p>The line itself passes near Mirzapur in Uttar Pradesh, close to Prayagraj (formerly Allahabad), which is why you will see both towns mentioned in the history. India's official time today is kept by atomic clocks at the National Physical Laboratory in New Delhi.</p>
+
+<h2 id="history">How Indian Standard Time came about</h2>
+<p>Before one national clock, India ran on several. Railways, ports and cities each kept their own local time, and the differences were large enough to cause real problems for timetables and telegraphs.</p>
+<ul>
+<li><b>1802 to 1906:</b> Madras Time, close to UTC+5:21, serves as the "railway time" of India.</li>
+<li><b>1884:</b> two official times are set up in the British Raj: Bombay Time (UTC+4:51) and Calcutta Time (about UTC+5:53).</li>
+<li><b>1905:</b> the meridian near Allahabad (82.5°E) is chosen as the single standard.</li>
+<li><b>1 January 1906:</b> Indian Standard Time comes into force, at UTC+5:30. It also applied to Ceylon, now Sri Lanka.</li>
+<li><b>1948 and 1955:</b> Calcutta and Bombay finally drop their own local times, Calcutta in 1948 and Bombay in 1955.</li>
+</ul>
+<p>India has kept this one time zone since independence. Because UTC did not yet exist in 1906, IST was originally defined against Greenwich Mean Time, and today it is simply stated as UTC+5:30. The difference between those two standards is explained in <a href="/blog/utc-vs-gmt/">UTC vs GMT</a>.</p>
+
+<h2 id="cost">The cost of one clock for a wide country</h2>
+<p>A single zone across 30 degrees of longitude means about two hours of difference in solar time between the two ends. You can see it in daylight:</p>
+<ul>
+<li>In the far east, such as parts of Arunachal Pradesh, the Sun can rise before 5 AM in summer and set before 4:30 PM in winter.</li>
+<li>In the far west, such as Gujarat, sunrise comes nearly an hour later by the clock than it does in the centre of the country.</li>
+</ul>
+<p>In practice, some tea estates in Assam run an informal "tea garden time" one hour ahead of IST to make better use of the early light. Proposals for a second official time zone in the north-east come up from time to time, but India still has one. To see the actual sunrise and sunset in any Indian city, use the <a href="/sunmoon">Sun &amp; Moon page</a>.</p>
+
+<h2 id="others">Other half-hour and quarter-hour offsets</h2>
+<p>India is not alone. Several places use an offset that is not a whole hour, usually for the same reason: a meridian that falls between two hourly lines. A few examples:</p>
+<div class="bl-tbl"><table>
+<thead><tr><th>Place</th><th>Offset</th><th>Right now (live, vs UTC)</th></tr></thead>
+<tbody>
+<tr><td>India and Sri Lanka</td><td>UTC+5:30</td><td data-diff="UTC|Asia/Kolkata"></td></tr>
+<tr><td>Nepal</td><td>UTC+5:45</td><td data-diff="UTC|Asia/Kathmandu"></td></tr>
+<tr><td>Afghanistan</td><td>UTC+4:30</td><td data-diff="UTC|Asia/Kabul"></td></tr>
+<tr><td>Iran</td><td>UTC+3:30</td><td data-diff="UTC|Asia/Tehran"></td></tr>
+<tr><td>Myanmar</td><td>UTC+6:30</td><td data-diff="UTC|Asia/Yangon"></td></tr>
+<tr><td>Darwin, Australia</td><td>UTC+9:30</td><td data-diff="UTC|Australia/Darwin"></td></tr>
+<tr><td>Newfoundland, Canada</td><td>UTC−3:30 (UTC−2:30 in summer)</td><td data-diff="UTC|America/St_Johns"></td></tr>
+</tbody></table></div>
+<p>Nepal's UTC+5:45 is the best-known quarter-hour offset, and it has been in use since 1986. Nepal sits just north of India and chose an offset close to its own local solar time rather than copying its neighbour. The idea of splitting an hour is not new. It simply gives a more accurate fit to the Sun.</p>
+
+<h2 id="convert">Converting India time in your head</h2>
+<p>The half hour makes India sums feel awkward, but there is an easy method: <b>add 5 hours 30 minutes to UTC</b>. Or add 6 hours and then take away 30 minutes.</p>
+<div class="bl-tbl"><table>
+<thead><tr><th>When it is 9:00 AM in India</th><th>Winter</th><th>Summer</th></tr></thead>
+<tbody>
+<tr><td>UTC</td><td>3:30 AM</td><td>3:30 AM</td></tr>
+<tr><td>London</td><td>3:30 AM</td><td>4:30 AM</td></tr>
+<tr><td>New York</td><td>10:30 PM (the day before)</td><td>11:30 PM (the day before)</td></tr>
+<tr><td>Dubai</td><td>7:30 AM</td><td>7:30 AM</td></tr>
+<tr><td>Singapore</td><td>11:30 AM</td><td>11:30 AM</td></tr>
+</tbody></table></div>
+<p>London and New York change because they use daylight saving. India, Dubai and Singapore do not. For the full IST, EST, PST and GMT chart see our <a href="/blog/pst-to-est-time-zone-conversions/">conversion guide</a>, and for the date traps that come with evening conversions, see <a href="/blog/how-to-convert-time-zones/">How to Convert Time Zones</a>. If you work with India regularly, the <a href="/blog/time-difference-between-major-cities/">city time difference guide</a> and the <a href="/blog/best-time-for-international-meeting/">best time for an international meeting</a> show the overlap windows.</p>
+<div class="bl-tool"><div><b>India, UTC and New York, live</b><div class="bl-live" data-zones="Asia/Kolkata|India,UTC|UTC,Europe/London|London,America/New_York|New York"></div><span class="bl-meta">The 30 minutes show up in every conversion</span></div><a class="bl-btn" href="/converter">Open Converter →</a></div>
+
+<h2 id="dst">Does India use daylight saving time?</h2>
+<p>No. India stays on IST all year, so the gap with places such as London and New York changes twice a year when they move their clocks. India has used daylight saving time only briefly, in wartime. You can check the current India time on the <a href="/location/india/">India time page</a>.</p>
+<p>The letters IST are also used by Ireland and Israel, which is a classic source of mix-ups. We untangle them in <a href="/blog/what-does-ist-mean/">What Does IST Mean?</a></p>
+
+
+<h2 id="faq">Frequently asked questions</h2>
+<div class="bl-faq"><details><summary>Why is India UTC+5:30 and not UTC+5 or UTC+6?</summary><p>Indian Standard Time is based on the 82.5°E meridian. Dividing that by 15 degrees per hour gives 5.5 hours. That line sits near the middle of India, so it keeps the clock fairly close to the Sun across the country.</p></details><details><summary>When did India adopt a single time zone?</summary><p>Indian Standard Time came into force on 1 January 1906. Calcutta kept its own local time until 1948 and Bombay until 1955, after which one clock applied everywhere.</p></details><details><summary>Why does India have only one time zone?</summary><p>A single clock keeps railways, broadcasting, banking and government simple. The trade-off is that sunrise in the north-east comes about two hours earlier than in the west.</p></details><details><summary>Which other countries have a half-hour time zone?</summary><p>Examples include Iran (UTC+3:30), Afghanistan (UTC+4:30), Myanmar (UTC+6:30), Sri Lanka (UTC+5:30), and parts of Australia and Canada. Nepal uses a 45-minute offset, UTC+5:45.</p></details><details><summary>How do I convert India time to UTC?</summary><p>Subtract 5 hours and 30 minutes. For example, 9:00 AM in India is 3:30 AM UTC.</p></details><details><summary>Does India change its clocks for daylight saving time?</summary><p>No. India uses IST all year, so its difference from daylight saving countries changes by an hour twice a year.</p></details></div>
+</div>
+<div class="bl-tags"><span class="bl-chip">#india</span><span class="bl-chip">#ist</span><span class="bl-chip">#utc+5:30</span><span class="bl-chip">#odd-time-zones</span></div>
+<section class="bl-sharecard" aria-label="Share this article"><b>Ever wondered why India is 5:30 ahead? Share this explainer</b><div class="bl-icons" role="group" aria-label="Share this page"><a data-sh="whatsapp" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><i class="ti ti-brand-whatsapp"></i></a><a data-sh="x" target="_blank" rel="noopener" aria-label="Share on X"><i class="ti ti-brand-x"></i></a><a data-sh="facebook" target="_blank" rel="noopener" aria-label="Share on Facebook"><i class="ti ti-brand-facebook"></i></a><a data-sh="linkedin" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><i class="ti ti-brand-linkedin"></i></a><a data-sh="reddit" target="_blank" rel="noopener" aria-label="Share on Reddit"><i class="ti ti-brand-reddit"></i></a><a data-sh="telegram" target="_blank" rel="noopener" aria-label="Share on Telegram"><i class="ti ti-brand-telegram"></i></a><a data-sh="email" aria-label="Share by email"><i class="ti ti-mail"></i></a><button type="button" data-native hidden aria-label="More sharing options"><i class="ti ti-share"></i></button><button type="button" data-copy><i class="ti ti-link"></i><span>Copy link</span></button></div></section>
+</article>
+<aside class="bl-side"><div class="bl-tools"><b>TOOLS FOR THIS TOPIC</b><a href="/converter">⇄ Time Zone Converter</a><a href="/world-time-map">🗺 World Time Map</a><a href="/sunmoon">🌅 Sun &amp; Moon</a></div></aside>
+</div>
+<section class="bl-more"><div class="bl-w"><h2>Keep reading</h2><div class="bl-cards"><a class="bl-card " href="/blog/what-does-ist-mean/" data-cat="time-zones"><div class="bl-img"><img src="/blog/img/what-does-ist-mean.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Time zones</span><h3>What Does IST Mean? India, Irish and Israel Standard Time Compared</h3><span class="bl-meta">5 min read · 31 Dec 2026</span></div></a><a class="bl-card " href="/blog/what-is-a-time-zone/" data-cat="time-zones"><div class="bl-img"><img src="/blog/img/what-is-a-time-zone.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Time zones</span><h3>What Is a Time Zone? A Simple Guide to How Time Zones Work</h3><span class="bl-meta">6 min read · 31 Dec 2026</span></div></a><a class="bl-card " href="/blog/pst-to-est-time-zone-conversions/" data-cat="time-zones"><div class="bl-img"><img src="/blog/img/pst-to-est-time-zone-conversions.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Time zones</span><h3>PST to EST, CST, GMT and IST: Time Zone Conversions Made Simple</h3><span class="bl-meta">4 min read · 26 Nov 2026</span></div></a></div></div></section>
+</main>
+<div class="bl-sticky"><span>⇄ Convert India time</span><a class="bl-btn" href="/converter">Open tool</a><button class="bl-sharebtn" type="button" data-sharebtn aria-label="Share" style="margin:0"><i class="ti ti-share"></i></button></div>
+<!-- SITE FOOTER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<footer class="hn-foot"><div class="hn-wrap">
+  <div class="hn-fg"><div><a class="hn-logo" href="/"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a><p>Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p></div><div><h4>Time Tools</h4><a href="/world-clock/">World Clock</a><a href="/time-difference-calculator">Time Difference</a><a href="/converter">Timezone Converter</a><a href="/converter#meeting">Meeting Planner</a><a href="/tools#countdown">Countdown Timer</a><a href="/tools#stopwatch">Stopwatch</a><a href="/tools#datecalc">Date Calculator</a><a href="/tools">Time Tools</a></div><div><h4>Resources</h4><a href="/holiday/">Holiday Calendar</a><a href="/events/">Events</a><a href="/weather">Weather</a><a href="/sunmoon">Sun &amp; Moon</a><a href="/world-time-map">World Time Map</a><a href="/location/">Location Time</a><a href="/blog/">Blog</a></div><div><h4>Locations</h4><a href="/location/">Browse All Countries</a><a href="/location/india/">India</a><a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a><a href="/location/china/">China</a><a href="/location/japan/">Japan</a></div><div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
+  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/privacy-policy#cookies" data-cookie-settings>Cookie settings</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC94D" d="M0 14C240 6 420 40 700 50S1180 30 1440 2V64H0Z"/><path fill="#1769E8" d="M0 34C300 20 520 62 800 58S1240 42 1440 22V64H0Z"/></svg>
+</footer>
+<!-- SITE FOOTER END -->
+<script src="/nav.js?v=5" defer></script>
+<script src="/blog/blog.js?v=2" defer></script>
+</body>
+</html>
