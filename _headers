@@ -1,0 +1,6 @@
+# Keep raw data files out of search results (pages still load them normally)
+/events/*.txt
+  X-Robots-Tag: noindex
+
+/location/*.txt
+  X-Robots-Tag: noindex
