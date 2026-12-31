@@ -45,6 +45,14 @@
   </url>
 
 
+  <!-- New Year midnight map -->
+  <url>
+    <loc>https://timezonebudy.com/midnight-map/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Holiday calendar -->
   <url>
     <loc>https://timezonebudy.com/holiday/</loc>
