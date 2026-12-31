@@ -38,7 +38,7 @@ LINKS = [('family=Inter', 'https://fonts.googleapis.com/css2?family=Inter:wght@4
 # which menu item is highlighted for each part of the site
 SECTION = {'tools': '/tools', 'converter': '/tools', 'time-difference-calculator': '/tools', 'world-time-map': '/tools',
            'world-clock': '/world-clock/', 'location': '/world-clock/', 'sunmoon': '/sunmoon', 'weather': '/weather',
-           'holiday': '/holiday/', 'events': '/events/', 'blog': '/blog/'}
+           'holiday': '/holiday/', 'events': '/events/', 'blog': '/blog/', 'author': '/blog/'}
 
 def read(p):
     with open(p, encoding='utf-8', newline='') as f: return f.read()
