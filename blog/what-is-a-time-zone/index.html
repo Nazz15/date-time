@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+(function() {
+  var saved = localStorage.getItem('wc_theme');
+  var isDark = saved === 'dark' ||
+    (!saved && matchMedia('(prefers-color-scheme:dark)').matches);
+  document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- ANALYTICS START (shared: edit in index.html, then run sync_header_footer.py) -->
+<script>
+(function(w,d){
+  if(!/^(www\.)?timezonebudy\.com$/.test(location.hostname))return; /* live site only */
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(c,n,p){ /* the site's own track() events go to Tag Manager as tzb_event */
+    if(c==='event'){w.dataLayer.push({tzb:null});w.dataLayer.push({event:'tzb_event',tzb:Object.assign({},p,{name:n})});}
+    else w.dataLayer.push(arguments);
+  };
+  var tz='',c=null;
+  try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  try{c=JSON.parse(localStorage.getItem('tzb_consent'));}catch(e){}
+  if(!c||Date.now()-c.t>15552e6)c=null; /* ask again after 6 months */
+  var eu=/^(Europe\/|Arctic\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Nicosia|Famagusta))/.test(tz);
+  function s(a,r){var o={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:a};if(r)o.region=r;return o;}
+  gtag('consent','default',s(eu?'denied':'granted'));
+  gtag('consent','default',s('denied','AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ')));
+  if(c)gtag('consent','update',{analytics_storage:c.v});
+  w.__tzbAsk=eu&&!c;
+  w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+  var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-T4R8JZWN';d.head.appendChild(j);
+  j=d.createElement('script');j.defer=true;j.src='/consent.js?v=1';d.head.appendChild(j);
+})(window,document);
+</script>
+<!-- ANALYTICS END -->
+<title>What Is a Time Zone? How Time Zones Work | TimezoneBuddy</title>
+<meta name="description" content="A time zone is a region that shares one standard time. See why zones exist, how UTC offsets work, why some are 30 or 45 minutes off, and how many there are.">
+<link rel="canonical" href="https://timezonebudy.com/blog/what-is-a-time-zone/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="TimezoneBuddy">
+<meta property="og:title" content="What Is a Time Zone? How Time Zones Work | TimezoneBuddy">
+<meta property="og:description" content="A time zone is a region that shares one standard time. See why zones exist, how UTC offsets work, why some are 30 or 45 minutes off, and how many there are.">
+<meta property="og:url" content="https://timezonebudy.com/blog/what-is-a-time-zone/">
+<meta property="og:image" content="https://timezonebudy.com/blog/img/what-is-a-time-zone.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-31">
+<link rel="preload" as="image" href="/blog/img/what-is-a-time-zone.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "What Is a Time Zone? A Simple Guide to How Time Zones Work", "description": "A time zone is a region that shares one standard time. See why zones exist, how UTC offsets work, why some are 30 or 45 minutes off, and how many there are.", "image": "https://timezonebudy.com/blog/img/what-is-a-time-zone.png", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "mainEntityOfPage": "https://timezonebudy.com/blog/what-is-a-time-zone/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "TimezoneBuddy", "url": "https://timezonebudy.com"}, "articleSection": "Time zones", "keywords": "what is a time zone, how time zones work, time zone meaning, utc offset, how many time zones are there, why do we have time zones"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://timezonebudy.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://timezonebudy.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "What Is a Time Zone? A Simple Guide to How Time Zones Work", "item": "https://timezonebudy.com/blog/what-is-a-time-zone/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a time zone in simple terms?", "acceptedAnswer": {"@type": "Answer", "text": "A time zone is a region that shares one standard time. Its clock is set a certain number of hours (and sometimes minutes) ahead of or behind UTC."}}, {"@type": "Question", "name": "How many time zones are there in the world?", "acceptedAnswer": {"@type": "Answer", "text": "In theory there are 24, one for each 15 degrees of longitude. In practice there are about 38 different UTC offsets in use, depending on how you count, because of half-hour and 45-minute offsets and political borders."}}, {"@type": "Question", "name": "Why do some time zones differ by 30 or 45 minutes?", "acceptedAnswer": {"@type": "Answer", "text": "Countries sometimes choose an offset that sits between two whole-hour zones to better match local solar time or to unify the country. India (UTC+5:30), Nepal (UTC+5:45) and the Chatham Islands (UTC+12:45) are examples."}}, {"@type": "Question", "name": "Why don't time zones follow straight lines?", "acceptedAnswer": {"@type": "Answer", "text": "Because zone boundaries are set by governments, not by longitude alone. Lines bend around country and regional borders so that communities and businesses share the same time."}}, {"@type": "Question", "name": "What is the difference between a time zone and UTC?", "acceptedAnswer": {"@type": "Answer", "text": "UTC is the global reference time. A time zone is a local rule that says how far ahead of or behind UTC that place sets its clocks."}}, {"@type": "Question", "name": "Does a time zone change with daylight saving time?", "acceptedAnswer": {"@type": "Answer", "text": "The zone's name and region stay the same, but its offset changes for part of the year. For example, New York is UTC−5 in winter and UTC−4 in summer."}}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap">
+<link rel="stylesheet" href="/blog/blog.css?v=3">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
+<!-- ICONS START -->
+<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/icons/icon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2">
+<!-- ICONS END -->
+<link rel="stylesheet" href="/shell.css?v=2">
+</head>
+<body>
+<!-- SITE HEADER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<header class="hn-nav" id="hn-nav"><div class="hn-nav-in">
+  <a class="hn-logo" href="/" aria-label="TimezoneBudy home"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a>
+  <nav aria-label="Main navigation" style="height:100%;margin:0 auto"><ul class="hn-menu"><li><a href="/tools">Time Tools<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a href="/world-clock/">World Clock<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a></li><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/weather"><i class="ti ti-cloud" aria-hidden="true"></i>Weather forecast by city</a></li><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a class="cur" href="/blog/">Blog</a></li></ul></nav>
+  <div class="hn-ctl"><span id="utc-val">--:--:-- UTC</span>
+    <button type="button" id="hn-find" aria-label="Search for a city"><i class="ti ti-search"></i></button>
+    <button type="button" id="fmt-btn" onclick="toggle24h()" aria-label="Switch time format">24h</button>
+    <button type="button" id="theme-btn" onclick="toggleTheme()" aria-label="Switch light or dark theme">🌙</button>
+    <button type="button" class="hn-burger" id="hn-burger" aria-label="Open menu"><i class="ti ti-menu-2"></i></button></div>
+</div></header>
+<dialog class="hn-drawer" id="hn-drawer" aria-label="Menu"><div class="hn-dh"><a class="hn-logo" href="/"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a><button type="button" id="hn-dclose" aria-label="Close menu"><i class="ti ti-x"></i></button></div><nav aria-label="Mobile navigation"><ul class="hn-dl"><li><a href="/tools">Time Tools</a><ul><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a href="/world-clock/">World Clock</a><ul><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather</a><ul><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a class="cur" href="/blog/">Blog</a></li></ul></nav></dialog>
+<!-- SITE HEADER END -->
+<div class="bl-progress" aria-hidden="true"><i></i></div>
+<main>
+<div class="bl-w bl-crumb bl-meta"><a href="/">Home</a> › <a href="/blog/">Blog</a> › Time zones</div>
+<div class="bl-w bl-grid">
+<aside class="bl-toc" aria-label="On this page"><b>ON THIS PAGE</b><a href="#sentence">A time zone in plain English</a><a href="#why">Why we need time zones</a><a href="#how">How time zones work: the 15° idea</a><a href="#messy">Why the real map is messier</a><a href="#live">Time zones around the world, live</a><a href="#terms">Zone, offset and abbreviation: what&#x27;s the difference?</a><a href="#dst">Where daylight saving fits in</a><a href="#find">How to find the time zone for any place</a><a href="#faq">FAQ</a><div class="bl-toc-bar"><i></i></div></aside>
+<article class="bl-art">
+<span class="bl-tag">Time zones</span>
+<h1>What Is a Time Zone? A Simple Guide to How Time Zones Work</h1>
+<p class="bl-dek">Why noon isn't at the same moment everywhere, how the world agreed to share clocks, and why the real map is far messier than 24 neat slices.</p>
+<div class="bl-byline"><span>Updated <time datetime="2026-12-31">31 Dec 2026</time> · 6 min read</span><button class="bl-sharebtn" type="button" data-sharebtn aria-label="Share this article"><i class="ti ti-share"></i> <span>Share</span></button></div>
+<details class="bl-mtoc"><summary>On this page (9)</summary><a href="#sentence">A time zone in plain English</a><a href="#why">Why we need time zones</a><a href="#how">How time zones work: the 15° idea</a><a href="#messy">Why the real map is messier</a><a href="#live">Time zones around the world, live</a><a href="#terms">Zone, offset and abbreviation: what&#x27;s the difference?</a><a href="#dst">Where daylight saving fits in</a><a href="#find">How to find the time zone for any place</a><a href="#faq">FAQ</a></details>
+<div class="bl-take"><b>Key takeaways</b><ul><li>A time zone is a region that keeps the same standard time, set as an offset from UTC.</li><li>In theory there are 24 zones, one per 15° of longitude. In practice there are around 38, because borders, politics and half-hour offsets bend the map.</li><li>Offsets run from UTC−12 to UTC+14, a 26-hour spread.</li><li>Daylight saving shifts the offset for part of the year without changing the zone itself.</li></ul></div>
+<div class="bl-hero"><img src="/blog/img/what-is-a-time-zone.png" alt="What Is a Time Zone? A Simple Guide to How Time Zones Work" width="1200" height="630" fetchpriority="high"></div>
+<div class="bl-body">
+
+<div class="bl-answer"><p><b>Quick answer:</b> A time zone is a region of the world that uses the same standard time. Each zone is defined as an offset from UTC (Coordinated Universal Time), such as UTC−5 for New York or UTC+5:30 for India. Time zones exist so that noon is roughly when the Sun is overhead wherever you are, while everyone inside the zone still shares one clock.</p></div>
+
+
+<h2 id="sentence">A time zone in plain English</h2>
+<p>Imagine the Sun reaching its highest point over Mumbai. At that moment it's early morning in London and the middle of the night in Los Angeles. If every city used true "Sun time", every town would have its own clock. Time zones are the compromise: large regions agree to use one shared time, and each region's clock is set a whole number of hours (usually) away from a global reference, <a href="/blog/what-is-utc/">UTC</a>.</p>
+<p>So when someone says "I'm on Eastern Time", they mean: set my clock five hours behind UTC in winter and four hours behind in summer. Everything else follows from that one rule.</p>
+
+<h2 id="why">Why we need time zones</h2>
+<p>Before the railways, every town set its clocks by its own local noon. That was fine when travel was slow. Once trains made it possible to cross several towns in an afternoon, timetables became a nightmare, because the same station could show a different time to the next one down the line.</p>
+<p>In North America, railways solved it in 1883 by switching to a handful of standard zones, and the idea spread worldwide in the following decades. The goal was never perfection. It was to make timetables, telegraph messages and, later, phone calls and video meetings work without everyone doing sums.</p>
+
+<h2 id="how">How time zones work: the 15° idea</h2>
+<p>The Earth turns through 360° of longitude in 24 hours. Divide one by the other and you get <b>15° per hour</b>. That's the whole logic behind the classic picture of the world divided into 24 vertical slices:</p>
+<ul>
+<li>The slice centred on the Greenwich meridian (0°) is UTC+0.</li>
+<li>Every 15° <b>east</b>, the clock is one hour <b>ahead</b>.</li>
+<li>Every 15° <b>west</b>, the clock is one hour <b>behind</b>.</li>
+</ul>
+<p>That's why the rule of thumb "east is ahead, west is behind" works. If you want the arithmetic, our <a href="/blog/how-to-convert-time-zones/">time zone conversion guide</a> shows how to turn those offsets into a time in another city.</p>
+
+<h2 id="messy">Why the real map is messier</h2>
+<p>If time zones followed longitude exactly, the map would be 24 tidy stripes. It isn't, because governments draw zones to suit people, not mathematics. A few ways reality differs:</p>
+<ul>
+<li><b>Borders win.</b> Zone lines bend around countries, provinces and even counties so that neighbouring towns and trade partners share a clock.</li>
+<li><b>Some countries choose one zone for a huge area.</b> China spans an area that would cover roughly five zones on a pure longitude map, but uses a single time, UTC+8, countrywide.</li>
+<li><b>Some places choose odd offsets.</b> India is UTC+5:30, Nepal UTC+5:45, Iran UTC+3:30, Newfoundland (Canada) UTC−3:30 in winter, and the Chatham Islands (New Zealand) UTC+12:45.</li>
+<li><b>Other countries use many.</b> Russia has 11 time zones. France has the most of any country when you include overseas territories, and the United States spans several, from Eastern to Hawaii-Aleutian time.</li>
+</ul>
+<p>The result is about <b>38 different UTC offsets</b> in use, depending on how you count, ranging from UTC−12 to UTC+14. That is a 26-hour spread, which is why the calendar date is always different somewhere, and for about two hours each day, three different dates are in use at once. We unpack that in <a href="/blog/international-date-line-explained/">the International Date Line guide</a>.</p>
+
+<h2 id="live">Time zones around the world, live</h2>
+<p>This table reads your device's clock, so the offsets always reflect today's date, daylight saving included.</p>
+<div class="bl-tbl"><table>
+<thead><tr><th>Place</th><th>Usual zone name</th><th>Offset from UTC right now</th></tr></thead>
+<tbody>
+<tr><td>Honolulu</td><td>Hawaii-Aleutian Time</td><td data-diff="UTC|Pacific/Honolulu"></td></tr>
+<tr><td>New York</td><td>Eastern Time</td><td data-diff="UTC|America/New_York"></td></tr>
+<tr><td>London</td><td>GMT / British Summer Time</td><td data-diff="UTC|Europe/London"></td></tr>
+<tr><td>Dubai</td><td>Gulf Standard Time</td><td data-diff="UTC|Asia/Dubai"></td></tr>
+<tr><td>Mumbai</td><td>India Standard Time</td><td data-diff="UTC|Asia/Kolkata"></td></tr>
+<tr><td>Kathmandu</td><td>Nepal Time</td><td data-diff="UTC|Asia/Kathmandu"></td></tr>
+<tr><td>Beijing</td><td>China Standard Time</td><td data-diff="UTC|Asia/Shanghai"></td></tr>
+<tr><td>Sydney</td><td>Australian Eastern Time</td><td data-diff="UTC|Australia/Sydney"></td></tr>
+<tr><td>Auckland</td><td>New Zealand Time</td><td data-diff="UTC|Pacific/Auckland"></td></tr>
+<tr><td>Kiritimati (Kiribati)</td><td>Line Islands Time</td><td data-diff="UTC|Pacific/Kiritimati"></td></tr>
+</tbody></table></div>
+<div class="bl-tool"><div><b>Explore every zone on the map</b><div class="bl-live" data-zones="America/New_York|New York,Europe/London|London,Asia/Kolkata|Mumbai,Asia/Tokyo|Tokyo,Australia/Sydney|Sydney"></div><span class="bl-meta">Live local times</span></div><a class="bl-btn" href="/world-time-map">Open World Time Map →</a></div>
+
+<h2 id="terms">Zone, offset and abbreviation: what's the difference?</h2>
+<p>People use these words interchangeably, but they mean different things, and mixing them up is a classic source of scheduling errors.</p>
+<div class="bl-tbl"><table>
+<thead><tr><th>Term</th><th>Example</th><th>What it tells you</th></tr></thead>
+<tbody>
+<tr><td><b>Time zone name</b></td><td>Eastern Time</td><td>The region and its rules, including daylight saving</td></tr>
+<tr><td><b>Abbreviation</b></td><td>EST, EDT</td><td>Winter or summer version. Some, like IST or CST, are ambiguous</td></tr>
+<tr><td><b>UTC offset</b></td><td>UTC−5 / UTC−4</td><td>The exact distance from UTC at one moment</td></tr>
+<tr><td><b>Region ID</b></td><td>America/New_York</td><td>What software uses so daylight saving history is correct</td></tr>
+</tbody></table></div>
+<p>Offsets are the least ambiguous, which is why they're best for international scheduling. Abbreviations are handy but risky. Our guide to <a href="/blog/pst-to-est-time-zone-conversions/">PST, EST, CST, GMT and IST</a> explains the ones people most often mix up.</p>
+
+<h2 id="dst">Where daylight saving fits in</h2>
+<p>A time zone and daylight saving time aren't the same thing. Daylight saving temporarily shifts a zone's offset by one hour, usually forward in spring and back in autumn. New York remains in the Eastern Time zone all year, but its offset flips between UTC−5 and UTC−4.</p>
+<p>Not everywhere does this, and regions that do change on different dates, which creates short periods where the gap between two cities is different from usual. Dates for the coming year are in our <a href="/blog/daylight-saving-time-clock-change-dates/">clock change guide</a>, and how that affects pairs of cities is in the <a href="/blog/time-difference-between-major-cities/">time difference table</a>.</p>
+
+<h2 id="find">How to find the time zone for any place</h2>
+<ol>
+<li><b>Search the city</b> on the <a href="/world-clock/">World Clock</a> to see its local time and offset immediately.</li>
+<li><b>Use the map</b> on the <a href="/world-time-map">World Time Map</a> to see which zone a place sits in and where it's day or night right now.</li>
+<li><b>Compare two places</b> with the <a href="/time-difference-calculator">Time Difference Calculator</a> to get the exact gap, daylight saving included.</li>
+<li><b>Check your own device.</b> Your phone and computer settings show the zone you're set to, which matters if "my meeting is at the wrong time" is a recurring problem.</li>
+</ol>
+<div class="bl-tip">💡 <b>Tip:</b> when you're unsure, write the time with a UTC offset, e.g. "10:00 (UTC−5)". An offset can only mean one thing, while an abbreviation like CST can mean three.</div>
+
+
+<h2 id="faq">Frequently asked questions</h2>
+<div class="bl-faq"><details><summary>What is a time zone in simple terms?</summary><p>A time zone is a region that shares one standard time. Its clock is set a certain number of hours (and sometimes minutes) ahead of or behind UTC.</p></details><details><summary>How many time zones are there in the world?</summary><p>In theory there are 24, one for each 15 degrees of longitude. In practice there are about 38 different UTC offsets in use, depending on how you count, because of half-hour and 45-minute offsets and political borders.</p></details><details><summary>Why do some time zones differ by 30 or 45 minutes?</summary><p>Countries sometimes choose an offset that sits between two whole-hour zones to better match local solar time or to unify the country. India (UTC+5:30), Nepal (UTC+5:45) and the Chatham Islands (UTC+12:45) are examples.</p></details><details><summary>Why don&#x27;t time zones follow straight lines?</summary><p>Because zone boundaries are set by governments, not by longitude alone. Lines bend around country and regional borders so that communities and businesses share the same time.</p></details><details><summary>What is the difference between a time zone and UTC?</summary><p>UTC is the global reference time. A time zone is a local rule that says how far ahead of or behind UTC that place sets its clocks.</p></details><details><summary>Does a time zone change with daylight saving time?</summary><p>The zone's name and region stay the same, but its offset changes for part of the year. For example, New York is UTC−5 in winter and UTC−4 in summer.</p></details></div>
+</div>
+<div class="bl-tags"><span class="bl-chip">#time-zones</span><span class="bl-chip">#utc-offset</span><span class="bl-chip">#time-basics</span></div>
+<section class="bl-sharecard" aria-label="Share this article"><b>Explaining time zones to a friend or colleague? Share this guide</b><div class="bl-icons" role="group" aria-label="Share this page"><a data-sh="whatsapp" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><i class="ti ti-brand-whatsapp"></i></a><a data-sh="x" target="_blank" rel="noopener" aria-label="Share on X"><i class="ti ti-brand-x"></i></a><a data-sh="facebook" target="_blank" rel="noopener" aria-label="Share on Facebook"><i class="ti ti-brand-facebook"></i></a><a data-sh="linkedin" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><i class="ti ti-brand-linkedin"></i></a><a data-sh="reddit" target="_blank" rel="noopener" aria-label="Share on Reddit"><i class="ti ti-brand-reddit"></i></a><a data-sh="telegram" target="_blank" rel="noopener" aria-label="Share on Telegram"><i class="ti ti-brand-telegram"></i></a><a data-sh="email" aria-label="Share by email"><i class="ti ti-mail"></i></a><button type="button" data-native hidden aria-label="More sharing options"><i class="ti ti-share"></i></button><button type="button" data-copy><i class="ti ti-link"></i><span>Copy link</span></button></div></section>
+</article>
+<aside class="bl-side"><div class="bl-tools"><b>TOOLS FOR THIS TOPIC</b><a href="/world-time-map">🗺 World Time Map</a><a href="/world-clock/">🕒 World Clock</a><a href="/time-difference-calculator">⇄ Time Difference</a></div></aside>
+</div>
+<section class="bl-more"><div class="bl-w"><h2>Keep reading</h2><div class="bl-cards"><a class="bl-card " href="/blog/what-is-utc/" data-cat="time-basics"><div class="bl-img"><img src="/blog/img/what-is-utc.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Time basics</span><h3>What Is UTC? Coordinated Universal Time Explained (and How It&#x27;s Calculated)</h3><span class="bl-meta">7 min read · 31 Dec 2026</span></div></a><a class="bl-card " href="/blog/how-to-convert-time-zones/" data-cat="time-zones"><div class="bl-img"><img src="/blog/img/how-to-convert-time-zones.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Time zones</span><h3>How to Convert Time Zones (and Never Get the Date Wrong)</h3><span class="bl-meta">5 min read · 26 Nov 2026</span></div></a><a class="bl-card " href="/blog/international-date-line-explained/" data-cat="time-zones"><div class="bl-img"><img src="/blog/img/international-date-line-explained.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Time zones</span><h3>The International Date Line Explained: Where the Calendar Date Changes</h3><span class="bl-meta">6 min read · 31 Dec 2026</span></div></a></div></div></section>
+</main>
+<div class="bl-sticky"><span>🗺 See every zone on the map</span><a class="bl-btn" href="/world-time-map">Open tool</a><button class="bl-sharebtn" type="button" data-sharebtn aria-label="Share" style="margin:0"><i class="ti ti-share"></i></button></div>
+<!-- SITE FOOTER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<footer class="hn-foot"><div class="hn-wrap">
+  <div class="hn-fg"><div><a class="hn-logo" href="/"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a><p>Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p></div><div><h4>Time Tools</h4><a href="/world-clock/">World Clock</a><a href="/time-difference-calculator">Time Difference</a><a href="/converter">Timezone Converter</a><a href="/converter#meeting">Meeting Planner</a><a href="/tools#countdown">Countdown Timer</a><a href="/tools#stopwatch">Stopwatch</a><a href="/tools#datecalc">Date Calculator</a><a href="/tools">Time Tools</a></div><div><h4>Resources</h4><a href="/holiday/">Holiday Calendar</a><a href="/events/">Events</a><a href="/weather">Weather</a><a href="/sunmoon">Sun &amp; Moon</a><a href="/world-time-map">World Time Map</a><a href="/location/">Location Time</a><a href="/blog/">Blog</a></div><div><h4>Locations</h4><a href="/location/">Browse All Countries</a><a href="/location/india/">India</a><a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a><a href="/location/china/">China</a><a href="/location/japan/">Japan</a></div><div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
+  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/privacy-policy#cookies" data-cookie-settings>Cookie settings</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC94D" d="M0 14C240 6 420 40 700 50S1180 30 1440 2V64H0Z"/><path fill="#1769E8" d="M0 34C300 20 520 62 800 58S1240 42 1440 22V64H0Z"/></svg>
+</footer>
+<!-- SITE FOOTER END -->
+<script src="/nav.js?v=5" defer></script>
+<script src="/blog/blog.js?v=2" defer></script>
+</body>
+</html>

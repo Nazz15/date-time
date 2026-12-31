@@ -167,3 +167,27 @@ img{max-width:100%;height:auto;display:block}
   .bl-feat .bl-btn{text-align:center}
   .bl-picks{display:none}
 }
+
+
+/* share (same look and behaviour as the event pages) */
+.bl-sharebtn{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid #D5D9E0;border-radius:8px;padding:5px 10px;font-size:13px;color:#3A4452;cursor:pointer;font-family:inherit}
+.bl-sharebtn:hover{background:#fff}
+.bl-sharebtn i{font-size:15px}
+.bl-sharebtn.ok{color:#16A34A;border-color:#16A34A}
+.bl-sharecard{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;background:linear-gradient(90deg,#0D2240,#1A3A72);border-radius:14px;padding:16px 18px;color:#fff}
+.bl-sharecard b{font-size:16px;line-height:1.35}
+.bl-icons{display:flex;gap:8px;flex-wrap:wrap}
+.bl-icons a,.bl-icons button{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:#fff;font-size:19px;cursor:pointer;padding:0;text-decoration:none;font-family:inherit;transition:background .15s,border-color .15s}
+.bl-icons a:hover,.bl-icons button:hover{border-color:transparent}
+.bl-icons [hidden]{display:none}
+.bl-icons [data-sh=whatsapp]:hover{background:#25D366}.bl-icons [data-sh=x]:hover{background:#000}.bl-icons [data-sh=facebook]:hover{background:#1877F2}
+.bl-icons [data-sh=linkedin]:hover{background:#0A66C2}.bl-icons [data-sh=reddit]:hover{background:#FF4500}.bl-icons [data-sh=telegram]:hover{background:#229ED9}
+.bl-icons [data-sh=email]:hover,.bl-icons [data-native]:hover{background:#1E5EFF}
+.bl-icons button[data-copy]{width:auto;border-radius:999px;padding:0 14px;font-size:13px;font-weight:600;gap:6px}
+.bl-icons button[data-copy] i{font-size:16px}
+.bl-icons button[data-copy]:hover{background:#1E5EFF}
+@media (max-width:820px){
+  .bl-sharecard{flex-direction:column;align-items:flex-start}
+  .bl-sticky .bl-sharebtn{padding:8px 11px}
+  .bl-sticky .bl-sharebtn i{font-size:17px}
+}

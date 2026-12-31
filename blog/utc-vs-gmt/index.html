@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+(function() {
+  var saved = localStorage.getItem('wc_theme');
+  var isDark = saved === 'dark' ||
+    (!saved && matchMedia('(prefers-color-scheme:dark)').matches);
+  document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- ANALYTICS START (shared: edit in index.html, then run sync_header_footer.py) -->
+<script>
+(function(w,d){
+  if(!/^(www\.)?timezonebudy\.com$/.test(location.hostname))return; /* live site only */
+  w.dataLayer=w.dataLayer||[];
+  w.gtag=function(c,n,p){ /* the site's own track() events go to Tag Manager as tzb_event */
+    if(c==='event'){w.dataLayer.push({tzb:null});w.dataLayer.push({event:'tzb_event',tzb:Object.assign({},p,{name:n})});}
+    else w.dataLayer.push(arguments);
+  };
+  var tz='',c=null;
+  try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  try{c=JSON.parse(localStorage.getItem('tzb_consent'));}catch(e){}
+  if(!c||Date.now()-c.t>15552e6)c=null; /* ask again after 6 months */
+  var eu=/^(Europe\/|Arctic\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Nicosia|Famagusta))/.test(tz);
+  function s(a,r){var o={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:a};if(r)o.region=r;return o;}
+  gtag('consent','default',s(eu?'denied':'granted'));
+  gtag('consent','default',s('denied','AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ')));
+  if(c)gtag('consent','update',{analytics_storage:c.v});
+  w.__tzbAsk=eu&&!c;
+  w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+  var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-T4R8JZWN';d.head.appendChild(j);
+  j=d.createElement('script');j.defer=true;j.src='/consent.js?v=1';d.head.appendChild(j);
+})(window,document);
+</script>
+<!-- ANALYTICS END -->
+<title>UTC vs GMT: What&#x27;s the Difference? | TimezoneBuddy</title>
+<meta name="description" content="UTC and GMT show the same time but are not the same thing. See the real difference, why the UK isn&#x27;t on GMT all year, and which to use in invites and code.">
+<link rel="canonical" href="https://timezonebudy.com/blog/utc-vs-gmt/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="TimezoneBuddy">
+<meta property="og:title" content="UTC vs GMT: What&#x27;s the Difference? | TimezoneBuddy">
+<meta property="og:description" content="UTC and GMT show the same time but are not the same thing. See the real difference, why the UK isn&#x27;t on GMT all year, and which to use in invites and code.">
+<meta property="og:url" content="https://timezonebudy.com/blog/utc-vs-gmt/">
+<meta property="og:image" content="https://timezonebudy.com/blog/img/utc-vs-gmt.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-31">
+<link rel="preload" as="image" href="/blog/img/utc-vs-gmt.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "UTC vs GMT: What's the Difference (and Which Should You Use)?", "description": "UTC and GMT show the same time but are not the same thing. See the real difference, why the UK isn't on GMT all year, and which to use in invites and code.", "image": "https://timezonebudy.com/blog/img/utc-vs-gmt.png", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "mainEntityOfPage": "https://timezonebudy.com/blog/utc-vs-gmt/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "TimezoneBuddy", "url": "https://timezonebudy.com"}, "articleSection": "Time basics", "keywords": "utc vs gmt, difference between utc and gmt, is utc the same as gmt, gmt or utc, british summer time, greenwich mean time"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://timezonebudy.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://timezonebudy.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "UTC vs GMT: What's the Difference (and Which Should You Use)?", "item": "https://timezonebudy.com/blog/utc-vs-gmt/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is GMT the same as UTC?", "acceptedAnswer": {"@type": "Answer", "text": "For everyday purposes, yes: both show the same clock time and both are zero offset. Technically GMT is a time zone based on the Sun at Greenwich, while UTC is a time standard kept by atomic clocks. The two stay within a second of each other."}}, {"@type": "Question", "name": "Is the UK on GMT or UTC?", "acceptedAnswer": {"@type": "Answer", "text": "The UK uses GMT in winter and British Summer Time (UTC+1) in summer. GMT and UTC match, so in winter London time equals UTC. In summer London is one hour ahead of UTC."}}, {"@type": "Question", "name": "Which is more accurate, UTC or GMT?", "acceptedAnswer": {"@type": "Answer", "text": "UTC is more precisely defined because it is built from atomic clocks. GMT is no longer defined as exactly as UTC, which is why scientific and technical work uses UTC."}}, {"@type": "Question", "name": "Why do people still say GMT?", "acceptedAnswer": {"@type": "Answer", "text": "It is a familiar, historic name, it is still the UK's winter time, and some countries use it as their local time all year. In everyday conversation it works fine; for technical work, UTC is the better label."}}, {"@type": "Question", "name": "What is the difference between GMT and BST?", "acceptedAnswer": {"@type": "Answer", "text": "GMT is UTC+0 and is used in the UK from late October to late March. BST, British Summer Time, is UTC+1 and is used from late March to late October."}}, {"@type": "Question", "name": "Does GMT change with daylight saving time?", "acceptedAnswer": {"@type": "Answer", "text": "GMT itself never changes. Countries that observe daylight saving, such as the UK, simply switch to a different zone (BST) for the summer months."}}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap">
+<link rel="stylesheet" href="/blog/blog.css?v=3">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
+<!-- ICONS START -->
+<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/icons/icon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2">
+<!-- ICONS END -->
+<link rel="stylesheet" href="/shell.css?v=2">
+</head>
+<body>
+<!-- SITE HEADER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<header class="hn-nav" id="hn-nav"><div class="hn-nav-in">
+  <a class="hn-logo" href="/" aria-label="TimezoneBudy home"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a>
+  <nav aria-label="Main navigation" style="height:100%;margin:0 auto"><ul class="hn-menu"><li><a href="/tools">Time Tools<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a href="/world-clock/">World Clock<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/world-clock/"><i class="ti ti-clock" aria-hidden="true"></i>World Clock</a></li><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather<i class="ti ti-chevron-down" aria-hidden="true"></i></a><ul class="hn-sub"><li><a href="/weather"><i class="ti ti-cloud" aria-hidden="true"></i>Weather forecast by city</a></li><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a class="cur" href="/blog/">Blog</a></li></ul></nav>
+  <div class="hn-ctl"><span id="utc-val">--:--:-- UTC</span>
+    <button type="button" id="hn-find" aria-label="Search for a city"><i class="ti ti-search"></i></button>
+    <button type="button" id="fmt-btn" onclick="toggle24h()" aria-label="Switch time format">24h</button>
+    <button type="button" id="theme-btn" onclick="toggleTheme()" aria-label="Switch light or dark theme">🌙</button>
+    <button type="button" class="hn-burger" id="hn-burger" aria-label="Open menu"><i class="ti ti-menu-2"></i></button></div>
+</div></header>
+<dialog class="hn-drawer" id="hn-drawer" aria-label="Menu"><div class="hn-dh"><a class="hn-logo" href="/"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a><button type="button" id="hn-dclose" aria-label="Close menu"><i class="ti ti-x"></i></button></div><nav aria-label="Mobile navigation"><ul class="hn-dl"><li><a href="/tools">Time Tools</a><ul><li><a href="/time-difference-calculator"><i class="ti ti-arrows-left-right" aria-hidden="true"></i>Time Difference Calculator</a></li><li><a href="/converter"><i class="ti ti-arrows-exchange" aria-hidden="true"></i>Time Zone Converter</a></li><li><a href="/converter#meeting"><i class="ti ti-calendar-event" aria-hidden="true"></i>Meeting Planner</a></li><li><a href="/world-time-map"><i class="ti ti-map" aria-hidden="true"></i>World Time Map</a></li><li><a href="/tools#countdown"><i class="ti ti-hourglass" aria-hidden="true"></i>Countdown Timer</a></li><li><a href="/tools#stopwatch"><i class="ti ti-clock-play" aria-hidden="true"></i>Stopwatch</a></li><li><a href="/tools#datecalc"><i class="ti ti-calendar-plus" aria-hidden="true"></i>Date Calculator</a></li></ul></li><li><a href="/world-clock/">World Clock</a><ul><li><a href="/location/"><i class="ti ti-map-pin" aria-hidden="true"></i>All countries and cities</a></li><li><a href="/location/united-states/"><span class="fi fi-us" aria-hidden="true"></span>Time in United States</a></li><li><a href="/location/united-kingdom/"><span class="fi fi-gb" aria-hidden="true"></span>Time in United Kingdom</a></li><li><a href="/location/india/"><span class="fi fi-in" aria-hidden="true"></span>Time in India</a></li><li><a href="/location/australia/"><span class="fi fi-au" aria-hidden="true"></span>Time in Australia</a></li></ul></li><li><a href="/sunmoon">Sun &amp; Moon</a></li><li><a href="/weather">Weather</a><ul><li><a href="/weather/all/"><i class="ti ti-temperature" aria-hidden="true"></i>Weather in all cities</a></li></ul></li><li><a href="/holiday/">Holidays</a></li><li><a href="/events/">Events</a></li><li><a class="cur" href="/blog/">Blog</a></li></ul></nav></dialog>
+<!-- SITE HEADER END -->
+<div class="bl-progress" aria-hidden="true"><i></i></div>
+<main>
+<div class="bl-w bl-crumb bl-meta"><a href="/">Home</a> › <a href="/blog/">Blog</a> › Time basics</div>
+<div class="bl-w bl-grid">
+<aside class="bl-toc" aria-label="On this page"><b>ON THIS PAGE</b><a href="#definitions">What GMT and UTC each actually are</a><a href="#glance">UTC vs GMT at a glance</a><a href="#history">How GMT became UTC</a><a href="#uk">Is UK time GMT all year?</a><a href="#countries">Who uses GMT as their everyday time</a><a href="#which">Which one should you use?</a><a href="#convert">Converting UTC and GMT to local time</a><a href="#gmtplus">The GMT+1 trap</a><a href="#faq">FAQ</a><div class="bl-toc-bar"><i></i></div></aside>
+<article class="bl-art">
+<span class="bl-tag">Time basics</span>
+<h1>UTC vs GMT: What&#x27;s the Difference (and Which Should You Use)?</h1>
+<p class="bl-dek">Same hour on the clock, different things underneath. Here's how GMT and UTC differ, why London isn't always on GMT, and which label belongs in your meeting invite.</p>
+<div class="bl-byline"><span>Updated <time datetime="2026-12-31">31 Dec 2026</time> · 5 min read</span><button class="bl-sharebtn" type="button" data-sharebtn aria-label="Share this article"><i class="ti ti-share"></i> <span>Share</span></button></div>
+<details class="bl-mtoc"><summary>On this page (9)</summary><a href="#definitions">What GMT and UTC each actually are</a><a href="#glance">UTC vs GMT at a glance</a><a href="#history">How GMT became UTC</a><a href="#uk">Is UK time GMT all year?</a><a href="#countries">Who uses GMT as their everyday time</a><a href="#which">Which one should you use?</a><a href="#convert">Converting UTC and GMT to local time</a><a href="#gmtplus">The GMT+1 trap</a><a href="#faq">FAQ</a></details>
+<div class="bl-take"><b>Key takeaways</b><ul><li>For everyday scheduling, UTC and GMT show the same time. Both are UTC+0.</li><li>UTC is a precise atomic-clock standard. GMT is an older time zone based on the Sun at Greenwich.</li><li>The UK is on GMT only in winter. In summer it is on British Summer Time (UTC+1).</li><li>Use UTC for anything technical or international. Use GMT only when you mean UK winter time.</li></ul></div>
+<div class="bl-hero"><img src="/blog/img/utc-vs-gmt.png" alt="UTC vs GMT: What&#x27;s the Difference (and Which Should You Use)?" width="1200" height="630" fetchpriority="high"></div>
+<div class="bl-body">
+
+<div class="bl-answer"><p><b>Quick answer:</b> UTC and GMT show the same clock time, but they are not the same thing. <b>GMT (Greenwich Mean Time)</b> is a time zone originally based on the Sun's position over Greenwich, London. <b>UTC (Coordinated Universal Time)</b> is a modern standard kept by atomic clocks. Both sit at zero offset, so for scheduling you can treat them as equal. The difference matters mostly in science, software and precision timing.</p></div>
+
+
+<h2 id="definitions">What GMT and UTC each actually are</h2>
+<h3>GMT: the Sun at Greenwich</h3>
+<p>Greenwich Mean Time is time measured from the Royal Observatory in Greenwich, London. "Mean" refers to the average solar day: the real Sun runs a little fast or slow through the year, so clockmakers averaged it out. When the world needed a common reference in the 1800s, Greenwich became the starting line for time, as our explainer on <a href="/blog/what-is-a-time-zone/">how time zones work</a> describes.</p>
+<h3>UTC: the atomic clocks</h3>
+<p>Coordinated Universal Time was created because atomic clocks measure time far more steadily than the Earth's rotation does. UTC ticks at the atomic rate and uses occasional leap seconds to stay close to the Sun. You can read how that works in <a href="/blog/what-is-utc/">What Is UTC?</a></p>
+<p>The two never drift far apart. Scientists keep UTC within 0.9 seconds of the Earth-rotation timescale that GMT descends from, which is why they show the same time on a normal clock.</p>
+
+<h2 id="glance">UTC vs GMT at a glance</h2>
+<div class="bl-tbl"><table>
+<thead><tr><th></th><th>UTC</th><th>GMT</th></tr></thead>
+<tbody>
+<tr><td><b>Stands for</b></td><td>Coordinated Universal Time</td><td>Greenwich Mean Time</td></tr>
+<tr><td><b>What it is</b></td><td>A time standard</td><td>A time zone</td></tr>
+<tr><td><b>Based on</b></td><td>Atomic clocks, adjusted with leap seconds</td><td>Mean solar time at Greenwich</td></tr>
+<tr><td><b>Offset</b></td><td>Zero, by definition</td><td>UTC+0</td></tr>
+<tr><td><b>Daylight saving</b></td><td>Never changes</td><td>Never changes, but the UK moves to BST in summer</td></tr>
+<tr><td><b>Used for</b></td><td>Aviation, computing, science, international schedules</td><td>UK winter time, some countries' local time, everyday language</td></tr>
+<tr><td><b>Precision</b></td><td>Defined to the nanosecond</td><td>Loosely defined today</td></tr>
+</tbody></table></div>
+
+<h2 id="history">How GMT became UTC</h2>
+<ul>
+<li><b>1675:</b> The Royal Observatory is founded at Greenwich to help sailors find longitude at sea.</li>
+<li><b>1884:</b> An international conference in Washington, D.C. picks the Greenwich meridian as the world's prime meridian.</li>
+<li><b>1925:</b> Astronomers stop counting the GMT day from noon and start it at midnight, matching civil time.</li>
+<li><b>1960s–1972:</b> Atomic clocks take over. UTC is introduced and, from 1972, uses leap seconds to stay in step with the Earth.</li>
+</ul>
+<p>After that, "GMT" slowly became a friendly name for a zone, while scientists and engineers moved to UTC. That's why you'll still hear radio presenters say "GMT" even though the number comes from an atomic clock.</p>
+
+<h2 id="uk">Is UK time GMT all year?</h2>
+<p>No, and this is the biggest source of confusion. The UK uses <b>GMT in winter</b> and <b>British Summer Time (BST, UTC+1)</b> in summer. Clocks go forward on the last Sunday of March and back on the last Sunday of October.</p>
+<p>So a Londoner who says "it's 3 PM GMT" in July is wrong by an hour: it would be 3 PM BST. A quick way to check is the live cell below. "Same time" means London is on GMT right now, "+1h" means it is on BST.</p>
+<div class="bl-tbl"><table>
+<thead><tr><th>London compared with UTC</th><th>Right now</th></tr></thead>
+<tbody><tr><td>Difference between London and UTC</td><td data-diff="UTC|Europe/London"></td></tr></tbody></table></div>
+<p>If you schedule with the UK, the full pattern of clock changes (and the weeks when the US and UK are out of sync) is in our <a href="/blog/daylight-saving-time-clock-change-dates/">clock change dates guide</a>. For city-by-city hour gaps, see the <a href="/blog/time-difference-between-major-cities/">time difference table</a> or the <a href="/location/united-kingdom/">UK time page</a>.</p>
+
+<h2 id="countries">Who uses GMT as their everyday time</h2>
+<p>Several countries sit on UTC+0 all year without changing clocks, and they commonly call their time GMT. Iceland, Ghana and Senegal are well-known examples. For them, "GMT" and "UTC" really are interchangeable in daily life.</p>
+<p>Portugal and Ireland are sneakier: in winter they match UTC, but both move forward in summer, so they behave like the UK.</p>
+
+<h2 id="which">Which one should you use?</h2>
+<div class="bl-tbl"><table>
+<thead><tr><th>Situation</th><th>Use</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Meeting invite or webinar across several countries</td><td>UTC, plus local times</td><td>Never changes with the seasons</td></tr>
+<tr><td>Software, databases, logs, APIs</td><td>UTC</td><td>Precise, no daylight saving surprises</td></tr>
+<tr><td>Flights, shipping, radio</td><td>UTC (Zulu)</td><td>Industry standard</td></tr>
+<tr><td>Describing UK time in winter</td><td>GMT</td><td>That's the local name for it</td></tr>
+<tr><td>Describing UK time in summer</td><td>BST (or "UK time")</td><td>GMT would be wrong by an hour</td></tr>
+</tbody></table></div>
+<div class="bl-tip">💡 <b>Tip:</b> if you're writing for a UK audience year-round, "UK time" or "London time" is safer than GMT, because it automatically means the right thing in both seasons.</div>
+
+<h2 id="convert">Converting UTC and GMT to local time</h2>
+<p>The method is identical, since both are zero offset. Take 15:00 UTC (or GMT):</p>
+<ul>
+<li>Mumbai (UTC+5:30): <b>8:30 PM</b>.</li>
+<li>New York in winter (UTC−5): <b>10:00 AM</b>. In summer (UTC−4) it's 11:00 AM.</li>
+<li>London in winter: <b>3:00 PM</b>. In summer it's <b>4:00 PM</b>, because London is on BST.</li>
+</ul>
+<p>The <a href="/converter">Time Zone Converter</a> handles those seasonal shifts for you, and our <a href="/blog/how-to-convert-time-zones/">conversion guide</a> shows the manual method with date traps to avoid.</p>
+<div class="bl-tool"><div><b>London vs UTC, live</b><div class="bl-live" data-zones="UTC|UTC,Europe/London|London,America/New_York|New York,Asia/Kolkata|Mumbai"></div><span class="bl-meta">Watch London move away from UTC in summer</span></div><a class="bl-btn" href="/time-difference-calculator">Open Time Difference →</a></div>
+
+<h2 id="gmtplus">The GMT+1 trap</h2>
+<p>One more thing worth knowing: labels such as "GMT+1" look harmless, but in some software they read the other way round. In the standard time zone database used by many systems, a zone called <code>Etc/GMT+1</code> is actually <b>one hour behind</b> UTC, not ahead. The sign is deliberately flipped for historical reasons.</p>
+<p>The practical lesson is to write offsets as <b>UTC+1</b> or <b>UTC−1</b> in human text, and to double-check the sign when you pick a zone from a dropdown. It's a small detail that has caused plenty of meetings to land an hour out, and our <a href="/blog/pst-to-est-time-zone-conversions/">abbreviation guide</a> covers the other labels that cause similar trouble.</p>
+
+
+<h2 id="faq">Frequently asked questions</h2>
+<div class="bl-faq"><details><summary>Is GMT the same as UTC?</summary><p>For everyday purposes, yes: both show the same clock time and both are zero offset. Technically GMT is a time zone based on the Sun at Greenwich, while UTC is a time standard kept by atomic clocks. The two stay within a second of each other.</p></details><details><summary>Is the UK on GMT or UTC?</summary><p>The UK uses GMT in winter and British Summer Time (UTC+1) in summer. GMT and UTC match, so in winter London time equals UTC. In summer London is one hour ahead of UTC.</p></details><details><summary>Which is more accurate, UTC or GMT?</summary><p>UTC is more precisely defined because it is built from atomic clocks. GMT is no longer defined as exactly as UTC, which is why scientific and technical work uses UTC.</p></details><details><summary>Why do people still say GMT?</summary><p>It is a familiar, historic name, it is still the UK's winter time, and some countries use it as their local time all year. In everyday conversation it works fine; for technical work, UTC is the better label.</p></details><details><summary>What is the difference between GMT and BST?</summary><p>GMT is UTC+0 and is used in the UK from late October to late March. BST, British Summer Time, is UTC+1 and is used from late March to late October.</p></details><details><summary>Does GMT change with daylight saving time?</summary><p>GMT itself never changes. Countries that observe daylight saving, such as the UK, simply switch to a different zone (BST) for the summer months.</p></details></div>
+</div>
+<div class="bl-tags"><span class="bl-chip">#utc</span><span class="bl-chip">#gmt</span><span class="bl-chip">#british-summer-time</span><span class="bl-chip">#time-basics</span></div>
+<section class="bl-sharecard" aria-label="Share this article"><b>Settle the UTC vs GMT debate in your team chat. Share this guide</b><div class="bl-icons" role="group" aria-label="Share this page"><a data-sh="whatsapp" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><i class="ti ti-brand-whatsapp"></i></a><a data-sh="x" target="_blank" rel="noopener" aria-label="Share on X"><i class="ti ti-brand-x"></i></a><a data-sh="facebook" target="_blank" rel="noopener" aria-label="Share on Facebook"><i class="ti ti-brand-facebook"></i></a><a data-sh="linkedin" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><i class="ti ti-brand-linkedin"></i></a><a data-sh="reddit" target="_blank" rel="noopener" aria-label="Share on Reddit"><i class="ti ti-brand-reddit"></i></a><a data-sh="telegram" target="_blank" rel="noopener" aria-label="Share on Telegram"><i class="ti ti-brand-telegram"></i></a><a data-sh="email" aria-label="Share by email"><i class="ti ti-mail"></i></a><button type="button" data-native hidden aria-label="More sharing options"><i class="ti ti-share"></i></button><button type="button" data-copy><i class="ti ti-link"></i><span>Copy link</span></button></div></section>
+</article>
+<aside class="bl-side"><div class="bl-tools"><b>TOOLS FOR THIS TOPIC</b><a href="/world-clock/">🕒 World Clock</a><a href="/time-difference-calculator">⇄ Time Difference</a><a href="/converter">⇄ Time Zone Converter</a></div></aside>
+</div>
+<section class="bl-more"><div class="bl-w"><h2>Keep reading</h2><div class="bl-cards"><a class="bl-card " href="/blog/what-is-utc/" data-cat="time-basics"><div class="bl-img"><img src="/blog/img/what-is-utc.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Time basics</span><h3>What Is UTC? Coordinated Universal Time Explained (and How It&#x27;s Calculated)</h3><span class="bl-meta">7 min read · 31 Dec 2026</span></div></a><a class="bl-card " href="/blog/daylight-saving-time-clock-change-dates/" data-cat="daylight-saving"><div class="bl-img"><img src="/blog/img/daylight-saving-time-clock-change-dates.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Daylight saving</span><h3>When Do the Clocks Change? Daylight Saving Time 2027 Dates</h3><span class="bl-meta">5 min read · 26 Nov 2026</span></div></a><a class="bl-card " href="/blog/time-difference-between-major-cities/" data-cat="time-zones"><div class="bl-img"><img src="/blog/img/time-difference-between-major-cities.png" alt="" width="1200" height="630" loading="lazy"></div><div class="b"><span class="bl-tag">Time zones</span><h3>Time Difference Between New York, London, Dubai, India and Other Major Cities</h3><span class="bl-meta">5 min read · 26 Nov 2026</span></div></a></div></div></section>
+</main>
+<div class="bl-sticky"><span>⇄ Convert UTC to your time</span><a class="bl-btn" href="/converter">Open tool</a><button class="bl-sharebtn" type="button" data-sharebtn aria-label="Share" style="margin:0"><i class="ti ti-share"></i></button></div>
+<!-- SITE FOOTER START (shared: edit in index.html, then run sync_header_footer.py) -->
+<footer class="hn-foot"><div class="hn-wrap">
+  <div class="hn-fg"><div><a class="hn-logo" href="/"><img src="/img/logo.webp" alt="TimezoneBudy" width="126" height="44"></a><p>Free world clock, timezone converter, weather, and travel time tools for 130+ cities worldwide.</p></div><div><h4>Time Tools</h4><a href="/world-clock/">World Clock</a><a href="/time-difference-calculator">Time Difference</a><a href="/converter">Timezone Converter</a><a href="/converter#meeting">Meeting Planner</a><a href="/tools#countdown">Countdown Timer</a><a href="/tools#stopwatch">Stopwatch</a><a href="/tools#datecalc">Date Calculator</a><a href="/tools">Time Tools</a></div><div><h4>Resources</h4><a href="/holiday/">Holiday Calendar</a><a href="/events/">Events</a><a href="/weather">Weather</a><a href="/sunmoon">Sun &amp; Moon</a><a href="/world-time-map">World Time Map</a><a href="/location/">Location Time</a><a href="/blog/">Blog</a></div><div><h4>Locations</h4><a href="/location/">Browse All Countries</a><a href="/location/india/">India</a><a href="/location/united-states/">United States</a><a href="/location/united-kingdom/">United Kingdom</a><a href="/location/china/">China</a><a href="/location/japan/">Japan</a></div><div><h4>Company</h4><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Service</a></div></div>
+  <div class="hn-fb"><span>© <span id="footer-year">2026</span> TimezoneBudy. All rights reserved.</span><div><a href="/privacy-policy">Privacy</a><a href="/privacy-policy#cookies" data-cookie-settings>Cookie settings</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div></div>
+  <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFC94D" d="M0 14C240 6 420 40 700 50S1180 30 1440 2V64H0Z"/><path fill="#1769E8" d="M0 34C300 20 520 62 800 58S1240 42 1440 22V64H0Z"/></svg>
+</footer>
+<!-- SITE FOOTER END -->
+<script src="/nav.js?v=5" defer></script>
+<script src="/blog/blog.js?v=2" defer></script>
+</body>
+</html>

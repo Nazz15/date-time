@@ -49,6 +49,32 @@
     else if(navigator.clipboard)navigator.clipboard.writeText(d.url).then(function(){b.textContent='Link copied ✓'});
   })});
 
+
+  // share: icon row + native share, same behaviour as the event pages
+  var can=$('link[rel=canonical]'),shareUrl=can?can.href:location.href.split('#')[0],shareTxt=document.title.replace(/ \| .*$/,'');
+  var SH={whatsapp:'https://wa.me/?text='+encodeURIComponent(shareTxt+' '+shareUrl),
+    x:'https://twitter.com/intent/tweet?text='+encodeURIComponent(shareTxt)+'&url='+encodeURIComponent(shareUrl),
+    facebook:'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(shareUrl),
+    linkedin:'https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(shareUrl),
+    reddit:'https://www.reddit.com/submit?url='+encodeURIComponent(shareUrl)+'&title='+encodeURIComponent(shareTxt),
+    telegram:'https://t.me/share/url?url='+encodeURIComponent(shareUrl)+'&text='+encodeURIComponent(shareTxt),
+    email:'mailto:?subject='+encodeURIComponent(shareTxt)+'&body='+encodeURIComponent(shareUrl)};
+  $$('.bl-icons a[data-sh]').forEach(function(a){a.href=SH[a.dataset.sh]});
+  function copyLink(b,lbl){
+    var done=function(){
+      if(lbl){var o=lbl.textContent;lbl.textContent='Copied';setTimeout(function(){lbl.textContent=o},1800)}
+      else{var al=b.getAttribute('aria-label');b.classList.add('ok');b.setAttribute('aria-label','Link copied');setTimeout(function(){b.classList.remove('ok');b.setAttribute('aria-label',al)},1800)}
+    };
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(shareUrl).then(done,function(){prompt('Copy this link',shareUrl)});
+    else prompt('Copy this link',shareUrl);
+  }
+  $$('.bl-icons [data-copy]').forEach(function(b){b.addEventListener('click',function(){copyLink(b,$('span',b))})});
+  if(navigator.share)$$('.bl-icons [data-native]').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){navigator.share({title:shareTxt,url:shareUrl}).catch(function(){})})});
+  $$('[data-sharebtn]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share)navigator.share({title:shareTxt,url:shareUrl}).catch(function(){});
+    else copyLink(b,$('span',b));
+  })});
+
   // hub: filter chips + search
   var cards=$$('[data-cat]'),chips=$$('.bl-chips .bl-chip'),q=$('.bl-search'),empty=$('.bl-empty'),cat='all';
   function filter(){
