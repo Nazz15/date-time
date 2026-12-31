@@ -147,3 +147,221 @@ p Kalighat Kali Temple | Kalighat | Hindu temple | | One of the most important S
 q When is the best time to see Durga Puja in Kolkata? | The main days run from Shashthi to Dashami, usually in late September or October. Thousands of themed pandals open across the city and streets stay busy until dawn. UNESCO listed the festival as intangible heritage in 2021. Dates follow the lunar calendar, so check each year.
 q Why does the sun set so early in Kolkata? | All of India shares one time zone, set by a meridian that passes near Mirzapur, well west of Kolkata. Because the city lies further east, its sun rises and sets earlier by the clock than in Delhi or Mumbai. In early December sunset comes before 5 PM.
 q Does Kolkata still have trams? | Kolkata is the last Indian city with trams, a network dating from 1873. The service has shrunk sharply and the state has moved to limit it to a short heritage stretch, so check which route is running before you plan a ride.
+
+@jaipur
+region: Rajasthan
+code: RJ
+lang: Hindi, Rajasthani and English
+intro: Rajasthan's capital was laid out on a grid in 1727 and painted pink in 1876. Hill forts, palaces and craft bazaars make it one of India's most popular city breaks.
+months: BBBFHHRRFBBB
+best: October to March
+why: Days are sunny and mild, and evenings can be cold in December and January.
+hot: May and June
+cold: January
+wet: July and August, in short monsoon bursts
+air: Jaipur International Airport (JAI)
+move: The old city is compact enough to walk. Jaipur Metro is limited, so most visitors use autos, app cabs or a driver for the forts.
+stay: C-Scheme, Bani Park, MI Road, the Pink City and Amer
+eat: Dal baati churma, laal maas, pyaaz kachori, ghevar and lassi
+p Hawa Mahal | Pink City | Palace | | The Palace of Winds is a five-storey pink façade with 953 small windows, built in 1799 so royal women could watch the street unseen. The café terraces opposite have the best view.
+p Amber Fort | Amer | UNESCO site | | A honey-coloured hill fort above Maota Lake, about 11 km from the centre. Its mirrored Sheesh Mahal is the highlight. Arrive at opening time to beat the heat and the tour groups.
+p City Palace | Pink City | Royal palace | City Palace, Jaipur | The former royal family still lives in part of this palace, while its courtyards and textile and weapon galleries are open to visitors. Look for the four painted gates of Pritam Niwas Chowk.
+p Jantar Mantar | Pink City | UNESCO site | Jantar Mantar, Jaipur | Jai Singh II built this open-air observatory in the early 18th century. Its giant sundial, one of the largest in the world, still tells Jaipur's local solar time.
+p Nahargarh Fort | Aravalli Hills | Fort | | Perched on the ridge above the city, this 1734 fort is the place to be at sunset, when the whole of Jaipur spreads out below you.
+p Albert Hall Museum | Ram Niwas Garden | Museum | | Rajasthan's oldest museum fills an ornate Indo-Saracenic building opened in 1887. Come for the carpets, armour and miniatures, and see it lit up after dark.
+q Why is Jaipur called the Pink City? | The old city was painted terracotta pink in 1876 to welcome the Prince of Wales, as the colour stood for hospitality. Buildings inside the old walls still have to keep the colour. The walled city became a UNESCO World Heritage Site in 2019.
+q Why does the Jaipur sundial show a different time from my watch? | The Jantar Mantar sundial shows local solar time, while your watch shows Indian Standard Time, which is set for 82.5° east. Jaipur lies further west, so the sun runs roughly half an hour behind the clock, and the gap shifts a little through the year.
+q How many days should I spend in Jaipur? | Two full days suit most people. Use the first for Hawa Mahal, City Palace and Jantar Mantar, which are close together, and the second for Amber Fort in the morning and Nahargarh at sunset. A third day leaves time for the bazaars.
+
+@agra
+region: Uttar Pradesh
+code: UP
+lang: Hindi, Urdu and English
+intro: Agra was a Mughal capital and is home to the Taj Mahal. Its fort, garden tombs and the ghost city of Fatehpur Sikri nearby reward more than a quick day trip.
+months: BBBFHHRRFBBB
+best: October to March
+why: Days are mild, though fog from mid-December to January can hide the Taj Mahal at sunrise.
+hot: May and June
+cold: January
+wet: July and August
+air: Agra Airport (AGR) has limited flights, so the nearest major airport is Delhi (DEL), about four hours away by road
+move: Trains from Delhi are quick and frequent. In town, use autos, e-rickshaws and app cabs, plus the first section of Agra Metro. Fuel vehicles are not allowed right up to the Taj.
+stay: Taj Ganj, Fatehabad Road, Sadar Bazaar and Sikandra
+eat: Petha, bedai with jalebi, Mughlai curries and dalmoth
+p Taj Mahal | Taj Ganj | UNESCO site | | Shah Jahan's white marble tomb for his wife Mumtaz Mahal, begun in 1632. Go in at sunrise for softer light and smaller crowds, and remember that it is closed on Fridays.
+p Agra Fort | Rakabganj | UNESCO site | | A red sandstone fortress of palaces and halls rebuilt by Akbar. Shah Jahan spent his last years confined here, looking across the river to the Taj Mahal.
+p Tomb of I'timad-ud-Daulah | East bank of the Yamuna | Mughal tomb | Tomb of I'timād-ud-Daulah | Often called the Baby Taj, this small marble tomb from the 1620s has some of the finest stone inlay in Agra, and far fewer visitors.
+p Mehtab Bagh | East bank of the Yamuna | Garden | | A riverside garden lined up exactly with the Taj Mahal. It is the best place to see the monument at sunset without going through the main gates.
+p Fatehpur Sikri | About 37 km west | UNESCO site | | Akbar's short-lived capital survives almost complete, with palaces, courtyards and the towering Buland Darwaza gateway. Allow half a day.
+p Akbar's Tomb | Sikandra | Mughal tomb | Akbar's tomb | The great emperor lies beneath a mix of Hindu, Islamic and Jain styles, set in a park where deer graze. The gateway is the most decorated part.
+q Is the Taj Mahal closed on any day? | Yes. The Taj Mahal is closed to general visitors every Friday, when only people attending prayers at its mosque can enter. On other days it opens about half an hour before sunrise and closes about half an hour before sunset. Check the official site for current timings.
+q Can you visit Agra in one day from Delhi? | Yes, a day trip works by fast train or the Yamuna Expressway. Leave early, see the Taj Mahal first, then Agra Fort and the tomb of I'timad-ud-Daulah. If you want Fatehpur Sikri or a sunrise visit to the Taj, stay one night.
+q Can you see the Taj Mahal at night? | Yes, on a few nights a month. Night viewing is offered around the full moon, except on Fridays and during Ramadan, in small groups with tickets booked in advance. Clear skies matter, so autumn is usually a better bet than foggy winter.
+
+@varanasi
+region: Uttar Pradesh
+code: UP
+lang: Hindi, Bhojpuri and English
+intro: One of the world's oldest living cities, Varanasi follows the Ganges in a long curve of stone steps called ghats. Life here starts before sunrise and ends with fire and bells.
+months: FBBFHHRRRBBF
+best: October to March
+why: Mornings on the river are cool and clear, though fog is common around the turn of the year.
+hot: May and June
+cold: January
+wet: July to September, when the Ganges can rise over the ghats and boats may stop
+air: Lal Bahadur Shastri International Airport (VNS)
+move: Walk the ghats and the narrow lanes behind them, as cars cannot reach most riverside places. E-rickshaws, autos and app cabs cover longer trips, including Sarnath.
+stay: Assi, Dashashwamedh, Godowlia, Cantonment and Sigra
+eat: Kachori sabzi, tamatar chaat, malaiyo in winter, thandai and Banarasi paan
+p Dashashwamedh Ghat | Riverfront | Ghat | | The liveliest ghat on the river and home of the evening Ganga aarti, when priests swing tall lamps in time with bells and chants. Arrive an hour early or watch from a boat.
+p Kashi Vishwanath Temple | Vishwanath Gali | Hindu temple | | One of the most sacred Shiva temples in India, with a gold-plated spire. A wide corridor now links it to the river. Phones and bags have to be left outside.
+p Sarnath | About 10 km north-east | Buddhist site | | The Buddha gave his first sermon here after his enlightenment. See the solid brick Dhamek Stupa, then the museum that holds the original Lion Capital, India's national emblem.
+p Assi Ghat | South end of the ghats | Ghat | | A calmer ghat popular with students and long-stay visitors. The dawn programme brings an aarti, music and yoga, and it is a good starting point for a walk north along the river.
+q What time is the Ganga aarti in Varanasi? | The evening ceremony at Dashashwamedh Ghat begins soon after sunset, so it is earlier in winter and later in summer. Today's sunset time is in the Sun and Moon section above. Reach the ghat about an hour before for a good place, or book a boat.
+q Is a sunrise boat ride in Varanasi worth it? | Yes, it is the classic way to see the city. Meet your boat about 30 minutes before sunrise, agree the price first, and expect to spend around an hour on the water. In the monsoon, boats may be stopped when the river is high.
+q Can you take photos at Manikarnika Ghat? | Please do not. Manikarnika is the main cremation ghat, and families are there to say goodbye. Keep a respectful distance, put your camera away and ignore anyone who offers a viewing spot for money.
+
+@ahmedabad
+region: Gujarat
+code: GJ
+lang: Gujarati, Hindi and English
+intro: Founded in 1411, Ahmedabad pairs carved mosques and old wooden neighbourhoods with modern architecture. It was the first Indian city to be named a UNESCO World Heritage City.
+months: BBFHHHRRFFBB
+best: November to February
+why: Days are dry and pleasantly warm. Mid-January also brings the kite festival, when the whole city is on its rooftops.
+hot: May
+cold: January
+wet: July and August
+air: Sardar Vallabhbhai Patel International Airport (AMD)
+move: Ahmedabad Metro and the Janmarg rapid buses cover the main routes. Autos and app cabs are easy to find, and the old city is best explored on foot.
+stay: Ashram Road, Navrangpura, CG Road, Satellite and the old city
+eat: Gujarati thali, khaman, fafda with jalebi, dal vada and undhiyu in winter
+p Sabarmati Ashram | Sabarmati | Museum | | Mahatma Gandhi lived here from 1917 to 1930 and set out on the Salt March from its gates. His simple room, letters and spinning wheel are on display beside the river.
+p Sidi Saiyyed Mosque | Lal Darwaza | Mosque | | This small mosque from 1573 is famous for its stone lattice windows, above all the one carved as a tree with tangled branches. It has become the symbol of the city.
+p Adalaj Stepwell | Adalaj, about 18 km north | Stepwell | | A five-storey stepwell from 1499, carved from top to bottom and noticeably cooler as you go down. Late morning brings the most light into the shaft.
+p Jama Masjid | Old city | Mosque | Jama Mosque, Ahmedabad | Built in 1424 by the city's founder, Ahmed Shah, with a wide marble courtyard and a prayer hall resting on about 260 columns. The markets of Manek Chowk are next door.
+p Kankaria Lake | Maninagar | Lake | | A round 15th-century lake with a promenade, toy train, zoo and food stalls. It is busiest and best after sunset, when the lights come on.
+p Sabarmati Riverfront | Both banks of the river | Promenade | | Long walkways follow the river through the city, linked by the kite-inspired Atal pedestrian bridge. Evening is the time for a stroll.
+q When is the kite festival in Ahmedabad? | Uttarayan falls on 14 January every year, with the celebrations carrying on into 15 January. Families fly kites from rooftops from early morning until after dark. An international kite festival usually runs on the riverfront in the days around it.
+q Can you drink alcohol in Ahmedabad? | Gujarat is a dry state, so alcohol is not freely sold. Visitors from outside the state can apply for a permit and buy from licensed hotel shops. Rules change, so check the current process before you travel.
+q What is there to see in old Ahmedabad? | The walled city is a maze of pols, which are gated lanes of carved wooden houses. A morning heritage walk usually starts at the Swaminarayan temple in Kalupur and ends near the Jama Masjid. After dark, Manek Chowk turns into a street food market.
+
+@pune
+region: Maharashtra
+code: MH
+lang: Marathi, Hindi and English
+intro: Once the seat of the Peshwas, Pune is now a city of students, software and motor companies. Its hill setting keeps it milder than Mumbai, with forts close enough for a morning climb.
+months: BBFHHRRRFBBB
+best: October to February
+why: Skies are clear, days are warm and nights are cool. The monsoon months are wet but turn the hills green.
+hot: April and May
+cold: December and January
+wet: June to September, with July normally the wettest month
+air: Pune Airport (PNQ)
+move: Pune Metro crosses the city on two lines, and autos and app cabs fill the gaps. Allow extra time for traffic towards Hinjawadi and Kharadi.
+stay: Koregaon Park, Shivajinagar, Deccan, Camp and Kalyani Nagar
+eat: Misal pav, bhakarwadi, mastani, Shrewsbury biscuits and pithla bhakri
+p Shaniwar Wada | Shaniwar Peth | Fort palace | | The fortified palace of the Peshwas, finished in 1732. Fire destroyed most of the buildings in 1828, but the massive spiked gate, walls and gardens remain.
+p Aga Khan Palace | Kalyani Nagar | Memorial | | An Italianate palace built in 1892, where Mahatma Gandhi was held during the Quit India movement. His wife Kasturba and secretary Mahadev Desai died here, and their memorials are in the garden.
+p Sinhagad | About 30 km south-west | Hill fort | | A cliff-top fort known for the Marathas' daring night attack of 1670. Hike up or drive, then have pithla bhakri and curd at a stall. Weekends and rainy days get very busy.
+p Dagadusheth Halwai Ganapati Temple | Budhwar Peth | Hindu temple | | Pune's best-loved Ganesh temple, with a richly decorated idol you can see from the street. During Ganeshotsav, the crowds and light displays are extraordinary.
+p Pataleshwar Cave Temple | Shivajinagar | Rock-cut temple | Pataleshwar | An 8th-century Shiva temple cut out of a single mass of basalt, with a rare round Nandi pavilion. It is a quiet stop just off busy Jangli Maharaj Road.
+p Raja Dinkar Kelkar Museum | Shukrawar Peth | Museum | | One man's vast collection of everyday objects, from carved doors and lamps to musical instruments and nutcrackers. Only part of it is on show at any time.
+q Is Pune cooler than Mumbai? | Usually, yes, especially at night. Pune sits about 560 metres above sea level and away from the coast, so it is less humid and winter nights can drop close to 10°C. Afternoons in April and May are often hotter than in Mumbai.
+q When is the best time to see Ganeshotsav in Pune? | The festival lasts ten days in August or September, and the dates change each year with the lunar calendar. The middle evenings are best for seeing the decorated displays. The final day brings processions that run through the night, so expect road closures.
+q How do you get from Mumbai to Pune? | The expressway takes about three hours without heavy traffic, and frequent trains take around three to three and a half. The rail route over the Western Ghats is especially pretty in the monsoon. Friday and Sunday evenings are the busiest times.
+
+@lucknow
+region: Uttar Pradesh
+code: UP
+lang: Hindi, Urdu and English
+intro: The city of the Nawabs is known for courtesy, poetry and kebabs. Grand imambaras and gateways from the 18th century share the skyline with colonial schools and huge modern memorials.
+months: FBBFHHRRFBBF
+best: October to March
+why: Days are comfortable for walking, though December and January mornings are often foggy.
+hot: May and June
+cold: January
+wet: July and August
+air: Chaudhary Charan Singh International Airport (LKO)
+move: Lucknow Metro links the airport with Charbagh and Hazratganj. Autos, e-rickshaws and app cabs are the easiest way to reach the old city.
+stay: Hazratganj, Gomti Nagar, Aliganj, Charbagh and Alambagh
+eat: Galouti kebab, Awadhi biryani, nihari with kulcha, basket chaat and makhan malai in winter
+p Bara Imambara | Old city | Monument | | Built in 1784 as famine relief work, with one of the world's largest arched halls built without beams. Take a guide for the Bhool Bhulaiya, the maze of passages upstairs.
+p Rumi Darwaza | Old city | Gateway | | An 18-metre gateway from the 1780s, said to be modelled on one in Istanbul. It stands beside the Bara Imambara and looks best in the late afternoon.
+p Chota Imambara | Husainabad | Monument | | A smaller, more decorated imambara from the 1830s, with a gilded dome, calligraphy and chandeliers. It is lit up during Muharram.
+p The Residency | Kaiserbagh | Historic ruins | The Residency, Lucknow | Shell-marked ruins in a large park, left much as they were after the siege of 1857. A small museum explains what happened.
+p Ambedkar Memorial Park | Gomti Nagar | Memorial | | A vast sandstone memorial to B. R. Ambedkar, with domes and long rows of stone elephants. Go in the evening, as there is little shade by day.
+p La Martiniere College | Near the Gomti | Historic building | La Martiniere Lucknow | An eccentric 18th-century mansion called Constantia, built by the French adventurer Claude Martin. It is still a working school, so ask permission before entering.
+q What food is Lucknow famous for? | Awadhi cooking, above all kebabs. Galouti kebabs are soft enough to melt in the mouth and are usually eaten with a thin sheermal or paratha. Try the lightly spiced biryani, basket chaat in Hazratganj, and makhan malai, a milk-foam sweet sold only in winter.
+q What is chikankari, and where can I buy it in Lucknow? | It is a delicate hand embroidery, traditionally white thread on fine cotton. Chowk and Aminabad have the widest choice, and Hazratganj has fixed-price shops. Look closely at the back of the cloth, as uneven stitches suggest real handwork.
+q How many days should I spend in Lucknow? | Two days are enough for most visitors. Spend one in the old city around the Bara Imambara, Rumi Darwaza and Chota Imambara. Use the other for the Residency, Hazratganj and the Ambedkar memorial in the evening.
+
+@visakhapatnam
+region: Andhra Pradesh
+code: AP
+lang: Telugu, Hindi and English
+intro: Known to everyone as Vizag, this port city sits between green hills and the Bay of Bengal. Long beaches, a submarine you can walk through and the Araku hills make it an easy break.
+months: BBFHHHFFRRFB
+best: December to February
+why: The sea breeze is pleasant, skies are clear and the hills around Araku are at their coolest.
+hot: May
+cold: January
+wet: September and October, when cyclones can also form in the Bay of Bengal
+air: Visakhapatnam International Airport (VTZ), with a new airport at Bhogapuram north of the city, so check which one is on your ticket
+move: Autos, app cabs and city buses run along Beach Road and into the centre. Hire a car or take the hill train for Borra Caves and Araku.
+stay: Beach Road, Siripuram, MVP Colony, Dwaraka Nagar and Rushikonda
+eat: Andhra meals, chepala pulusu fish curry, bamboo chicken from Araku, punugulu and pesarattu
+p RK Beach | Beach Road | Beach | Ramakrishna Mission Beach | The city's main seafront, lined with parks, statues and snack stalls. It is lovely at sunrise, but the currents are strong, so enjoy it from the sand.
+p INS Kursura Submarine Museum | RK Beach | Museum | INS Kursura (S20) | A real Indian Navy submarine that served for about 31 years, now hauled up on the beach. Walk through its narrow compartments with former crew as guides.
+p Kailasagiri | North of the centre | Hilltop park | | A hilltop park with giant white statues of Shiva and Parvati, a ropeway and a sweeping view of the coastline. Come an hour before sunset.
+p Rushikonda Beach | About 8 km north | Beach | | A golden curve of sand below green hills, with water sports when the sea is calm. Swim only where lifeguards allow it.
+p Borra Caves | Ananthagiri Hills, about 90 km | Caves | | Limestone caves of huge stalactites and stalagmites, lit in changing colours. The train ride up through dozens of tunnels is half the fun.
+q Is Vizag the same as Visakhapatnam? | Yes. Vizag is the everyday short name for Visakhapatnam, and people use both. The city follows Indian Standard Time, but it lies in the east of the country, so the sun rises and sets noticeably earlier than in Mumbai or Ahmedabad.
+q How do you get from Visakhapatnam to Araku Valley? | By road it is about 115 km and takes three to four hours. The morning passenger train is slower but famous for its views, tunnels and glass-topped coach, which sells out early. Borra Caves are on the way, so many people go up by train and return by car.
+q Can you swim at the beaches in Vizag? | Be careful. Strong currents have caused many accidents at RK Beach, so paddling is safer than swimming. Rushikonda has calmer patches and lifeguards. Follow warning flags, and stay out of the water in the monsoon and in cyclone season.
+
+@nagpur
+region: Maharashtra
+code: MH
+lang: Marathi, Hindi and English
+intro: Close to the geographical centre of India, Nagpur is known for oranges, tiger reserves and one of the most important Buddhist sites in the country. It is also one of India's hottest big cities in May.
+months: BBFHHRRRFBBB
+best: October to February
+why: Days are dry and mild, which is also a comfortable season for tiger safaris.
+hot: May
+cold: December and January
+wet: June to September, with July normally the wettest month
+air: Dr. Babasaheb Ambedkar International Airport (NAG)
+move: Nagpur Metro runs on two lines that cross at Sitabuldi and serves the airport. Autos and app cabs cover the rest, and tiger parks need a car.
+stay: Sitabuldi, Dharampeth, Civil Lines, Ramdaspeth and Wardha Road
+eat: Tarri poha, Saoji curries, orange barfi, samosa and santra juice
+p Deekshabhoomi | Near Laxmi Nagar | Buddhist monument | | B. R. Ambedkar and hundreds of thousands of followers embraced Buddhism here on 14 October 1956. The great white dome is hollow, and the mood inside is calm.
+p Futala Lake | Western Nagpur | Lake | | A lake from the Bhosale era with a busy promenade, snack stalls and views of the sunset over the trees. Evenings are liveliest.
+p Sitabuldi Fort | Sitabuldi | Fort | | A hill fort at the centre of the city, built after the battle of 1817 between the Marathas and the British. The army uses it, so it opens to the public only on a few days a year.
+p Ramtek Fort Temple | Ramtek, about 50 km north-east | Hindu temple | | White temples on a forested hill, linked by legend to Rama's exile and to the poet Kalidasa. The climb gives wide views over the lakes and plain.
+q Is Nagpur the centre of India? | Nagpur is close to the geographical centre and has a Zero Mile Stone, a marker from the colonial survey era. Its central position makes it a major junction for roads, trains and flights. The city uses Indian Standard Time like the rest of the country.
+q Which tiger reserves can you visit from Nagpur? | Pench is the closest, roughly two hours by road. Tadoba is around two and a half to three hours away and is known for good sightings. Core areas usually close from July to September, and safari permits should be booked well in advance.
+q How hot does Nagpur get in summer? | Very hot. Afternoons in May regularly pass 43°C, and some days go higher. Do your sightseeing early or after sunset, carry water and avoid the midday sun. The first good monsoon rain normally arrives around the middle of June.
+
+@kanpur
+region: Uttar Pradesh
+code: UP
+lang: Hindi, Urdu and English
+intro: Kanpur grew up on the Ganges as a centre of leather and textiles, and remains one of North India's biggest industrial cities. History, cricket and the river ghats of Bithoor give visitors a reason to stop.
+months: FBBFHHRRFBBF
+best: October to March
+why: Days are mild and dry, though dense fog can delay trains and flights in December and January.
+hot: May and June
+cold: January
+wet: July and August
+air: Kanpur Airport (KNU), with many more flights from Lucknow (LKO), about two hours away by road
+move: Kanpur Metro runs through the main north to south corridor. Autos and e-rickshaws cover short trips, and Bithoor is easiest by car.
+stay: Civil Lines, Mall Road, Swaroop Nagar, Kakadeo and Kidwai Nagar
+eat: Thaggu ke laddu, badnam kulfi, Banarasi tea, samosa and Mughlai kebabs
+p Kanpur Memorial Church | Cantonment | Church | | A red-brick Lombardic Gothic church completed in 1875 in memory of those who died in the siege of 1857. The stained glass and the garden memorial are worth a look.
+p JK Temple | Sarvodaya Nagar | Hindu temple | | A white temple opened in 1960 that blends old and modern styles, with five shrines and high, airy halls. It is prettiest when lit up in the evening.
+p Bithoor | About 25 km north | Riverside town | | A quiet pilgrim town on the Ganges, linked by tradition to the sage Valmiki and later to Nana Sahib. Take a short boat ride from Brahmavart Ghat.
+p Green Park Stadium | Civil Lines | Cricket ground | | One of India's classic Test venues, set close to the Ganges, with a hand-operated scoreboard. Check the fixture list, as matches here are special but not frequent.
+q What is Kanpur famous for? | Leather goods, textiles and its sweet shops. It is one of India's main centres for saddles, shoes and bags, and is also home to IIT Kanpur. Cricket fans know it for Green Park, and food lovers for Thaggu ke laddu.
+q How far is Kanpur from Lucknow? | About 80 to 90 km. By road it usually takes around two hours, depending on traffic, and there are many trains through the day. That makes it easy to visit one city from the other, and both share the same time.
+q Is one day enough for Kanpur? | Yes, for most visitors. Start at the Memorial Church, drive out to Bithoor for the ghats and a boat ride, and return to JK Temple for the evening lights. Add a second day if you are shopping for leather.
